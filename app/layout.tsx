@@ -1,8 +1,7 @@
 import type { Metadata } from "next";
 import { Barlow_Condensed, DM_Mono } from "next/font/google";
-import Script from "next/script";
 import "./globals.css";
-import { GA_MEASUREMENT_ID, GA_PRODUCTION_HOST } from "./lib/analytics";
+import { WebsiteAnalytics } from "./components/WebsiteAnalytics";
 import { site } from "./lib/site";
 import { StructuredData } from "./components/StructuredData";
 
@@ -49,8 +48,6 @@ const dmMono = DM_Mono({
 });
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  const isProduction = process.env.NODE_ENV === "production";
-
   return (
     <html lang="en" className={`${barlowCondensed.variable} ${dmMono.variable}`}>
       <body>
@@ -61,14 +58,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           { "@type": "WebSite", "@id": `${site.url}/#website`, name: site.name, url: `${site.url}/`, author: { "@id": `${site.url}/#person` } },
         ] }} />
         {children}
-        {isProduction && GA_MEASUREMENT_ID && (
-          <>
-            <Script src={`https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`} strategy="lazyOnload" />
-            <Script id="google-analytics" strategy="lazyOnload">
-              {`if (window.location.hostname === '${GA_PRODUCTION_HOST}' && !['admin', 'lab', 'updates'].includes(window.location.pathname.split('/')[1])) { window.dataLayer = window.dataLayer || []; function gtag(){window.dataLayer.push(arguments);} window.gtag = gtag; gtag('js', new Date()); gtag('config', '${GA_MEASUREMENT_ID}'); }`}
-            </Script>
-          </>
-        )}
+        <WebsiteAnalytics />
       </body>
     </html>
   );

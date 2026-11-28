@@ -16,7 +16,8 @@
     "books:optimize-covers": "node --experimental-strip-types scripts/books/optimize-discovery-covers.ts",
     "books:test": "node --experimental-strip-types --test scripts/books/*.test.ts",
     "seo:test": "node --experimental-strip-types scripts/seo/verify.ts",
-    "admin:test": "node --experimental-strip-types --test admin-lib/admin/*.test.mjs"
+    "admin:test": "node --experimental-strip-types --test admin-lib/admin/*.test.mjs",
+    "analytics:test": "node --experimental-strip-types --test scripts/analytics/*.test.ts"
   },
   "dependencies": {
     "@supabase/ssr": "0.12.3",
