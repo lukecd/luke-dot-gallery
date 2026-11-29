@@ -13,3 +13,7 @@ export function defaultAdminView(app: AdminApp) {
 export function appAdminHref(app: AdminApp, view = defaultAdminView(app)) {
   return `/admin?${new URLSearchParams({ app: app.slug, view })}`;
 }
+
+export function hasAppMessages(app: AdminApp) {
+  return app.slug !== "sow" && hasFeature(app, "feedback");
+}

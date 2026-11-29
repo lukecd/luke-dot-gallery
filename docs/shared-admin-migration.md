@@ -42,3 +42,17 @@ The plant worker endpoint uses `CRON_SECRET` and the service credentials listed 
 - Transfer the plant-generation cron deliberately: the old deployment schedules `/api/internal/plant-generation` every minute; this repository currently schedules only the books refresh. Ensure only one plant worker runs.
 - Update active documentation in `sow.garden-api` that identifies the old repository as the migration owner, and review any external deployment, webhook, token, or automation that references the old GitHub repository. Confirm the separate Sow API remains deployed and maintained.
 - Verify the GitHub and hosting cutovers independently before archiving. Deleting a GitHub repository can also remove its history, issues, pull requests, and assets even if a deployment continues to serve traffic; retain anything needed first.
+
+## Catch the Light contact and updates
+
+The Catch the Light website uses `POST /api/contact/catch-the-light`. Email is required; name and message are optional. A non-empty message, explicit updates consent, or both are required. The server accepts `consent` only as a boolean and requires `consentVersion: "catch-the-light-creator-updates-v1"` when it is true. The displayed checkbox must say:
+
+> I’d like occasional updates about Catch the Light and other apps by Luke Cassady-Dorion.
+
+A successful response includes `ok: true`, `messageSaved` and `subscribed`. The single RPC commits both choices atomically. An unchecked box does not subscribe, unsubscribe, or renew prior consent. A checked box records Catch the Light and shared creator-updates memberships using the existing consent-history tables. Name, email, optional message and consent choices stay in the shared private Supabase database; this route sends no email notification or marketing campaign. Messages are available in the selected app's admin Messages view.
+
+Apply `20261129082435_catch_the_light_contact.sql` through the normal reviewed migration workflow before connecting the website. It depends on the earlier shared admin and Ramble message-storage migrations. Verify target migration history rather than assuming the November 19 status above is current. This PR does not apply production migrations or copy secrets. Keep `SUPABASE_SECRET_KEY` only on the Luke Gallery server; Catch the Light needs only the public endpoint URL.
+
+The exact production origins are catchthelightapp.com, www.catchthelightapp.com and the existing catchthelight-omega.vercel.app. Localhost/127.0.0.1:3008 is allowed only when this backend runs in development. Arbitrary preview deployments are excluded. Requests are capped at 32 KiB while reading the stream; field limits are 100 characters for name, 254 for email and 5,000 for message. A timeout/lost response may follow a successful commit; show an unconfirmed-submission message rather than claiming nothing was saved. Retrying can produce another support message; subscription memberships remain unique.
+
+Before website cutover, run the route/access tests and `supabase/tests/catch_the_light_contact.sql` on an isolated database, then verify all three valid submission modes against the deployed backend with approved test data. Update the website privacy policy to describe shared storage and the optional mailing-list consent before enabling the form.
