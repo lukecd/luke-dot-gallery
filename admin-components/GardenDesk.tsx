@@ -9,7 +9,7 @@ import { AppMessages } from "@/admin-components/AppMessages";
 import { CategoriesList } from "@/admin-components/CategoriesList";
 import { MailingListSubscribers } from "@/admin-components/MailingListSubscribers";
 import { MailingListSettings } from "@/admin-components/MailingListSettings";
-import { defaultAdminView, hasFeature, type AdminApp, type AdminFeature } from "@/admin-lib/admin/app-model";
+import { defaultAdminView, hasAppMessages, hasFeature, type AdminApp, type AdminFeature } from "@/admin-lib/admin/app-model";
 import { PeopleDirectory } from "@/admin-components/PeopleDirectory";
 import { EmailTemplates } from "@/admin-components/EmailTemplates";
 import { SubmissionBoard } from "@/admin-components/SubmissionBoard";
@@ -42,7 +42,7 @@ const viewFeatures: Partial<Record<DeskView, AdminFeature>> = {
 export function GardenDesk({ initialView, app }: { initialView?: string; app: AdminApp }) {
   const view: DeskView = isDeskView(initialView) ? initialView : defaultAdminView(app);
   const feature = viewFeatures[view];
-  const available = (!feature || hasFeature(app, feature)) && (view !== "emails" || hasFeature(app, "testflight") || hasFeature(app, "plant_illustrations")) && (app.slug === "sow" ? view !== "messages" : ["letters", "settings", "people"].includes(view) || (app.slug === "ramble-patch" && view === "messages"));
+  const available = (!feature || hasFeature(app, feature)) && (view !== "emails" || hasFeature(app, "testflight") || hasFeature(app, "plant_illustrations")) && (app.slug === "sow" ? view !== "messages" : ["letters", "settings", "people"].includes(view) || (hasAppMessages(app) && view === "messages"));
   const [summary, setSummary] = useState<DeskSummary | null>(null);
   const [summaryError, setSummaryError] = useState(false);
   const [toast, setToast] = useState<string | null>(null);

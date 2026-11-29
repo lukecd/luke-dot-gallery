@@ -10,7 +10,7 @@ import { PiBugBeetleDuotone, PiChartLineUpDuotone, PiEnvelopeSimpleDuotone, PiHo
 import styles from "@/app/admin/admin.module.css";
 import theme from "@/app/admin/admin-theme.module.css";
 import { AdminAudienceContext } from "@/admin-components/AdminAudienceContext";
-import { appAdminHref, defaultAdminView, hasFeature, type AdminApp, type AdminFeature } from "@/admin-lib/admin/app-model";
+import { appAdminHref, defaultAdminView, hasAppMessages, hasFeature, type AdminApp, type AdminFeature } from "@/admin-lib/admin/app-model";
 
 const sidebarPreferenceKey = "lukes-apps:sidebar";
 let sidebarVisibleInSession = true;
@@ -89,7 +89,7 @@ export function AdminNavigation({ children, apps, app }: { children: React.React
           const active = view ? pathname !== "/admin/analytics" && activeView === view : pathname === href;
           return <Link aria-current={active ? "page" : undefined} className={active ? styles.activeNavItem : undefined} href={view ? appAdminHref(app, view) : href!} key={label}><Icon aria-hidden="true" className={styles.navGlyph} /><span>{label}</span></Link>;
         })}</nav>}
-        {app.slug === "ramble-patch" && hasFeature(app, "feedback") && <nav className={styles.sideNav} aria-label="Ramble Patch tools"><p>Ramble Patch tools</p><Link href={appAdminHref(app, "messages")} aria-current={activeView === "messages" ? "page" : undefined} className={activeView === "messages" ? styles.activeNavItem : undefined}><PiTrayArrowDownDuotone aria-hidden="true" /><span>Messages</span></Link></nav>}
+        {hasAppMessages(app) && <nav className={styles.sideNav} aria-label={`${app.name} tools`}><p>{app.name} tools</p><Link href={appAdminHref(app, "messages")} aria-current={activeView === "messages" ? "page" : undefined} className={activeView === "messages" ? styles.activeNavItem : undefined}><PiTrayArrowDownDuotone aria-hidden="true" /><span>Messages</span></Link></nav>}
         <p className={styles.sidebarFooter}>Luke’s private workspace.</p>
       </aside>
       <div id="admin-content" tabIndex={-1} className={styles.contentColumn}>
