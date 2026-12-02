@@ -73,9 +73,11 @@ function ContactGroundStage() {
 type ContactSceneProps = {
   isActive: boolean;
   showMedia: boolean;
+  formTitle?: string;
+  showLibrary?: boolean;
 };
 
-export function ContactScene({ isActive, showMedia }: ContactSceneProps) {
+export function ContactScene({ isActive, showMedia, formTitle, showLibrary }: ContactSceneProps) {
   return (
     <section
       className="contact-scene"
@@ -85,7 +87,7 @@ export function ContactScene({ isActive, showMedia }: ContactSceneProps) {
       data-active={isActive}
     >
       {showMedia && <><ContactSkyAccents /><ContactGroundStage /></>}
-      <ContactForm />
+      <ContactForm title={formTitle} showLibrary={showLibrary} />
     </section>
   );
 }

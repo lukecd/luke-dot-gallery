@@ -1,0 +1,18 @@
+.device {
+  position: relative;
+  width: 100%;
+}
+
+.screen {
+  position: absolute;
+  overflow: hidden;
+}
+
+.screen img {
+  object-fit: contain;
+}
+
+.bezel {
+  object-fit: contain;
+  pointer-events: none;
+}

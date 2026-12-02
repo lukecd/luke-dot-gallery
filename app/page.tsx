@@ -1,4 +1,4 @@
-import { PortfolioExperience } from "./components/PortfolioExperience";
+import { PortfolioExperience } from "./components/portfolio/PortfolioExperience";
 import type { Metadata } from "next";
 import { site } from "./lib/site";
 

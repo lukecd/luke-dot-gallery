@@ -1,0 +1,58 @@
+{
+  "iphone": {
+    "src": "./iphone.webp",
+    "width": 1350,
+    "height": 2760,
+    "screen": {
+      "x": 72,
+      "y": 69,
+      "width": 1206,
+      "height": 2622,
+      "radius": 186
+    },
+    "source": "iphone/PNG/iPhone 17/iPhone 17 - Black - Portrait.png",
+    "bytes": 33484
+  },
+  "iphone-landscape": {
+    "src": "./iphone-landscape.webp",
+    "width": 2760,
+    "height": 1350,
+    "screen": {
+      "x": 69,
+      "y": 72,
+      "width": 2622,
+      "height": 1206,
+      "radius": 186
+    },
+    "source": "iphone/PNG/iPhone 17/iPhone 17 - Black - Landscape.png",
+    "bytes": 25870
+  },
+  "duo": {
+    "src": "./duo.webp",
+    "width": 3093,
+    "height": 2247,
+    "screen": {
+      "x": 120,
+      "y": 120,
+      "width": 2853,
+      "height": 2007,
+      "radius": 165
+    },
+    "source": "duo/PNG/iPhone Duo - Night Sky - Inner Open Landscape.png",
+    "bytes": 32280
+  },
+  "ipad": {
+    "src": "./ipad.webp",
+    "width": 2640,
+    "height": 1880,
+    "screen": {
+      "x": 110,
+      "y": 106,
+      "width": 2420,
+      "height": 1668,
+      "radius": 60
+    },
+    "source": "ipad/PNG/iPad Pro (M5) 11\" - Space Black - Landscape.png",
+    "bytes": 21530
+  }
+}

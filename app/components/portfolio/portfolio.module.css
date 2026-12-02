@@ -1,0 +1,10 @@
+.page { --ink:#f2dba7; --muted-ink:#f2dba7; --accent:#f18448; --accent-hover:#ffc18f; --cream:#061925; position:relative; background:#061925; color:var(--ink); font-family:Arial,sans-serif; isolation:isolate; color-scheme:dark; }
+.page a { color:inherit; text-decoration:none; }
+.page :focus-visible { outline:2px solid var(--accent); outline-offset:6px; }
+.portfolioSky { position:fixed; inset:0; z-index:-1; pointer-events:none; }
+.portfolioSky img { object-fit:cover; }
+.flightRocket { position:fixed; top:-10px; left:0; z-index:45; width:64px; pointer-events:none; transform:translateX(var(--flight-x,-8vw)) rotate(90deg); opacity:var(--flight-opacity,0); will-change:transform,opacity; }
+.flightRocket>img { width:100%; height:auto; display:block; }
+.trail { position:absolute; top:88%; left:50%; width:100%; height:96px; transform:translateX(-50%); opacity:.45; }
+@media(max-width:800px) { .flightRocket { width:42px; } .trail { height:64px; } }
+@media(prefers-reduced-motion:reduce) { .flightRocket { display:none; } }

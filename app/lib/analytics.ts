@@ -1,5 +1,3 @@
-import type { ProjectSceneId } from "../data/projectScenes";
-
 const measurementId = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID?.trim() ?? "";
 export const GA_MEASUREMENT_ID = /^G-[A-Z0-9]+$/i.test(measurementId) ? measurementId : "";
 export const GA_PRODUCTION_HOST = "luke.gallery";
@@ -8,7 +6,7 @@ export const CONSENT_AGE = 180 * 24 * 60 * 60 * 1000;
 export const CHOICE_EVENT = "luke-gallery-analytics-choice";
 export const SETTINGS_EVENT = "luke-gallery-cookie-settings";
 export type AnalyticsChoice = "accepted" | "declined" | "unset";
-export type AnalyticsSectionId = "launch" | ProjectSceneId;
+export type AnalyticsSectionId = "launch" | "apps" | "work" | "creative" | "music" | "contact";
 export type NavigationMethod = "menu" | "hero_category" | "hero_launch" | "masthead";
 
 const deniedConsent = { analytics_storage: "denied", ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied" } as const;

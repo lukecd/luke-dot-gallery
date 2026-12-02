@@ -26,13 +26,21 @@ for (const { path, status, html } of responses.filter(response => response.path 
 }
 
 const home = content(page("/").html);
-for (const heading of ["Sow", "Relaxation Station", "Lazy Designer", "Grok DAS in five minutes.", "DFlow Docs", "Travel Back to the Now", "The Cheer Ambassadors", "Lamont Design"]) {
-  assert.ok(home.includes(`<h2>${heading}</h2>`), `Project in initial HTML: ${heading}`);
+for (const heading of ["Apps", "Work", "Film", "Music"]) {
+  assert.match(home, new RegExp(`<h2[^>]*>${heading}</h2>`), `Chapter in initial HTML: ${heading}`);
 }
-assert.match(home, /href="\/#sow"/, "Real project link");
+for (const title of ["Sow", "Ramble Patch", "Relaxation Station", "Catch the Light", "Grok DAS in five minutes.", "DFlow Docs", "Travel Back to the Now", "The Cheer Ambassadors", "Lamont Design"]) {
+  assert.ok(home.includes(title), `Project in initial HTML: ${title}`);
+}
+assert.match(home, /I build products,/);
+assert.doesNotMatch(home, /Lazy Designer/);
+assert.match(home, /href="#apps"/, "Native collection link");
 assert.match(home, /href="https:\/\/pond.dflow.net\//, "Project destination in initial HTML");
-assert.doesNotMatch(home, /<iframe/, "Videos load only near their scenes");
-assert.doesNotMatch(home, /rocket-exhaust-paper-v1/, "Exhaust waits for launch");
+const players = [...home.matchAll(/<iframe\b[^>]*>/g)].map(match => match[0]);
+assert.equal(players.length, 3, "All three video players are discoverable");
+assert.ok(players.every(player => player.includes('loading="lazy"')), "Native video lazy loading");
+assert.match(home, /href="mailto:luke@spstories.com"/, "Contact email without JavaScript");
+assert.match(home, /href="\/books"/, "Library destination");
 
 const year = content(page("/books?year=1997").html);
 assert.match(year, /My first Amazon order/);
@@ -52,7 +60,11 @@ assert.match(page("/robots.txt").html, /Disallow: \/api\//);
 assert.match(page("/robots.txt").html, /Sitemap: https:\/\/luke.gallery\/sitemap.xml/);
 assert.equal(page("/sitemap.xml").status, 200);
 const urls = [...page("/sitemap.xml").html.matchAll(/<loc>(.*?)<\/loc>/g)].map(match => match[1]);
-assert.deepEqual(urls, [`${origin}/`, `${origin}/books`]);
+assert.deepEqual(urls, [`${origin}/`, `${origin}/books`, `${origin}/privacy`]);
 assert.equal(page("/seo-check-does-not-exist").status, 404);
+
+const retiredPreview = await fetch(`${base}/lab/portfolio-redesign`, { redirect: "manual" });
+assert.equal(retiredPreview.status, 308, "Old lab route redirects permanently");
+assert.equal(retiredPreview.headers.get("location"), "/");
 
 console.log(`SEO checks passed for ${base}: initial content, direct links, canonicals, indexing, metadata, schema, sitemap, robots, and 404.`);
