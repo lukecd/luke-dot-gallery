@@ -374,3 +374,34 @@ API error; checks used a fresh tab in the same in-app browser. Nothing pushed.
 - Open Library refresh attempted for Gibson, Stephenson and Sterling; connections failed, so previous successful results/dates remain. Removed the two newly read Stephenson titles from recommendations and added publisher-verified All Tomorrow's Parties as Bridge book 3.
 - Lint, production build and 25 book tests passed. Data assertions confirmed covers, size budgets, no duplicates and exclusion of read titles from discovery.
 - Three consecutive clean browser checks: desktop Gibson list/Sprawl filter/history; 390px Stephenson list/Anathem connections/Back; desktop Bridge filter/series suggestion/author navigation. Screenshot saved locally in audit-output/books/gibson-stephenson/new-books.png in the primary checkout.
+
+## Frequency 2 — 2 December 2026
+
+Added the Kindle purchase dated 7 November 2026 from Luke's screenshot, with
+both authors and Frequency series order 2. First book/date unchanged. Exact
+ASIN cover downloaded locally and visually matched to the screenshot; no
+order ID or price retained. Publisher review confirms the series ends at 2,
+so no further reviewed continuation was added.
+
+Ran both required author discovery refreshes. Neither bibliography passed
+catalog verification; previous suggestions and successful-check dates were
+retained. The refresh script initially loaded an older ignored cache; its
+unrelated candidate/check changes were discarded, preserving the starting
+checked-in snapshot and adding only the two attempted-at records. Cache was
+then synchronized to that snapshot. No discovery loss is included in the diff.
+
+Three consecutive clean browser checks, with no data/source changes between:
+1. Fresh desktop 1440×900 search: both covers/titles/authors, 18 Oct and 7 Nov
+   dates, sequence 1/2. Opened sequel, selected Same series, followed original
+   and confirmed reciprocal sequel connection.
+2. Fresh mobile 390×844 search: both covers and full date/series captions,
+   sequel Connections and Same series filter. No overflow/broken loaded images.
+3. Fresh desktop 1366×900: coauthor link lists exactly both books newest first;
+   browser Back restores search; sequel connection and series filter work.
+
+Evidence: `audit-output/books/frequency-2/pass*.jpg`. Viewport reset afterward.
+All 27 `npm run books:test` checks passed. Webpack production build passed
+compilation, TypeScript, 32 static pages and traces. Default Turbopack test not
+repeated due to the previously recorded stall; no default-test pass claimed.
+Lint not repeated for this JSON/asset/documentation-only change. Diff whitespace
+check passed. No commit, push or deployment.

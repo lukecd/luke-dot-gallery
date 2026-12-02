@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-02",
+  "updated": "2026-12-02",
   "books": [
     {
       "id": "b01cddaets",
@@ -9644,6 +9644,43 @@
         {
           "label": "Publisher description on Audible",
           "url": "https://www.audible.com/es_US/pd/Frequency-Audiolibro/B0H5B3RXT9"
+        }
+      ]
+    },
+    {
+      "id": "b0h34xzcmc",
+      "title": "Frequency 2",
+      "originalTitles": [
+        "Frequency 2"
+      ],
+      "identifiers": [
+        "B0H34XZCMC"
+      ],
+      "authors": [
+        "Douglas E. Richards",
+        "Joshua T. Calvert"
+      ],
+      "series": "Frequency",
+      "seriesOrder": 2,
+      "purchases": [
+        {
+          "date": "2026-11-07",
+          "format": "Kindle",
+          "source": "Amazon",
+          "status": "purchased"
+        }
+      ],
+      "cover": "/assets/books/covers/amazon-b0h34xzcmc.jpg",
+      "subjects": [
+        "Science fiction",
+        "Space exploration",
+        "Alien contact",
+        "Thrillers"
+      ],
+      "sources": [
+        {
+          "label": "Amazon edition",
+          "url": "https://www.amazon.com/dp/B0H34XZCMC"
         }
       ]
     },

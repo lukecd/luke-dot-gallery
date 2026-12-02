@@ -126,3 +126,20 @@ publisher-description enrichment pass has not been performed.
 
 The BOOKS breadcrumb is the collection home link: it clears all view/filter state
 and returns to `/books`. Browser Back restores the previous book or author list.
+
+## Frequency 2 — purchase added 2 December 2026
+
+Luke supplied the Amazon order screenshot showing a Kindle purchase on
+7 November 2026. `b0h34xzcmc` is added to `library.json` as Frequency book 2,
+by Douglas E. Richards and Joshua T. Calvert. The existing first book's
+18 October 2026 purchase is unchanged. The screenshot's private order number
+and price are not retained. The local cover was downloaded using the exact
+Amazon ASIN and visually matched to the supplied screenshot.
+
+Series order and description-backed subjects were reviewed against the
+[publisher listing](https://www.simonandschuster.com/books/Frequency-2/Douglas-E-Richards/9798347207466),
+which identifies this as the second and final entry. Subject tags are a manual
+interpretation of that description. No third Frequency installment was added
+to reviewed discoveries. Metadata is retained in `catalog-overrides.json`.
+This purchase postdates the original imported archive: preserve this entry
+and its confirmed date when replacing the collection from an older ZIP.
