@@ -1,27 +1,4 @@
-export const sowScreens = [
-  { label: "Morning", src: "/assets/sow/today-botanical-ceremony-poster.webp", alt: "Sow Today screen showing a morning garden journal" },
-  { label: "Walks", src: "/assets/sow/website-walks-archive-landscape.webp", alt: "Sow Walks archive showing a June garden entry with red lettuce" },
-  { label: "Plants", src: "/assets/sow/website-plants-landscape.webp", alt: "Sow plant history showing Burgundy Okra photos and captions" },
-  { label: "Memory", src: "/assets/sow/website-zinnia-memory-landscape.webp", alt: "Sow Orange Zinnia memory with a photo, garden observation, location, and date" },
-] as const;
-
 export const projects = {
-  sow: {
-    title: "Sow",
-    tagline: "A voice-first garden journal for iPhone and iPad.",
-    description: "Speak your daily observations. Sow turns what’s blooming, growing, and needing care into a garden journal you can return to.",
-    link: { label: "EXPLORE THE APP ↗", href: "https://www.sow.garden/" },
-  },
-  relaxationStation: {
-    title: "Relaxation Station",
-    description: "Animated landscapes and generative music for a little time with nothing to achieve. A relaxation app for iPhone and iPad, now inviting beta testers.",
-    link: { label: "EXPLORE THE APP ↗", href: "https://www.relaxation-station.xyz/" },
-  },
-  lazyDesigner: {
-    title: "Lazy Designer",
-    description: "A Shopify app that turns a photo of your space into a garden plan, using plants suited to your climate and available in the store.",
-    link: { label: "EXPLORE THE APP ↗", disabledLabel: "Explore the app, Lazy Designer coming soon" },
-  },
   grokDas: {
     title: "Grok DAS in five minutes.",
     kind: "Technical explainer",
@@ -31,7 +8,7 @@ export const projects = {
   dflowDocs: {
     title: "DFlow Docs",
     kind: "Documentation systems",
-    description: "Docs for DFlow's Solana trading API: concepts, concept, code recipes, troubleshooting, and API reference.",
+    description: "Documentation for DFlow’s trading API: concepts, code recipes, troubleshooting, and API reference.",
     link: { label: "EXPLORE THE DOCS ↗", href: "https://pond.dflow.net/" },
   },
   travelBackToTheNow: {

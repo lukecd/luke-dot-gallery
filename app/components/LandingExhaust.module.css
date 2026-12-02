@@ -1,7 +1,7 @@
 .exhaust {
-  --engine-anchor: 93%;
+  --engine-anchor: var(--landing-engine-y, 93%);
   position: absolute;
-  left: 0;
+  left: var(--landing-engine-x, 0);
   top: var(--engine-anchor);
   width: 100%;
   /* Shorten before the tip can pass through the landing pad. */

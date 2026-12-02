@@ -1483,5 +1483,27 @@
       "Philosophy",
       "Mathematics"
     ]
+  },
+  "b0h34xzcmc": {
+    "title": "Frequency 2",
+    "authors": [
+      "Douglas E. Richards",
+      "Joshua T. Calvert"
+    ],
+    "series": "Frequency",
+    "seriesOrder": 2,
+    "cover": "/assets/books/covers/amazon-b0h34xzcmc.jpg",
+    "subjects": [
+      "Science fiction",
+      "Space exploration",
+      "Alien contact",
+      "Thrillers"
+    ],
+    "sources": [
+      {
+        "label": "Amazon edition",
+        "url": "https://www.amazon.com/dp/B0H34XZCMC"
+      }
+    ]
   }
 }

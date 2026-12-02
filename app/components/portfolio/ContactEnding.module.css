@@ -1,0 +1,7 @@
+.section { --landing-scroll-distance:130svh; position:relative; height:calc(100svh + var(--landing-scroll-distance)); }
+.stage { --cream:#f2dba7; --hangar-opacity:0; position:sticky; top:0; height:100svh; overflow:clip; isolation:isolate; color:#f2dba7; }
+.stars { object-fit:cover; mix-blend-mode:screen; opacity:calc(.88 * var(--contact-sky-reveal, 0)); pointer-events:none; }
+.stage :global(.contact-scene) { scroll-margin-top:calc(-1 * var(--landing-scroll-distance)); }
+.stage :global(.contact-form-overlay) { visibility:var(--contact-form-visibility, hidden); }
+.stage :global(.contact-form__intro a) { text-decoration:underline; text-underline-offset:.18em; }
+@media(prefers-reduced-motion:reduce) { .section { --landing-scroll-distance:0svh; } }

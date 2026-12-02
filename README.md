@@ -1,6 +1,6 @@
 # Luke.gallery
 
-Luke Cassady-Dorion's personal portfolio, built with Next.js, React Three Fiber,
+Luke Cassady-Dorion's personal portfolio, built with Next.js, React,
 TypeScript, and Tailwind CSS.
 
 ## Development
@@ -22,6 +22,19 @@ Open [http://localhost:3000](http://localhost:3000).
 
 The repository uses the standard Next.js build pipeline and deploys directly to
 Vercel from GitHub.
+
+## Portfolio
+
+The approved spaceport portfolio is the homepage at `/`. The old
+`/lab/portfolio-redesign` preview permanently redirects there. Scene components
+live in `app/components/portfolio/`; the original contact world, launch and
+landing motion functions, smoke sprites and official Apple bezels are retained.
+The collection links directly to the four app websites. Library opens `/books`.
+
+`MediaFrame` gives docs, video and the square album cover the same presentation
+mat. The retired fixed-scene portfolio, old navigation controller and unused
+prototype components have been removed. See `design/portfolio-release.md` for
+validation and asset provenance. Merges and production promotion remain Luke's.
 
 ## Optional website analytics
 
