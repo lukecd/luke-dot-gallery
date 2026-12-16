@@ -1,0 +1,18 @@
+.summary {
+  grid-column: 1 / -1;
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px solid var(--rule);
+  text-align: left;
+  font: 1.08rem/1.45 Georgia, "Times New Roman", serif;
+}
+.summary nav {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 14px;
+  font: 400 13px/1.45 var(--font-dm-mono), monospace;
+  color: #235b58;
+}
+.summary p + nav { margin-top: 10px; }
+.summary nav a { padding: 6px 0; text-decoration-color: #829889; }
+.summary nav a:hover { color: var(--rust); text-decoration-color: currentColor; }

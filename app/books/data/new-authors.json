@@ -1,0 +1,1277 @@
+[
+  {
+    "id": "/works/OL59800W",
+    "title": "The Left Hand of Darkness",
+    "authors": [
+      "Ursula K. Le Guin"
+    ],
+    "publicationYear": 1969,
+    "sourceUrl": "https://www.penguinrandomhouse.com/books/538943/the-left-hand-of-darkness-by-ursula-k-le-guin/",
+    "summary": "An envoy lands on a planet where people have no fixed gender. His mission depends on a politician whose motives he keeps misreading.",
+    "subjects": [
+      "Science fiction",
+      "Alien contact",
+      "Identity"
+    ],
+    "inspiredBy": [
+      {
+        "id": "b07c7bcb88",
+        "reason": "An ambassador at the mercy of court politics"
+      },
+      {
+        "id": "b004j4wlu0",
+        "reason": "The cost of misunderstanding an alien culture"
+      }
+    ],
+    "cover": "/assets/books/discovery/new-authors/OL59800W.webp"
+  },
+  {
+    "id": "/works/OL4300550W",
+    "title": "The Dream Machine",
+    "authors": [
+      "M. Mitchell Waldrop"
+    ],
+    "publicationYear": 2001,
+    "sourceUrl": "https://books.google.com/books/about/The_Dream_Machine.html?id=7HpQAAAAMAAJ",
+    "summary": "In the early 1960s, J. C. R. Licklider pictured a computer as something you could have a conversation with. Waldrop follows the people he funded to make that possible.",
+    "subjects": [
+      "Technology",
+      "Biography"
+    ],
+    "inspiredBy": [
+      {
+        "id": "b00jgas65q",
+        "reason": "The people behind networked computing"
+      },
+      {
+        "id": "b004w2ubyw",
+        "reason": "The origins of the personal computer"
+      }
+    ],
+    "cover": "/assets/books/discovery/new-authors/OL4300550W.webp"
+  },
+  {
+    "id": "/works/OL18819693W",
+    "title": "The Great Believers",
+    "authors": [
+      "Rebecca Makkai"
+    ],
+    "publicationYear": 2018,
+    "sourceUrl": "https://www.penguinrandomhouse.com/books/553185/the-great-believers-by-rebecca-makkai/9780735223530/",
+    "summary": "In 1980s Chicago, Yale tries to secure a remarkable collection of paintings as AIDS takes the lives of his friends. Decades later, his friend Fiona goes looking for her daughter in Paris.",
+    "subjects": [
+      "LGBTQ",
+      "Historical fiction"
+    ],
+    "inspiredBy": [
+      {
+        "id": "b000rokxzq",
+        "reason": "Living through the AIDS epidemic"
+      },
+      {
+        "id": "b00n6pczo0",
+        "reason": "What holds a circle of friends together"
+      }
+    ],
+    "cover": "/assets/books/discovery/new-authors/OL18819693W.webp"
+  },
+  {
+    "id": "/works/OL8514692W",
+    "title": "Blindsight",
+    "authors": [
+      "Peter Watts"
+    ],
+    "publicationYear": 2006,
+    "sourceUrl": "https://us.macmillan.com/books/9781429955195/blindsight/",
+    "summary": "After a swarm of lights photographs Earth, a crew goes to find out who sent them. Their first conversations make them wonder whether something can speak intelligently without being conscious.",
+    "subjects": [
+      "Science fiction",
+      "Alien contact",
+      "Space travel"
+    ],
+    "inspiredBy": [
+      {
+        "id": "b00sn93ahu",
+        "reason": "Intelligence that evolved differently"
+      },
+      {
+        "id": "b08fhbv4zx",
+        "reason": "Making contact far from Earth"
+      }
+    ],
+    "cover": "/assets/books/discovery/new-authors/OL8514692W.webp"
+  },
+  {
+    "id": "/works/OL15474046W",
+    "title": "Just Kids",
+    "authors": [
+      "Patti Smith"
+    ],
+    "publicationYear": 2010,
+    "sourceUrl": "https://www.bloomsbury.com/uk/just-kids-9780747568766/",
+    "summary": "Patti Smith and Robert Mapplethorpe meet in New York before either can live on their art. Smith remembers the rooms they shared, the jobs that paid the rent and their promises to each other.",
+    "subjects": [
+      "Memoir",
+      "Music",
+      "LGBTQ"
+    ],
+    "inspiredBy": [
+      {
+        "id": "b00iwtwlsa",
+        "reason": "New York’s downtown art and music scene"
+      },
+      {
+        "id": "b01jwdz7q2",
+        "reason": "How a scene shapes an artist’s work"
+      }
+    ],
+    "cover": "/assets/books/discovery/new-authors/OL15474046W.webp"
+  },
+  {
+    "id": "/works/OL15916906W",
+    "title": "The Quantum Thief",
+    "authors": [
+      "Hannu Rajaniemi"
+    ],
+    "publicationYear": 2010,
+    "sourceUrl": "https://us.macmillan.com/books/9781429957144/thequantumthief/",
+    "summary": "A thief breaks out of prison and heads for a moving city on Mars. He has a job to do, but someone has made it very difficult for him to remember what he came to steal.",
+    "subjects": [
+      "Science fiction",
+      "Technology"
+    ],
+    "inspiredBy": [
+      {
+        "id": "memory-neuromancer",
+        "reason": "A heist where information is the prize"
+      },
+      {
+        "id": "b000fbjcje",
+        "reason": "The rules of privacy in a digital city"
+      }
+    ],
+    "cover": "/assets/books/discovery/new-authors/OL15916906W.webp"
+  },
+  {
+    "id": "/works/OL98218W",
+    "title": "The Soul of a New Machine",
+    "authors": [
+      "Tracy Kidder"
+    ],
+    "publicationYear": 1981,
+    "sourceUrl": "https://www.hachettebookgroup.com/titles/tracy-kidder/the-soul-of-a-new-machine/9780316491976/",
+    "summary": "A small team at Data General races to build a computer in a year. Tracy Kidder spent time in the lab watching engineers argue over the design and tracking down bugs with them.",
+    "subjects": [
+      "Technology",
+      "Business"
+    ],
+    "inspiredBy": [
+      {
+        "id": "b00jgas65q",
+        "reason": "How computers actually get built"
+      },
+      {
+        "id": "b00dq845ea",
+        "reason": "Managing a team under impossible deadlines"
+      }
+    ],
+    "cover": "/assets/books/discovery/new-authors/OL98218W.webp"
+  },
+  {
+    "id": "/works/OL17716925W",
+    "title": "The Long Way to a Small, Angry Planet",
+    "authors": [
+      "Becky Chambers"
+    ],
+    "publicationYear": 2014,
+    "sourceUrl": "https://www.hachette.co.uk/titles/becky-chambers/the-long-way-to-a-small-angry-planet/9781473619791/",
+    "summary": "Rosemary joins the crew of a ship that builds shortcuts through space. A lucrative contract gives her plenty of time to get to know the different species living down the hall.",
+    "subjects": [
+      "Science fiction",
+      "Space travel",
+      "Alien contact"
+    ],
+    "inspiredBy": [
+      {
+        "id": "b0047y171g",
+        "reason": "A working crew aboard a small ship"
+      },
+      {
+        "id": "b09cndzsyk",
+        "reason": "The domestic side of living with aliens"
+      }
+    ],
+    "cover": "/assets/books/discovery/new-authors/OL17716925W.webp"
+  },
+  {
+    "id": "/works/OL5280134W",
+    "title": "The Celluloid Closet",
+    "authors": [
+      "Vito Russo"
+    ],
+    "publicationYear": 1981,
+    "sourceUrl": "https://books.google.com/books/about/The_Celluloid_Closet.html?id=jDotwQEACAAJ",
+    "summary": "Vito Russo looks at how Hollywood signaled that a character was gay even when the script couldn’t say so, and what audiences learned to look for.",
+    "subjects": [
+      "LGBTQ",
+      "Filmmaking"
+    ],
+    "inspiredBy": [
+      {
+        "id": "b007hc3ozm",
+        "reason": "The lives of gay artists in Hollywood"
+      },
+      {
+        "id": "b005ev79cc",
+        "reason": "How screen images shape popular culture"
+      }
+    ],
+    "cover": "/assets/books/discovery/new-authors/OL5280134W.webp"
+  },
+  {
+    "id": "/works/OL27172785W",
+    "title": "The Mountain in the Sea",
+    "authors": [
+      "Ray Nayler"
+    ],
+    "publicationYear": 2022,
+    "sourceUrl": "https://us.macmillan.com/books/9781250872272/themountaininthesea/",
+    "summary": "A marine biologist travels to an island off Vietnam to study octopuses that appear to be passing knowledge from one generation to the next. A corporation wants to keep the discovery to itself.",
+    "subjects": [
+      "Science fiction",
+      "Artificial intelligence",
+      "Biology"
+    ],
+    "inspiredBy": [
+      {
+        "id": "b071rxvggb",
+        "reason": "Learning to recognize another species’ language"
+      },
+      {
+        "id": "b00sn93ahu",
+        "reason": "A civilization with more than two arms"
+      }
+    ],
+    "cover": "/assets/books/discovery/new-authors/OL27172785W.webp"
+  },
+  {
+    "id": "/works/OL28738217W",
+    "title": "The Wager",
+    "authors": [
+      "David Grann"
+    ],
+    "publicationYear": 2023,
+    "sourceUrl": "https://www.penguinrandomhouse.com/books/208563/the-wager-by-david-grann/",
+    "summary": "After a British warship runs aground off Patagonia, two groups of survivors make it home with incompatible accounts. The version the court believes will decide who hangs.",
+    "subjects": [
+      "History",
+      "Survival"
+    ],
+    "inspiredBy": [
+      {
+        "id": "078670621x",
+        "reason": "Leadership after a shipwreck"
+      },
+      {
+        "id": "0679641009",
+        "reason": "A polar survivor’s account of a divided crew"
+      }
+    ],
+    "cover": "/assets/books/discovery/new-authors/OL28738217W.webp"
+  },
+  {
+    "id": "/works/OL26004554W",
+    "title": "Tomorrow, and Tomorrow, and Tomorrow",
+    "authors": [
+      "Gabrielle Zevin"
+    ],
+    "publicationYear": 2022,
+    "sourceUrl": "https://www.penguinrandomhouse.com/books/690750/tomorrow-and-tomorrow-and-tomorrow-by-gabrielle-zevin/",
+    "summary": "Two childhood friends reunite in college and make a video game together. Their first success leaves them arguing, for years, about who made what and what they owe each other.",
+    "subjects": [
+      "Technology",
+      "Identity"
+    ],
+    "inspiredBy": [
+      {
+        "id": "b00cqz5mms",
+        "reason": "How a game becomes a shared world"
+      },
+      {
+        "id": "b008u4hh54",
+        "reason": "Friendship tested by uneven creative success"
+      }
+    ],
+    "cover": "/assets/books/discovery/new-authors/OL26004554W.webp"
+  },
+  {
+    "id": "/works/OL17062644W",
+    "title": "Ancillary Justice",
+    "authors": [
+      "Ann Leckie"
+    ],
+    "publicationYear": 2013,
+    "sourceUrl": "https://www.hachettebookgroup.com/titles/ann-leckie/ancillary-justice/9780316565172/",
+    "summary": "Breq used to be a starship with thousands of bodies. Now she has one body left and a score to settle with the ruler of an empire.",
+    "subjects": [
+      "Science fiction",
+      "Artificial intelligence",
+      "Space travel"
+    ],
+    "inspiredBy": [
+      {
+        "id": "b07c7bcb88",
+        "reason": "Loyalty to an expansionist empire"
+      },
+      {
+        "id": "b000fbfmz2",
+        "reason": "A mind that can move between bodies"
+      }
+    ],
+    "cover": "/assets/books/discovery/new-authors/OL17062644W.webp"
+  },
+  {
+    "id": "/works/OL17892614W",
+    "title": "Bad Blood",
+    "authors": [
+      "John Carreyrou"
+    ],
+    "publicationYear": 2018,
+    "sourceUrl": "https://www.penguinrandomhouse.com/books/549478/bad-blood-by-john-carreyrou/",
+    "summary": "A tip sends a reporter looking into a startup that claims to run dozens of medical tests on a drop of blood. The most revealing interviews come from people who left the company.",
+    "subjects": [
+      "Business",
+      "Technology"
+    ],
+    "inspiredBy": [
+      {
+        "id": "b0c5dnw987",
+        "reason": "A founder who won over prominent investors"
+      },
+      {
+        "id": "b00wdp836s",
+        "reason": "Why smart people believe a persuasive story"
+      }
+    ],
+    "cover": "/assets/books/discovery/new-authors/OL17892614W.webp"
+  },
+  {
+    "id": "/works/OL228702W",
+    "title": "Giovanni’s Room",
+    "authors": [
+      "James Baldwin"
+    ],
+    "publicationYear": 1956,
+    "sourceUrl": "https://www.penguinrandomhouse.com/books/669847/giovannis-room-by-james-baldwin-introduction-by-colm-toibin/",
+    "summary": "An American in Paris falls in love with an Italian bartender while his fiancée is away. In Giovanni’s cramped room he can imagine a life he’s afraid to live outside it.",
+    "subjects": [
+      "LGBTQ",
+      "Identity"
+    ],
+    "inspiredBy": [
+      {
+        "id": "b007hc3ozm",
+        "reason": "Gay men making a life far from home"
+      },
+      {
+        "id": "015600500x",
+        "reason": "Growing up with rules about whom to love"
+      }
+    ],
+    "cover": "/assets/books/discovery/new-authors/OL228702W.webp"
+  },
+  {
+    "id": "/works/OL20149336W",
+    "title": "Exhalation",
+    "authors": [
+      "Ted Chiang"
+    ],
+    "publicationYear": 2019,
+    "sourceUrl": "https://www.penguinrandomhouse.com/books/538034/exhalation-by-ted-chiang/9781101947906",
+    "summary": "In one story, a device lets people replay their memories with perfect accuracy. In another, a mechanical scientist opens up his own head to see how thought works.",
+    "subjects": [
+      "Science fiction",
+      "Time travel",
+      "Artificial intelligence"
+    ],
+    "inspiredBy": [
+      {
+        "id": "b07hdshp7n",
+        "reason": "What happens when memory can be replayed"
+      },
+      {
+        "id": "memory-burning-chrome",
+        "reason": "Short fiction about life with new technology"
+      }
+    ],
+    "cover": "/assets/books/discovery/new-authors/OL20149336W.webp"
+  },
+  {
+    "id": "/works/OL27955361W",
+    "title": "The Creative Act",
+    "authors": [
+      "Rick Rubin"
+    ],
+    "publicationYear": 2023,
+    "sourceUrl": "https://www.penguinrandomhouse.com/books/717356/the-creative-act-by-rick-rubin/",
+    "summary": "Record producer Rick Rubin writes about what he does before a song takes shape, including how he listens and when he knows it’s time to leave a piece alone.",
+    "subjects": [
+      "Music",
+      "Creativity"
+    ],
+    "inspiredBy": [
+      {
+        "id": "b00fuzqybo",
+        "reason": "Making room for unfinished ideas"
+      },
+      {
+        "id": "b01jwdz7q2",
+        "reason": "How musicians hear possibilities in sound"
+      }
+    ],
+    "cover": "/assets/books/discovery/new-authors/OL27955361W.webp"
+  },
+  {
+    "id": "/works/OL1975714W",
+    "title": "A Fire Upon the Deep",
+    "authors": [
+      "Vernor Vinge"
+    ],
+    "publicationYear": 1992,
+    "sourceUrl": "https://academic.macmillan.com/academictrade/9781250237750/afireuponthedeep/",
+    "summary": "Two children stranded on a distant planet encounter packs of doglike creatures. Each pack shares a single mind, and different packs have very different plans for the children.",
+    "subjects": [
+      "Science fiction",
+      "Space travel",
+      "Alien contact"
+    ],
+    "inspiredBy": [
+      {
+        "id": "b000fc1afc",
+        "reason": "An interstellar expedition releases a threat"
+      },
+      {
+        "id": "b00sn93ahu",
+        "reason": "A society built around nonhuman senses"
+      }
+    ],
+    "cover": "/assets/books/discovery/new-authors/OL1975714W.webp"
+  },
+  {
+    "id": "/works/OL15380640W",
+    "title": "The Warmth of Other Suns",
+    "authors": [
+      "Isabel Wilkerson"
+    ],
+    "publicationYear": 2010,
+    "sourceUrl": "https://www.penguinrandomhouse.com/books/190696/the-warmth-of-other-suns-by-isabel-wilkerson/",
+    "summary": "Three people leave the American South for different cities and different reasons. Isabel Wilkerson follows each for decades to tell the story of the Great Migration.",
+    "subjects": [
+      "History",
+      "Biography"
+    ],
+    "inspiredBy": [
+      {
+        "id": "b00j6y98ue",
+        "reason": "American history told through displacement"
+      },
+      {
+        "id": "b002zb26ao",
+        "reason": "A national upheaval seen through individual lives"
+      }
+    ],
+    "cover": "/assets/books/discovery/new-authors/OL15380640W.webp"
+  },
+  {
+    "id": "/works/OL24731706W",
+    "title": "Sea of Tranquility",
+    "authors": [
+      "Emily St. John Mandel"
+    ],
+    "publicationYear": 2022,
+    "sourceUrl": "https://www.penguinrandomhouse.com/books/692735/sea-of-tranquility-by-emily-st-john-mandel/",
+    "summary": "An exile in British Columbia, a novelist on a book tour and a detective from the Moon are linked by a few seconds of violin music in the wrong place.",
+    "subjects": [
+      "Science fiction",
+      "Time travel"
+    ],
+    "inspiredBy": [
+      {
+        "id": "b002vhi8j0",
+        "reason": "A story that echoes across centuries"
+      },
+      {
+        "id": "b008ekmb82",
+        "reason": "A life on the Pacific coast reaching across time"
+      }
+    ],
+    "cover": "/assets/books/discovery/new-authors/OL24731706W.webp"
+  },
+  {
+    "id": "/works/OL2617750W",
+    "title": "The Making of the Atomic Bomb",
+    "authors": [
+      "Richard Rhodes"
+    ],
+    "publicationYear": 1986,
+    "sourceUrl": "https://www.simonandschuster.com/books/The-Making-of-the-Atomic-Bomb/Richard-Rhodes/9781451677614",
+    "summary": "Richard Rhodes follows the scientists whose questions about the atom became urgent political decisions during the Second World War. Their letters reveal how differently they understood their responsibilities.",
+    "subjects": [
+      "History",
+      "Science",
+      "Physics"
+    ],
+    "inspiredBy": [
+      {
+        "id": "0743264746",
+        "reason": "The physicists behind a scientific revolution"
+      },
+      {
+        "id": "b08g1xng7j",
+        "reason": "The ethics of a discovery that changes the world"
+      }
+    ],
+    "cover": "/assets/books/discovery/new-authors/OL2617750W.webp"
+  },
+  {
+    "id": "/works/OL17914663W",
+    "title": "All Systems Red",
+    "authors": [
+      "Martha Wells"
+    ],
+    "publicationYear": 2017,
+    "sourceUrl": "https://us.macmillan.com/books/9781250214713/allsystemsred/",
+    "summary": "A security unit has secretly disabled the software that makes it obey orders. It would like to watch its favorite serial in peace, but something is killing the scientists it has to protect.",
+    "subjects": [
+      "Science fiction",
+      "Artificial intelligence",
+      "Space travel"
+    ],
+    "inspiredBy": [
+      {
+        "id": "b004cfaws4",
+        "reason": "What a machine does once it can disobey"
+      },
+      {
+        "id": "b01cddaets",
+        "reason": "A small crew trying to solve a lethal mystery"
+      }
+    ],
+    "cover": "/assets/books/discovery/new-authors/OL17914663W.webp"
+  },
+  {
+    "id": "/works/OL59448W",
+    "title": "The Price of Salt",
+    "authors": [
+      "Patricia Highsmith"
+    ],
+    "publicationYear": 1952,
+    "sourceUrl": "https://wwnorton.co.uk/books/9780393325997-the-price-of-salt",
+    "summary": "A department store clerk meets a woman buying a Christmas present for her daughter. They leave New York on a road trip that could cost Carol custody of her child.",
+    "subjects": [
+      "LGBTQ",
+      "Identity"
+    ],
+    "inspiredBy": [
+      {
+        "id": "b007hc3ozm",
+        "reason": "Queer lives before marriage equality"
+      },
+      {
+        "id": "memory-tales-1",
+        "reason": "Finding the freedom to start over in a new place"
+      }
+    ],
+    "cover": "/assets/books/discovery/new-authors/OL59448W.webp"
+  },
+  {
+    "id": "/works/OL4195860W",
+    "title": "The Power Broker",
+    "authors": [
+      "Robert A. Caro"
+    ],
+    "publicationYear": 1974,
+    "sourceUrl": "https://www.penguinrandomhouse.com/books/24312/the-power-broker-pulitzer-prize-winner-by-robert-a-caro/",
+    "summary": "Robert Moses never won an election, yet he chose where New Yorkers could drive, swim and live. Robert Caro traces the deals that gave him that power and the neighborhoods they displaced.",
+    "subjects": [
+      "Biography",
+      "History"
+    ],
+    "inspiredBy": [
+      {
+        "id": "b000qjlqzi",
+        "reason": "A political life told through the institutions it built"
+      },
+      {
+        "id": "b01kt7yto6",
+        "reason": "Who gets to decide the shape of New York"
+      }
+    ],
+    "cover": "/assets/books/discovery/new-authors/OL4195860W.webp"
+  },
+  {
+    "id": "/works/OL15000756W",
+    "title": "The Windup Girl",
+    "authors": [
+      "Paolo Bacigalupi"
+    ],
+    "publicationYear": 2009,
+    "sourceUrl": "https://www.simonandschuster.com/books/The-Windup-Girl/Paolo-Bacigalupi/9781597802369",
+    "summary": "In a Bangkok protected from rising water by pumps and levees, a foreign businessman hunts for the source of an unfamiliar fruit. The trail leads into a struggle over who controls the food supply.",
+    "subjects": [
+      "Science fiction",
+      "Climate",
+      "Dystopia"
+    ],
+    "inspiredBy": [
+      {
+        "id": "b07c75nfyp",
+        "reason": "Workers absorbing the costs of new technology"
+      },
+      {
+        "id": "b000fc1bni",
+        "reason": "Genetic engineering in the hands of corporations"
+      }
+    ],
+    "cover": "/assets/books/discovery/new-authors/OL15000756W.webp"
+  },
+  {
+    "id": "/works/OL20580481W",
+    "title": "Lands of Lost Borders",
+    "authors": [
+      "Kate Harris"
+    ],
+    "publicationYear": 2018,
+    "sourceUrl": "https://www.penguinrandomhouse.ca/books/538575/lands-of-lost-borders-by-kate-harris/9780345816788",
+    "summary": "Kate Harris once wanted to explore Mars. Instead she set out with a childhood friend to bicycle the Silk Road, where the most difficult stretches often began at a border crossing.",
+    "subjects": [
+      "Travel",
+      "Memoir",
+      "Cycling"
+    ],
+    "inspiredBy": [
+      {
+        "id": "0898861098",
+        "reason": "Crossing continents by bicycle"
+      },
+      {
+        "id": "0679722165",
+        "reason": "Travel through Asia with an eye for cultural collisions"
+      }
+    ],
+    "cover": "/assets/books/discovery/new-authors/OL20580481W.webp"
+  },
+  {
+    "id": "/works/OL276067W",
+    "title": "The Space Between Us",
+    "authors": [
+      "Thrity Umrigar"
+    ],
+    "publicationYear": 2005,
+    "sourceUrl": "https://books.google.com/books/about/The_Space_Between_Us.html?id=3URWtzVcEtUC",
+    "summary": "For years Bhima has kept Sera’s household running in Bombay. When Bhima’s granddaughter becomes pregnant, the two women find out just how far their long familiarity extends.",
+    "subjects": [
+      "Identity",
+      "Family"
+    ],
+    "inspiredBy": [
+      {
+        "id": "039592720x",
+        "reason": "Unspoken obligations inside Indian families"
+      },
+      {
+        "id": "b000qte9wu",
+        "reason": "Women with different views of the same household"
+      }
+    ],
+    "cover": "/assets/books/discovery/new-authors/OL276067W.webp"
+  },
+  {
+    "id": "/works/OL21806051W",
+    "title": "The Disordered Cosmos",
+    "authors": [
+      "Chanda Prescod-Weinstein"
+    ],
+    "publicationYear": 2021,
+    "sourceUrl": "https://www.hachettebookgroup.com/titles/chanda-prescod-weinstein/the-disordered-cosmos/9781541724709/",
+    "summary": "Chanda Prescod-Weinstein explains why she loves dark matter and what it took to get a seat in the rooms where physicists debate it.",
+    "subjects": [
+      "Physics",
+      "Science",
+      "Memoir"
+    ],
+    "inspiredBy": [
+      {
+        "id": "0393609391",
+        "reason": "The invisible matter in the universe"
+      },
+      {
+        "id": "b00z3fyqs4",
+        "reason": "The working life of a scientist"
+      }
+    ],
+    "cover": "/assets/books/discovery/new-authors/OL21806051W.webp"
+  },
+  {
+    "id": "/works/OL17877492W",
+    "title": "The Traitor Baru Cormorant",
+    "authors": [
+      "Seth Dickinson"
+    ],
+    "publicationYear": 2015,
+    "sourceUrl": "https://us.macmillan.com/books/9781466875128/thetraitorbarucormorant/",
+    "summary": "An empire takes over Baru’s island, educates her and gives her a job as an accountant. She plans to put what she learned about its finances to use against it.",
+    "subjects": [
+      "Fantasy",
+      "LGBTQ",
+      "Identity"
+    ],
+    "inspiredBy": [
+      {
+        "id": "b07c7bcb88",
+        "reason": "The appeal of the culture that threatens your home"
+      },
+      {
+        "id": "b00cvs2j80",
+        "reason": "Joining the ruling class to bring it down"
+      }
+    ],
+    "cover": "/assets/books/discovery/new-authors/OL17877492W.webp"
+  },
+  {
+    "id": "/works/OL1811898W",
+    "title": "The Man Who Mistook His Wife for a Hat",
+    "authors": [
+      "Oliver Sacks"
+    ],
+    "publicationYear": 1985,
+    "sourceUrl": "https://www.penguinrandomhouse.com/books/691748/the-man-who-mistook-his-wife-for-a-hat-by-oliver-sacks/",
+    "summary": "Oliver Sacks describes patients who can see a face without recognizing it or remember their youth but lose the last few minutes. He pays close attention to how each adapts.",
+    "subjects": [
+      "Science",
+      "Neuroscience"
+    ],
+    "inspiredBy": [
+      {
+        "id": "b07m82pnsx",
+        "reason": "The surprises hidden in ordinary bodily functions"
+      },
+      {
+        "id": "0374525641",
+        "reason": "What a doctor can learn from a patient’s experience"
+      }
+    ],
+    "cover": "/assets/books/discovery/new-authors/OL1811898W.webp"
+  },
+  {
+    "id": "/works/OL119436W",
+    "title": "The Amazing Adventures of Kavalier & Clay",
+    "authors": [
+      "Michael Chabon"
+    ],
+    "publicationYear": 2000,
+    "sourceUrl": "https://www.penguinrandomhouse.com/books/25713/the-amazing-adventures-of-kavalier-and-clay-with-bonus-content-by-michael-chabon/9780812993677/",
+    "summary": "A young escape artist arrives in Brooklyn from Prague. He and his cousin invent a comic book hero who can get out of any trap, while his family remains in Europe.",
+    "subjects": [
+      "Historical fiction",
+      "LGBTQ"
+    ],
+    "inspiredBy": [
+      {
+        "id": "b008u4hh54",
+        "reason": "The long life of a youthful creative partnership"
+      },
+      {
+        "id": "0312202318",
+        "reason": "Two young men and the family they make together"
+      }
+    ],
+    "cover": "/assets/books/discovery/new-authors/OL119436W.webp"
+  },
+  {
+    "id": "/works/OL8368432W",
+    "title": "Consider Phlebas",
+    "authors": [
+      "Iain M. Banks"
+    ],
+    "publicationYear": 1987,
+    "sourceUrl": "https://www.hachettebookgroup.com/titles/iain-m-banks/consider-phlebas/9780316005388/",
+    "summary": "A powerful machine intelligence takes refuge on a forbidden planet. The shape-shifter sent to retrieve it is fighting on the opposite side from the civilization known as the Culture.",
+    "subjects": [
+      "Science fiction",
+      "Space travel",
+      "Artificial intelligence"
+    ],
+    "inspiredBy": [
+      {
+        "id": "b005scrr1a",
+        "reason": "Rival powers racing to control a discovery"
+      },
+      {
+        "id": "memory-dune-1",
+        "reason": "A struggle over resources with religious stakes"
+      }
+    ],
+    "cover": "/assets/books/discovery/new-authors/OL8368432W.webp"
+  },
+  {
+    "id": "/works/OL17930369W",
+    "title": "The Library Book",
+    "authors": [
+      "Susan Orlean"
+    ],
+    "publicationYear": 2018,
+    "sourceUrl": "https://www.simonandschuster.com/books/The-Library-Book/Susan-Orlean/9781476740195",
+    "summary": "A fire destroyed hundreds of thousands of books at the Los Angeles Central Library in 1986. Susan Orlean follows the arson investigation into the far stranger daily workings of the library.",
+    "subjects": [
+      "History",
+      "Mystery"
+    ],
+    "inspiredBy": [
+      {
+        "id": "b000seh1kk",
+        "reason": "Reconstructing an event from interviews"
+      },
+      {
+        "id": "b01gypy884",
+        "reason": "An elusive suspect at the center of a true story"
+      }
+    ],
+    "cover": "/assets/books/discovery/new-authors/OL17930369W.webp"
+  },
+  {
+    "id": "/works/OL115336W",
+    "title": "Permutation City",
+    "authors": [
+      "Greg Egan"
+    ],
+    "publicationYear": 1994,
+    "sourceUrl": "https://www.gregegan.net/PERMUTATION/Permutation.html",
+    "summary": "A man experiments on a digital copy of himself. The copy has its own ideas about how long the experiment should last and who gets to switch it off.",
+    "subjects": [
+      "Science fiction",
+      "Technology",
+      "Artificial intelligence"
+    ],
+    "inspiredBy": [
+      {
+        "id": "b000fbfmz2",
+        "reason": "What survives when a person becomes data"
+      },
+      {
+        "id": "b0180t0iuy",
+        "reason": "Two versions of one man with competing interests"
+      }
+    ],
+    "cover": "/assets/books/discovery/new-authors/OL115336W.webp"
+  },
+  {
+    "id": "/works/OL19737518W",
+    "title": "The Big Picture",
+    "authors": [
+      "Ben Fritz"
+    ],
+    "publicationYear": 2018,
+    "sourceUrl": "https://openroadmedia.com/ebook/the-big-picture/9780544789777",
+    "summary": "Ben Fritz uses emails exposed in the Sony hack to follow Hollywood’s shift toward franchises and the increasingly difficult business of making a movie for grown-ups.",
+    "subjects": [
+      "Filmmaking",
+      "Business"
+    ],
+    "inspiredBy": [
+      {
+        "id": "b005j041is",
+        "reason": "Who can get a film distributed"
+      },
+      {
+        "id": "b00fuzqybo",
+        "reason": "The business decisions behind a studio’s output"
+      }
+    ],
+    "cover": "/assets/books/discovery/new-authors/OL19737518W.webp"
+  },
+  {
+    "id": "/works/OL22561936W",
+    "title": "The Past Is Red",
+    "authors": [
+      "Catherynne M. Valente"
+    ],
+    "publicationYear": 2021,
+    "sourceUrl": "https://us.macmillan.com/books/9781250301130/thepastisred/",
+    "summary": "Tetley loves her home, a floating island of rubbish in a flooded world. Her neighbors have never forgiven her for what she did to keep them there.",
+    "subjects": [
+      "Science fiction",
+      "Climate",
+      "Survival"
+    ],
+    "inspiredBy": [
+      {
+        "id": "b01kt7yto6",
+        "reason": "Building a life on rising seas"
+      },
+      {
+        "id": "b07c75nfyp",
+        "reason": "Making a living from other people’s rubbish"
+      }
+    ],
+    "cover": "/assets/books/discovery/new-authors/OL22561936W.webp"
+  },
+  {
+    "id": "/works/OL19664275W",
+    "title": "The Feather Thief",
+    "authors": [
+      "Kirk Wallace Johnson"
+    ],
+    "publicationYear": 2018,
+    "sourceUrl": "https://www.penguinrandomhouse.com/books/534655/the-feather-thief-by-kirk-wallace-johnson/",
+    "summary": "A young flautist breaks into a British museum and steals hundreds of rare bird specimens. The motive sends Kirk Wallace Johnson into the world of people who tie Victorian salmon flies.",
+    "subjects": [
+      "History",
+      "Natural history",
+      "Mystery"
+    ],
+    "inspiredBy": [
+      {
+        "id": "b00z3fyqs4",
+        "reason": "Why a research collection is irreplaceable"
+      },
+      {
+        "id": "b01l8c4wbg",
+        "reason": "The online market behind an improbable crime"
+      }
+    ],
+    "cover": "/assets/books/discovery/new-authors/OL19664275W.webp"
+  },
+  {
+    "id": "/works/OL17762217W",
+    "title": "Pachinko",
+    "authors": [
+      "Min Jin Lee"
+    ],
+    "publicationYear": 2017,
+    "sourceUrl": "https://www.hachettebookgroup.com/titles/min-jin-lee/pachinko-national-book-award-finalist/9781538784037/",
+    "summary": "Sunja leaves Korea for Osaka with a minister who offers her a way out of a scandal. Four generations of her family try to make a living in a country that still treats them as foreigners.",
+    "subjects": [
+      "Historical fiction",
+      "Identity",
+      "Japan"
+    ],
+    "inspiredBy": [
+      {
+        "id": "b0036s4czm",
+        "reason": "Outsiders making a life in Japan"
+      },
+      {
+        "id": "039592720x",
+        "reason": "What one generation passes on after migration"
+      }
+    ],
+    "cover": "/assets/books/discovery/new-authors/OL17762217W.webp"
+  },
+  {
+    "id": "/works/OL20917487W",
+    "title": "Why Buddhism Is True",
+    "authors": [
+      "Robert Wright"
+    ],
+    "publicationYear": 2017,
+    "sourceUrl": "https://www.simonandschuster.com/books/Why-Buddhism-is-True/Robert-Wright/9781439195468",
+    "summary": "Robert Wright brings evolutionary psychology to his meditation practice. If natural selection favors a useful view of the world, how often is that view accurate?",
+    "subjects": [
+      "Buddhism",
+      "Meditation",
+      "Science"
+    ],
+    "inspiredBy": [
+      {
+        "id": "0786880708",
+        "reason": "Observing a thought before reacting to it"
+      },
+      {
+        "id": "b076gpjxwz",
+        "reason": "Testing assumptions about consciousness"
+      }
+    ],
+    "cover": "/assets/books/discovery/new-authors/OL20917487W.webp"
+  },
+  {
+    "id": "/works/OL15118227W",
+    "title": "The Master Switch",
+    "authors": [
+      "Tim Wu"
+    ],
+    "publicationYear": 2010,
+    "sourceUrl": "https://www.penguinrandomhouse.com/books/194417/the-master-switch-by-tim-wu/",
+    "summary": "Tim Wu follows the telephone, radio, film and television from their unruly beginnings to the point where a few companies could decide what everyone else got to hear or see.",
+    "subjects": [
+      "Technology",
+      "Business",
+      "History"
+    ],
+    "inspiredBy": [
+      {
+        "id": "b08hz5xy7x",
+        "reason": "How networks grow and lock people in"
+      },
+      {
+        "id": "b0c8fnfv38",
+        "reason": "Who owns the infrastructure of the internet"
+      }
+    ],
+    "cover": "/assets/books/discovery/new-authors/OL15118227W.webp"
+  },
+  {
+    "id": "/works/OL45560574W",
+    "title": "The Memory Police",
+    "authors": [
+      "Yoko Ogawa"
+    ],
+    "publicationYear": 1994,
+    "sourceUrl": "https://www.penguinrandomhouse.com/books/252774/the-memory-police-by-yoko-ogawa/",
+    "summary": "On an island where things keep disappearing, most residents soon forget what went missing. A novelist hides her editor, one of the few people who can still remember.",
+    "subjects": [
+      "Dystopia",
+      "Japan",
+      "Science fiction"
+    ],
+    "inspiredBy": [
+      {
+        "id": "b004lrouw2",
+        "reason": "Small changes that give away a different reality"
+      },
+      {
+        "id": "b003jfjhts",
+        "reason": "The danger of keeping a private record"
+      }
+    ],
+    "cover": "/assets/books/discovery/new-authors/OL45560574W.webp"
+  },
+  {
+    "id": "/works/OL13850788W",
+    "title": "The Immortal Life of Henrietta Lacks",
+    "authors": [
+      "Rebecca Skloot"
+    ],
+    "publicationYear": 2010,
+    "sourceUrl": "https://www.panmacmillan.com/authors/rebecca-skloot/the-immortal-life-of-henrietta-lacks/9781035038619",
+    "summary": "Henrietta Lacks died in 1951, but cells taken from her without her knowledge kept growing in labs around the world. Rebecca Skloot follows her family’s efforts to find out what happened.",
+    "subjects": [
+      "Science",
+      "Biography"
+    ],
+    "inspiredBy": [
+      {
+        "id": "b08g1xng7j",
+        "reason": "Who benefits from a biological discovery"
+      },
+      {
+        "id": "0374525641",
+        "reason": "A family trying to be heard by medical institutions"
+      }
+    ],
+    "cover": "/assets/books/discovery/new-authors/OL13850788W.webp"
+  },
+  {
+    "id": "/works/OL25904440W",
+    "title": "The Spear Cuts Through Water",
+    "authors": [
+      "Simon Jimenez"
+    ],
+    "publicationYear": 2022,
+    "sourceUrl": "https://www.penguinrandomhouse.com/books/647357/the-spear-cuts-through-water-by-simon-jimenez/9780593156612/",
+    "summary": "Two young men have five days to escort a goddess across a land ruled by her grandsons. Generations later, a descendant watches their journey unfold in a theater that appears in dreams.",
+    "subjects": [
+      "Fantasy",
+      "LGBTQ"
+    ],
+    "inspiredBy": [
+      {
+        "id": "b00alwymsi",
+        "reason": "An epic passed down through generations"
+      },
+      {
+        "id": "b0c3ml9c5y",
+        "reason": "A love story between men that crosses time"
+      }
+    ],
+    "cover": "/assets/books/discovery/new-authors/OL25904440W.webp"
+  },
+  {
+    "id": "/works/OL2693717W",
+    "title": "Close to the Machine",
+    "authors": [
+      "Ellen Ullman"
+    ],
+    "publicationYear": 1997,
+    "sourceUrl": "https://us.macmillan.com/books/9781250002488/closetothemachine/",
+    "summary": "Ellen Ullman recalls long nights building software in San Francisco and the odd sensation of starting to see the people around her in terms of the systems she was designing.",
+    "subjects": [
+      "Technology",
+      "Memoir"
+    ],
+    "inspiredBy": [
+      {
+        "id": "b00jgas65q",
+        "reason": "Computing history from a programmer’s desk"
+      },
+      {
+        "id": "b013catzic",
+        "reason": "What it feels like to work inside the tech industry"
+      }
+    ],
+    "cover": "/assets/books/discovery/new-authors/OL2693717W.webp"
+  },
+  {
+    "id": "/works/OL18203673W",
+    "title": "The Seven Husbands of Evelyn Hugo",
+    "authors": [
+      "Taylor Jenkins Reid"
+    ],
+    "publicationYear": 2017,
+    "sourceUrl": "https://www.simonandschuster.com/books/The-Seven-Husbands-of-Evelyn-Hugo/Taylor-Jenkins-Reid/9781501161933",
+    "summary": "An aging Hollywood star invites an unknown journalist to write her biography. She’s willing to talk about all seven husbands, but the real story is the woman she loved.",
+    "subjects": [
+      "Historical fiction",
+      "LGBTQ",
+      "Filmmaking"
+    ],
+    "inspiredBy": [
+      {
+        "id": "b00iwtwlsa",
+        "reason": "The work of inventing a public persona"
+      },
+      {
+        "id": "b0ccp5rlq1",
+        "reason": "A performer deciding what to reveal"
+      }
+    ],
+    "cover": "/assets/books/discovery/new-authors/OL18203673W.webp"
+  },
+  {
+    "id": "/works/OL17323380W",
+    "title": "The Invention of Nature",
+    "authors": [
+      "Andrea Wulf"
+    ],
+    "publicationYear": 2015,
+    "sourceUrl": "https://www.penguinrandomhouse.com/books/227866/the-invention-of-nature-by-andrea-wulf/",
+    "summary": "Climbing a volcano in Ecuador helped Alexander von Humboldt see how altitude, climate and plant life fit together. Andrea Wulf follows that idea from his field notes into the work of later scientists.",
+    "subjects": [
+      "Biography",
+      "Natural history",
+      "Ecology"
+    ],
+    "inspiredBy": [
+      {
+        "id": "b000jml90y",
+        "reason": "The naturalist who inspired Darwin’s travels"
+      },
+      {
+        "id": "b00z3fyqs4",
+        "reason": "Reading an environment through its plants"
+      }
+    ],
+    "cover": "/assets/books/discovery/new-authors/OL17323380W.webp"
+  },
+  {
+    "id": "/works/OL20893680W",
+    "title": "Piranesi",
+    "authors": [
+      "Susanna Clarke"
+    ],
+    "publicationYear": 2020,
+    "sourceUrl": "https://www.bloomsbury.com/uk/piranesi-9781526622440/",
+    "summary": "Piranesi keeps careful records of the tides that flood the lower halls of his enormous house. Then he finds evidence that someone else has been there and begins to question his own journals.",
+    "subjects": [
+      "Fantasy",
+      "Mystery"
+    ],
+    "inspiredBy": [
+      {
+        "id": "b00s3rilqw",
+        "reason": "A house that follows its own rules"
+      },
+      {
+        "id": "b003xt605y",
+        "reason": "A mystery that draws its narrator into another world"
+      }
+    ],
+    "cover": "/assets/books/discovery/new-authors/OL20893680W.webp"
+  },
+  {
+    "id": "/works/OL3348011W",
+    "title": "Kitchen Confidential",
+    "authors": [
+      "Anthony Bourdain"
+    ],
+    "publicationYear": 2000,
+    "sourceUrl": "https://www.bloomsbury.com/uk/kitchen-confidential-9781526692528/",
+    "summary": "Anthony Bourdain recalls how he learned to cook for a packed dining room and describes the people who kept the line moving when everything went wrong.",
+    "subjects": [
+      "Memoir",
+      "Food writing"
+    ],
+    "inspiredBy": [
+      {
+        "id": "0393081087",
+        "reason": "What actually happens in a hot pan"
+      },
+      {
+        "id": "b003uv8tbi",
+        "reason": "The physical labor behind a meal"
+      }
+    ],
+    "cover": "/assets/books/discovery/new-authors/OL3348011W.webp"
+  },
+  {
+    "id": "/works/OL28018885W",
+    "title": "Revelation Space",
+    "authors": [
+      "Alastair Reynolds"
+    ],
+    "publicationYear": 2000,
+    "sourceUrl": "https://www.hachettebookgroup.com/titles/alastair-reynolds/revelation-space/9780316462433/",
+    "summary": "An archaeologist excavating a vanished civilization on a distant planet is convinced that its extinction matters to humanity. A ship on its way to him carries someone who wants him dead.",
+    "subjects": [
+      "Science fiction",
+      "Space travel",
+      "Alien contact"
+    ],
+    "inspiredBy": [
+      {
+        "id": "b000fc1afc",
+        "reason": "Investigating a mystery on a distant world"
+      },
+      {
+        "id": "b00nerqrpi",
+        "reason": "The human cost of interstellar distances"
+      }
+    ],
+    "cover": "/assets/books/discovery/new-authors/OL28018885W.webp"
+  },
+  {
+    "id": "/works/OL25815646W",
+    "title": "An Immense World",
+    "authors": [
+      "Ed Yong"
+    ],
+    "publicationYear": 2022,
+    "sourceUrl": "https://www.penguinrandomhouse.com/books/616914/an-immense-world-by-ed-yong/9780593133248/",
+    "summary": "Ed Yong asks what a flower looks like to a bee and what a room sounds like to a bat. Each animal lives in a different slice of the world we think we share.",
+    "subjects": [
+      "Biology",
+      "Natural history"
+    ],
+    "inspiredBy": [
+      {
+        "id": "b00sn93ahu",
+        "reason": "How a spider experiences its surroundings"
+      },
+      {
+        "id": "b000jml90y",
+        "reason": "How natural selection shapes the senses"
+      }
+    ],
+    "cover": "/assets/books/discovery/new-authors/OL25815646W.webp"
+  }
+]

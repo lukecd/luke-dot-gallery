@@ -7,30 +7,29 @@ import styles from "../books.module.css";
 import discoveryStyles from "../discovery.module.css";
 import searchStyles from "./LibrarySearchResults.module.css";
 
-export function LibrarySearchResults({ matches, candidates, books, onSelect, onAuthor, onClear }: {
+export function LibrarySearchResults({ matches, suggestions, correction, books, onSelect, onAuthor }: {
   matches: Book[];
-  candidates: DiscoveryBook[];
+  suggestions: DiscoveryBook[];
+  correction: string;
   books: Book[];
   onSelect: (id: string) => void;
   onAuthor: (author: string) => void;
-  onClear: () => void;
 }) {
-  const [limit, setLimit] = useState(24);
-  const total = matches.length + candidates.length;
+  const [bookLimit, setBookLimit] = useState(24);
+  const [suggestionLimit, setSuggestionLimit] = useState(24);
+  const total = matches.length + suggestions.length;
   return <section aria-label="Search results" className={searchStyles.results}>
-    <div className={styles.collectionSummary}>
-      <span role="status" aria-live="polite">{total} {total === 1 ? "result" : "results"} across Books and What’s next</span>
-      <button className={styles.textButton} onClick={onClear}>Clear search</button>
-    </div>
+    {correction && <p className={searchStyles.correction}>Showing results for <strong>“{correction}”</strong></p>}
     {matches.length > 0 && <section aria-labelledby="search-library-heading">
-      <h2 id="search-library-heading" className={searchStyles.heading}>Books I’ve read</h2>
-      <div className={styles.bookGrid}>{matches.slice(0, limit).map(book => <BookCard key={book.id} book={book} onSelect={onSelect} onAuthor={onAuthor} />)}</div>
+      <h2 id="search-library-heading" className={searchStyles.heading}>Books I’ve read <span>{matches.length}</span></h2>
+      <div className={styles.bookGrid}>{matches.slice(0, bookLimit).map(book => <BookCard key={book.id} book={book} onSelect={onSelect} onAuthor={onAuthor} />)}</div>
+      {matches.length > bookLimit && <button className={discoveryStyles.more} onClick={() => setBookLimit(bookLimit + 24)}>Show more books</button>}
     </section>}
-    {candidates.length > 0 && <section aria-labelledby="search-discovery-heading">
-      <h2 id="search-discovery-heading" className={searchStyles.heading}>What’s next</h2>
-      <div className={discoveryStyles.grid}>{candidates.slice(0, limit).map(candidate => <DiscoveryCard key={candidate.id} candidate={candidate} books={books} onSelect={onSelect} onAuthor={onAuthor} />)}</div>
+    {suggestions.length > 0 && <section aria-labelledby="search-discovery-heading">
+      <h2 id="search-discovery-heading" className={searchStyles.heading}>What’s next <span>{suggestions.length}</span></h2>
+      <div className={discoveryStyles.grid}>{suggestions.slice(0, suggestionLimit).map(candidate => <DiscoveryCard key={candidate.id} candidate={candidate} books={books} onSelect={onSelect} onAuthor={onAuthor} />)}</div>
+      {suggestions.length > suggestionLimit && <button className={discoveryStyles.more} onClick={() => setSuggestionLimit(suggestionLimit + 24)}>Show more suggestions</button>}
     </section>}
-    {!total && <div className={styles.empty}><h2>No books found.</h2><p>Try another title, author, series, or subject.</p><button className={styles.primaryButton} onClick={onClear}>Clear search</button></div>}
-    {(matches.length > limit || candidates.length > limit) && <button className={discoveryStyles.more} onClick={() => setLimit(limit + 24)}>Show more results</button>}
+    {!total && <div className={styles.empty}><h2>No books found.</h2><p>Try a title, author, series, or theme.</p></div>}
   </section>;
 }

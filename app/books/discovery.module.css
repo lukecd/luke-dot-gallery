@@ -5,17 +5,17 @@
 .heading .checked { text-align:right; font-size:10px; white-space:nowrap; color:var(--muted); }
 .checked span { display:block; margin-top:3px; }
 .filters { display:flex;flex-wrap:wrap;gap:8px;margin:25px 0 14px; }
-.filters button { border:1px solid var(--rule);background:transparent;padding:7px 12px;font-size:11px; }
+.filters button { min-height:42px; border:1px solid var(--rule);background:transparent;padding:7px 12px;font-size:14px; }
 .filters button[aria-pressed=true] { background:var(--teal);color:var(--paper);border-color:var(--teal); }
-.note { font-size:10px;color:var(--muted); }
+.note { font-size:13px;color:var(--muted); }
 .grid { display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:24px; }
-.card { border:1px solid var(--rule);padding:24px;display:flex;gap:22px;align-items:start; background:#efe6cc; }
+.card, .newCard { border:1px solid var(--rule);padding:24px;display:flex;gap:22px;align-items:start; background:#efe6cc; }
 .cardBody { min-width:0;flex:1; }
 .coverLink { flex: 0 0 140px; }
 .cover { width:140px;height:210px;object-fit:contain;object-position:top; }
 .reason { font-size:10px;line-height:1.6;color:var(--teal);margin-bottom:12px!important; }
-.card h3 { font:600 30px/1.05 var(--font-barlow-condensed),sans-serif; }
-.card h3 a { text-decoration:none; }
+:is(.card, .newCard) h3 { font:600 30px/1.05 var(--font-barlow-condensed),sans-serif; }
+:is(.card, .newCard) h3 a { text-decoration:none; }
 .author { font-size:11px;margin-top:8px!important; }
 .meta { font-size:10px;color:var(--muted);margin:12px 0!important; }
 .source { font-size:11px; }
@@ -25,4 +25,54 @@
 .explanation summary { cursor:pointer; }
 .explanation p { margin-top:10px;line-height:1.8; }
 @media(max-width:1000px) { .grid {grid-template-columns:1fr;} }
-@media(max-width:600px) { .heading {display:block;} .heading h2 {font-size:34px;} .heading .checked {text-align:left;} .card {padding:18px;gap:15px;} .coverLink {flex-basis:100px;} .cover {width:100px;height:150px;} .card h3 {font-size:25px;} .filters button {font-size:10px;padding:7px 9px;} }
+@media(max-width:600px) { .heading {display:block;} .heading h2 {font-size:34px;} .heading .checked {text-align:left;} .card,.newCard {padding:18px;gap:15px;} .coverLink {flex-basis:100px;} .cover {width:100px;height:150px;} :is(.card, .newCard) h3 {font-size:25px;} .filters button {font-size:13px;padding:7px 9px;} }
+
+.newCard {
+  display: grid;
+  grid-template-columns: 140px minmax(0, 1fr);
+  grid-template-rows: 1fr auto;
+  align-items: start;
+  min-width: 0;
+}
+.newCard .author { font-size: 13px; color: var(--teal); }
+.newCard .source { font-size: 13px; }
+.blurb { font: 17px/1.4 Georgia, serif; margin: 12px 0 !important; }
+.inspiration { grid-column: 1 / -1; width: 100%; }
+.inspiration p {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  color: var(--teal);
+  font-size: 12px;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+.inspiration p::after { content: ""; flex: 1; border-top: 1px solid var(--rule); }
+.inspiration ul {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 14px 0 0;
+  padding: 0;
+}
+.inspiration .relatedBook {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font: 15px/1.3 Georgia, serif;
+  text-decoration: none;
+}
+.relatedBook img { width: 40px; height: 60px; flex: none; object-fit: contain; object-position: top; }
+.relatedBook strong { display: block; margin-bottom: 4px; font: 600 19px/1.1 var(--font-barlow-condensed),sans-serif; }
+.relatedBook:hover strong, .newCard h3 a:hover { color: var(--rust); text-decoration: underline; }
+@media (max-width: 600px) {
+  .newCard { grid-template-columns: 100px minmax(0, 1fr); grid-template-rows: auto auto auto auto; }
+  .newCard .cardBody { display: contents; }
+  .newCard .coverLink { grid-row: 1 / 3; }
+  .newCard h3 { align-self: end; }
+  .newCard .author { margin: 0 !important; }
+  .newCard .blurb { grid-column: 1 / -1; margin: 0 !important; }
+  .newCard .source { grid-column: 1 / -1; justify-self: start; }
+  .inspiration ul { grid-template-columns: 1fr; gap: 14px; }
+}

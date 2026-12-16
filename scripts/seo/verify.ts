@@ -2,7 +2,9 @@ import assert from "node:assert/strict";
 
 const base = process.argv[2] ?? "http://localhost:3000";
 const origin = "https://luke.gallery";
-const paths = ["/", "/books", "/books?year=1997", "/books?view=connections&focus=b0dptpnlyl", "/books?view=next", "/robots.txt", "/sitemap.xml", "/seo-check-does-not-exist"];
+const bookPaths = ["/books/saltcrop", "/books/the-innovators"];
+const groups = ["/books/author/william-gibson", "/books/series/the-expanse", "/books/topic/science-fiction", "/books/author/" + encodeURIComponent("田中文")];
+const paths = ["/", "/books", "/books?year=1997", ...bookPaths, ...groups, "/books/next", "/robots.txt", "/sitemap.xml", "/seo-check-does-not-exist"];
 const responses = await Promise.all(paths.map(async path => {
   const response = await fetch(`${base}${path}`);
   return { path, status: response.status, html: await response.text() };
@@ -13,7 +15,7 @@ const content = (html: string) => html.replace(/<script\b[^>]*>[\s\S]*?<\/script
 for (const { path, status, html } of responses.filter(response => response.path === "/" || response.path.startsWith("/books"))) {
   assert.equal(status, 200, path);
   assert.match(html, /<title>[^<]*Luke Cassady-Dorion/, `Full-name title: ${path}`);
-  const canonical = path === "/" ? `${origin}/` : `${origin}/books`;
+  const canonical = origin + path.split("?")[0];
   const actualCanonical = html.match(/rel="canonical" href="([^"]+)"/)?.[1];
   assert.equal(new URL(actualCanonical ?? base).href, canonical, `Canonical: ${path}`);
   assert.doesNotMatch(html, /<meta[^>]+name="robots"[^>]+content="[^"]*noindex/i, `Indexable: ${path}`);
@@ -22,7 +24,8 @@ for (const { path, status, html } of responses.filter(response => response.path 
   assert.match(content(html), /<h1[\s>]/, `Server-rendered heading: ${path}`);
   const schema = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map(match => JSON.parse(match[1]));
   assert.ok(schema.some(data => data["@graph"]?.some((entity: Record<string, unknown>) => entity["@type"] === "Person")), `Person schema: ${path}`);
-  if (path.startsWith("/books")) assert.ok(schema.some(data => data["@type"] === "CollectionPage"), `Collection schema: ${path}`);
+  if (bookPaths.includes(path)) assert.ok(schema.some(data => data.mainEntity?.["@type"] === "Book"), `Book schema: ${path}`);
+  else if (path.startsWith("/books")) assert.ok(schema.some(data => data["@type"] === "CollectionPage"), `Collection schema: ${path}`);
 }
 
 const home = content(page("/").html);
@@ -47,12 +50,21 @@ assert.match(year, /My first Amazon order/);
 assert.match(year, /The Millennial Project/);
 assert.match(year, /Atlas Shrugged/);
 assert.doesNotMatch(year, /Frequency: Hard Science Fiction/, "Server honors year filter");
-assert.match(year, /href="\/books\?view=connections&amp;focus=0316771635"/, "Crawlable book link");
-const salt = content(page("/books?view=connections&focus=b0dptpnlyl").html);
+assert.match(year, /href="\/books\/the-millennial-project"/, "Crawlable book link");
+const salt = content(page("/books/saltcrop").html);
 assert.match(salt, /<h2>Saltcrop<\/h2>/);
 assert.match(salt, /LGBTQ themes/);
 assert.doesNotMatch(salt, /Opening the collection/);
-assert.match(content(page("/books?view=next").html), /Where to next\?/);
+assert.match(content(page("/books/next").html), /Where to next\?/);
+const innovators = content(page("/books/the-innovators").html);
+assert.match(innovators, /<p>[^<]*Ada Lovelace/);
+assert.match(innovators, /property="og:image" content="https:\/\/luke.gallery\/assets\/books\/covers\//);
+for (const [legacy, path] of [["view=connections&focus=b00jgas65q", "/books/the-innovators"], ["view=next&discover=series", "/books/next?discover=series"]]) {
+  const redirect = await fetch(base + "/books?" + legacy, { redirect: "manual" });
+  assert.equal(redirect.status, 308);
+  assert.equal(redirect.headers.get("location"), path);
+}
+assert.equal((await fetch(base + "/books/seo-check-does-not-exist")).status, 404);
 
 assert.equal(page("/robots.txt").status, 200);
 assert.match(page("/robots.txt").html, /Allow: \/\n/);
@@ -60,7 +72,9 @@ assert.match(page("/robots.txt").html, /Disallow: \/api\//);
 assert.match(page("/robots.txt").html, /Sitemap: https:\/\/luke.gallery\/sitemap.xml/);
 assert.equal(page("/sitemap.xml").status, 200);
 const urls = [...page("/sitemap.xml").html.matchAll(/<loc>(.*?)<\/loc>/g)].map(match => match[1]);
-assert.deepEqual(urls, [`${origin}/`, `${origin}/books`, `${origin}/privacy`]);
+assert.equal(new Set(urls).size, urls.length);
+assert.ok(urls.every(url => !url.includes("?") && (url.startsWith(origin + "/books/") || [origin + "/", origin + "/privacy", origin + "/books"].includes(url))));
+for (const path of ["/", "/privacy", "/books", "/books/next", ...bookPaths, ...groups]) assert.ok(urls.includes(origin + path), path);
 assert.equal(page("/seo-check-does-not-exist").status, 404);
 
 const retiredPreview = await fetch(`${base}/lab/portfolio-redesign`, { redirect: "manual" });

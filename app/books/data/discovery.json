@@ -356,11 +356,6 @@
       "attemptedAt": "2026-11-02T02:14:07.832Z",
       "checkedAt": "2026-11-02T02:14:07.832Z"
     },
-    "China Miville": {
-      "authorKey": "OL7879797A",
-      "attemptedAt": "2026-11-02T02:14:07.832Z",
-      "checkedAt": "2026-11-02T02:14:07.832Z"
-    },
     "Chris Dixon": {
       "authorKey": "OL6166427A",
       "attemptedAt": "2026-11-02T02:14:07.832Z",
@@ -421,7 +416,8 @@
       ],
       "publicationYear": 2025,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL42424443W"
+      "sourceUrl": "https://openlibrary.org/works/OL42424443W",
+      "basedOn": "b002zb26ao"
     },
     {
       "id": "/works/OL37568895W",
@@ -431,7 +427,8 @@
       ],
       "publicationYear": 2024,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL37568895W"
+      "sourceUrl": "https://openlibrary.org/works/OL37568895W",
+      "basedOn": "b00sn93ahu"
     },
     {
       "id": "/works/OL37540943W",
@@ -441,7 +438,8 @@
       ],
       "publicationYear": 2024,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL37540943W"
+      "sourceUrl": "https://openlibrary.org/works/OL37540943W",
+      "basedOn": "b0074vthh0"
     },
     {
       "id": "/works/OL38652997W",
@@ -451,7 +449,8 @@
       ],
       "publicationYear": 2024,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL38652997W"
+      "sourceUrl": "https://openlibrary.org/works/OL38652997W",
+      "basedOn": "b07c7bcb88"
     },
     {
       "id": "/works/OL37576633W",
@@ -461,27 +460,8 @@
       ],
       "publicationYear": 2024,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL37576633W"
-    },
-    {
-      "id": "/works/OL36741141W",
-      "title": "Memory Called Empire and a Desolation Called Peace",
-      "authors": [
-        "Arkady Martine"
-      ],
-      "publicationYear": 2023,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL36741141W"
-    },
-    {
-      "id": "/works/OL28018696W",
-      "title": "Children of Memory",
-      "authors": [
-        "Adrian Tchaikovsky"
-      ],
-      "publicationYear": 2022,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL28018696W"
+      "sourceUrl": "https://openlibrary.org/works/OL37576633W",
+      "basedOn": "b00sn93ahu"
     },
     {
       "id": "/works/OL27052926W",
@@ -491,7 +471,8 @@
       ],
       "publicationYear": 2022,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL27052926W"
+      "sourceUrl": "https://openlibrary.org/works/OL27052926W",
+      "basedOn": "b000qte9wu"
     },
     {
       "id": "/works/OL27023502W",
@@ -501,7 +482,8 @@
       ],
       "publicationYear": 2022,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL27023502W"
+      "sourceUrl": "https://openlibrary.org/works/OL27023502W",
+      "basedOn": "b0074vthh0"
     },
     {
       "id": "/works/OL26518910W",
@@ -511,7 +493,8 @@
       ],
       "publicationYear": 2022,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL26518910W"
+      "sourceUrl": "https://openlibrary.org/works/OL26518910W",
+      "basedOn": "b00sn93ahu"
     },
     {
       "id": "/works/OL26981301W",
@@ -523,7 +506,8 @@
       ],
       "publicationYear": 2022,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL26981301W"
+      "sourceUrl": "https://openlibrary.org/works/OL26981301W",
+      "basedOn": "0804186839"
     },
     {
       "id": "/works/OL27017071W",
@@ -533,7 +517,8 @@
       ],
       "publicationYear": 2022,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL27017071W"
+      "sourceUrl": "https://openlibrary.org/works/OL27017071W",
+      "basedOn": "b002bd2v38"
     },
     {
       "id": "/works/OL26660793W",
@@ -543,27 +528,8 @@
       ],
       "publicationYear": 2022,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL26660793W"
-    },
-    {
-      "id": "/works/OL31015291W",
-      "title": "Sketchy History of Akron",
-      "authors": [
-        "Craig Marks"
-      ],
-      "publicationYear": 2022,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL31015291W"
-    },
-    {
-      "id": "/works/OL36735881W",
-      "title": "The Martian / Artemis / Project Hail Mary",
-      "authors": [
-        "Andy Weir"
-      ],
-      "publicationYear": 2022,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL36735881W"
+      "sourceUrl": "https://openlibrary.org/works/OL26660793W",
+      "basedOn": "b000gcfxzy"
     },
     {
       "id": "/works/OL25291993W",
@@ -573,17 +539,8 @@
       ],
       "publicationYear": 2022,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL25291993W"
-    },
-    {
-      "id": "/works/OL20832939W",
-      "title": "A Desolation Called Peace",
-      "authors": [
-        "Arkady Martine"
-      ],
-      "publicationYear": 2021,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL20832939W"
+      "sourceUrl": "https://openlibrary.org/works/OL25291993W",
+      "basedOn": "b019b6vclo"
     },
     {
       "id": "/works/OL24486636W",
@@ -593,17 +550,8 @@
       ],
       "publicationYear": 2021,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL24486636W"
-    },
-    {
-      "id": "/works/OL27859378W",
-      "title": "Circular Book of All That Is",
-      "authors": [
-        "Chris Dixon"
-      ],
-      "publicationYear": 2021,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL27859378W"
+      "sourceUrl": "https://openlibrary.org/works/OL24486636W",
+      "basedOn": "b00hu5f3uu"
     },
     {
       "id": "/works/OL24698824W",
@@ -613,7 +561,8 @@
       ],
       "publicationYear": 2021,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL24698824W"
+      "sourceUrl": "https://openlibrary.org/works/OL24698824W",
+      "basedOn": "b0074vthh0"
     },
     {
       "id": "/works/OL24770248W",
@@ -623,17 +572,8 @@
       ],
       "publicationYear": 2021,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL24770248W"
-    },
-    {
-      "id": "/works/OL25774715W",
-      "title": "How Do I Collect Documentary Evidence for My Dissertation?",
-      "authors": [
-        "Bill Lee"
-      ],
-      "publicationYear": 2021,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL25774715W"
+      "sourceUrl": "https://openlibrary.org/works/OL24770248W",
+      "basedOn": "b00sn93ahu"
     },
     {
       "id": "/works/OL25764996W",
@@ -643,28 +583,8 @@
       ],
       "publicationYear": 2021,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL25764996W"
-    },
-    {
-      "id": "/works/OL25458490W",
-      "title": "Ocean",
-      "authors": [
-        "Chris Dixon",
-        "Jeremy K. Spencer"
-      ],
-      "publicationYear": 2021,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL25458490W"
-    },
-    {
-      "id": "/works/OL27881592W",
-      "title": "On the Origin of Species Illustrated",
-      "authors": [
-        "Charles Darwin"
-      ],
-      "publicationYear": 2021,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL27881592W"
+      "sourceUrl": "https://openlibrary.org/works/OL25764996W",
+      "basedOn": "0935701079"
     },
     {
       "id": "/works/OL24481122W",
@@ -674,37 +594,8 @@
       ],
       "publicationYear": 2021,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL24481122W"
-    },
-    {
-      "id": "/works/OL29188751W",
-      "title": "Badlands",
-      "authors": [
-        "Christopher Kenworthy"
-      ],
-      "publicationYear": 2020,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL29188751W"
-    },
-    {
-      "id": "/works/OL30446690W",
-      "title": "Dancing in the Cloud",
-      "authors": [
-        "Chris Dixon"
-      ],
-      "publicationYear": 2020,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL30446690W"
-    },
-    {
-      "id": "/works/OL38029724W",
-      "title": "Desolation Called Peace Sneak Peek",
-      "authors": [
-        "Arkady Martine"
-      ],
-      "publicationYear": 2020,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL38029724W"
+      "sourceUrl": "https://openlibrary.org/works/OL24481122W",
+      "basedOn": "b00sn93ahu"
     },
     {
       "id": "/works/OL21368698W",
@@ -714,7 +605,8 @@
       ],
       "publicationYear": 2020,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL21368698W"
+      "sourceUrl": "https://openlibrary.org/works/OL21368698W",
+      "basedOn": "b00sn93ahu"
     },
     {
       "id": "/works/OL20923876W",
@@ -724,17 +616,8 @@
       ],
       "publicationYear": 2020,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL20923876W"
-    },
-    {
-      "id": "/works/OL29180457W",
-      "title": "Last Shot",
-      "authors": [
-        "Christopher Kenworthy"
-      ],
-      "publicationYear": 2020,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL29180457W"
+      "sourceUrl": "https://openlibrary.org/works/OL20923876W",
+      "basedOn": "b002zb26ao"
     },
     {
       "id": "/works/OL21690596W",
@@ -745,28 +628,8 @@
       ],
       "publicationYear": 2020,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL21690596W"
-    },
-    {
-      "id": "/works/OL32264065W",
-      "title": "Spatial and genomic analysis of the glioblastoma tumor microenvironment",
-      "authors": [
-        "Andrew Chen"
-      ],
-      "publicationYear": 2020,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL32264065W"
-    },
-    {
-      "id": "/works/OL27472336W",
-      "title": "Unti Oral History of the WWE",
-      "authors": [
-        "Craig Marks",
-        "Rob Tannenbaum"
-      ],
-      "publicationYear": 2020,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL27472336W"
+      "sourceUrl": "https://openlibrary.org/works/OL21690596W",
+      "basedOn": "b0074vthh0"
     },
     {
       "id": "/works/OL17841386W",
@@ -776,28 +639,19 @@
       ],
       "publicationYear": 2019,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL17841386W"
-    },
-    {
-      "id": "/works/OL20079532W",
-      "title": "Children of Ruin",
-      "authors": [
-        "Adrian Tchaikovsky"
-      ],
-      "publicationYear": 2019,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL20079532W"
+      "sourceUrl": "https://openlibrary.org/works/OL17841386W",
+      "basedOn": "b00emxbdma"
     },
     {
       "id": "/works/OL19921476W",
       "title": "Fall; or, Dodge in Hell",
       "authors": [
-        "Neal Stephenson",
-        "Malcolm Hillgartner"
+        "Neal Stephenson"
       ],
       "publicationYear": 2019,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL19921476W"
+      "sourceUrl": "https://openlibrary.org/works/OL19921476W",
+      "basedOn": "b004xvn0ww"
     },
     {
       "id": "/works/OL20163191W",
@@ -807,7 +661,8 @@
       ],
       "publicationYear": 2019,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL20163191W"
+      "sourceUrl": "https://openlibrary.org/works/OL20163191W",
+      "basedOn": "b00hu5f3uu"
     },
     {
       "id": "/works/OL21194455W",
@@ -817,7 +672,8 @@
       ],
       "publicationYear": 2019,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL21194455W"
+      "sourceUrl": "https://openlibrary.org/works/OL21194455W",
+      "basedOn": "1573227153"
     },
     {
       "id": "/works/OL20464740W",
@@ -827,18 +683,8 @@
       ],
       "publicationYear": 2019,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL20464740W"
-    },
-    {
-      "id": "/works/OL21669696W",
-      "title": "Uneven Development in South East Asia",
-      "authors": [
-        "Chris Dixon",
-        "David Drakakis-Smith"
-      ],
-      "publicationYear": 2019,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL21669696W"
+      "sourceUrl": "https://openlibrary.org/works/OL20464740W",
+      "basedOn": "b0074vthh0"
     },
     {
       "id": "/works/OL21164124W",
@@ -848,17 +694,8 @@
       ],
       "publicationYear": 2019,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL21164124W"
-    },
-    {
-      "id": "/works/OL20591212W",
-      "title": "African Americans and the Pacific War, 1941-1945",
-      "authors": [
-        "Chris Dixon"
-      ],
-      "publicationYear": 2018,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL20591212W"
+      "sourceUrl": "https://openlibrary.org/works/OL21164124W",
+      "basedOn": "b00dq845ea"
     },
     {
       "id": "/works/OL19739495W",
@@ -868,17 +705,8 @@
       ],
       "publicationYear": 2018,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL19739495W"
-    },
-    {
-      "id": "/works/OL19750372W",
-      "title": "Inspiralized & beyond",
-      "authors": [
-        "Ali Maffucci"
-      ],
-      "publicationYear": 2018,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL19750372W"
+      "sourceUrl": "https://openlibrary.org/works/OL19739495W",
+      "basedOn": "b0074vthh0"
     },
     {
       "id": "/works/OL34621205W",
@@ -888,17 +716,8 @@
       ],
       "publicationYear": 2018,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL34621205W"
-    },
-    {
-      "id": "/works/OL20170445W",
-      "title": "This Road I'm On",
-      "authors": [
-        "Bill Lee"
-      ],
-      "publicationYear": 2018,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL20170445W"
+      "sourceUrl": "https://openlibrary.org/works/OL34621205W",
+      "basedOn": "0671723650"
     },
     {
       "id": "/works/OL19749368W",
@@ -908,50 +727,19 @@
       ],
       "publicationYear": 2018,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL19749368W"
-    },
-    {
-      "id": "/works/OL30090267W",
-      "title": "Watchman",
-      "authors": [
-        "Christopher Kenworthy"
-      ],
-      "publicationYear": 2018,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL30090267W"
-    },
-    {
-      "id": "/works/OL17837968W",
-      "title": "Artemis",
-      "authors": [
-        "Andy Weir"
-      ],
-      "publicationYear": 2017,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL17837968W"
+      "sourceUrl": "https://openlibrary.org/works/OL19749368W",
+      "basedOn": "b000qte9wu"
     },
     {
       "id": "/works/OL17755218W",
       "title": "Beren and Lúthien",
       "authors": [
-        "J.R.R. Tolkien",
-        "Christopher Tolkien",
-        "ʻImanuʼel Loṭem"
+        "J.R.R. Tolkien"
       ],
       "publicationYear": 2017,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL17755218W"
-    },
-    {
-      "id": "/works/OL21838876W",
-      "title": "Eating Around the World",
-      "authors": [
-        "Craig Marks",
-        "Isabella Grott"
-      ],
-      "publicationYear": 2017,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL21838876W"
+      "sourceUrl": "https://openlibrary.org/works/OL17755218W",
+      "basedOn": "b0079kt81g"
     },
     {
       "id": "/works/OL19650131W",
@@ -961,7 +749,8 @@
       ],
       "publicationYear": 2017,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL19650131W"
+      "sourceUrl": "https://openlibrary.org/works/OL19650131W",
+      "basedOn": "b00emxbdma"
     },
     {
       "id": "/works/OL19716738W",
@@ -971,7 +760,8 @@
       ],
       "publicationYear": 2017,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL19716738W"
+      "sourceUrl": "https://openlibrary.org/works/OL19716738W",
+      "basedOn": "b000rokxzq"
     },
     {
       "id": "/works/OL19753329W",
@@ -981,18 +771,19 @@
       ],
       "publicationYear": 2017,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL19753329W"
+      "sourceUrl": "https://openlibrary.org/works/OL19753329W",
+      "basedOn": "b003jmf8p8"
     },
     {
       "id": "/works/OL20058427W",
       "title": "October",
       "authors": [
-        "China Miéville",
-        "John Banks"
+        "China Miéville"
       ],
       "publicationYear": 2017,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL20058427W"
+      "sourceUrl": "https://openlibrary.org/works/OL20058427W",
+      "basedOn": "b004j4wlu0"
     },
     {
       "id": "/works/OL19716852W",
@@ -1002,7 +793,8 @@
       ],
       "publicationYear": 2017,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL19716852W"
+      "sourceUrl": "https://openlibrary.org/works/OL19716852W",
+      "basedOn": "b0074vthh0"
     },
     {
       "id": "/works/OL19724293W",
@@ -1012,7 +804,8 @@
       ],
       "publicationYear": 2017,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL19724293W"
+      "sourceUrl": "https://openlibrary.org/works/OL19724293W",
+      "basedOn": "b007kl6mk4"
     },
     {
       "id": "/works/OL20934912W",
@@ -1023,7 +816,8 @@
       ],
       "publicationYear": 2017,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL20934912W"
+      "sourceUrl": "https://openlibrary.org/works/OL20934912W",
+      "basedOn": "b0074vthh0"
     },
     {
       "id": "/works/OL27699165W",
@@ -1033,7 +827,8 @@
       ],
       "publicationYear": 2017,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL27699165W"
+      "sourceUrl": "https://openlibrary.org/works/OL27699165W",
+      "basedOn": "b00emxbdma"
     },
     {
       "id": "/works/OL19330491W",
@@ -1044,7 +839,8 @@
       ],
       "publicationYear": 2017,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL19330491W"
+      "sourceUrl": "https://openlibrary.org/works/OL19330491W",
+      "basedOn": "b004xvn0ww"
     },
     {
       "id": "/works/OL19722197W",
@@ -1054,17 +850,8 @@
       ],
       "publicationYear": 2017,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL19722197W"
-    },
-    {
-      "id": "/works/OL19752116W",
-      "title": "We can reuse it!",
-      "authors": [
-        "Craig Marks"
-      ],
-      "publicationYear": 2017,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL19752116W"
+      "sourceUrl": "https://openlibrary.org/works/OL19722197W",
+      "basedOn": "0374525641"
     },
     {
       "id": "/works/OL20033244W",
@@ -1074,17 +861,8 @@
       ],
       "publicationYear": 2016,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL20033244W"
-    },
-    {
-      "id": "/works/OL19733825W",
-      "title": "Goodbye Barbary Lane",
-      "authors": [
-        "Armistead Maupin"
-      ],
-      "publicationYear": 2016,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL19733825W"
+      "sourceUrl": "https://openlibrary.org/works/OL20033244W",
+      "basedOn": "b0074vthh0"
     },
     {
       "id": "/works/OL20040474W",
@@ -1094,17 +872,8 @@
       ],
       "publicationYear": 2016,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL20040474W"
-    },
-    {
-      "id": "/works/OL29494898W",
-      "title": "Shoot to Kill",
-      "authors": [
-        "Christopher Kenworthy"
-      ],
-      "publicationYear": 2016,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL29494898W"
+      "sourceUrl": "https://openlibrary.org/works/OL20040474W",
+      "basedOn": "0804186839"
     },
     {
       "id": "/works/OL25631771W",
@@ -1114,7 +883,8 @@
       ],
       "publicationYear": 2016,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL25631771W"
+      "sourceUrl": "https://openlibrary.org/works/OL25631771W",
+      "basedOn": "0898865042"
     },
     {
       "id": "/works/OL20046443W",
@@ -1124,7 +894,8 @@
       ],
       "publicationYear": 2016,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL20046443W"
+      "sourceUrl": "https://openlibrary.org/works/OL20046443W",
+      "basedOn": "b0074vthh0"
     },
     {
       "id": "/works/OL19627650W",
@@ -1134,7 +905,8 @@
       ],
       "publicationYear": 2016,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL19627650W"
+      "sourceUrl": "https://openlibrary.org/works/OL19627650W",
+      "basedOn": "b004j4wlu0"
     },
     {
       "id": "/works/OL40422720W",
@@ -1144,7 +916,8 @@
       ],
       "publicationYear": 2016,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL40422720W"
+      "sourceUrl": "https://openlibrary.org/works/OL40422720W",
+      "basedOn": "b004j4wlu0"
     },
     {
       "id": "/works/OL19342360W",
@@ -1154,7 +927,8 @@
       ],
       "publicationYear": 2015,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL19342360W"
+      "sourceUrl": "https://openlibrary.org/works/OL19342360W",
+      "basedOn": "b00sn93ahu"
     },
     {
       "id": "/works/OL20670238W",
@@ -1164,7 +938,8 @@
       ],
       "publicationYear": 2015,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL20670238W"
+      "sourceUrl": "https://openlibrary.org/works/OL20670238W",
+      "basedOn": "0935701079"
     },
     {
       "id": "/works/OL32601895W",
@@ -1174,48 +949,8 @@
       ],
       "publicationYear": 2015,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL32601895W"
-    },
-    {
-      "id": "/works/OL40138656W",
-      "title": "6th Grade100 Word Problems",
-      "authors": [
-        "Bill Lee"
-      ],
-      "publicationYear": 2014,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL40138656W"
-    },
-    {
-      "id": "/works/OL20004953W",
-      "title": "Another politics",
-      "authors": [
-        "Chris Dixon",
-        "Chris Dixon"
-      ],
-      "publicationYear": 2014,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL20004953W"
-    },
-    {
-      "id": "/works/OL40528216W",
-      "title": "Brainy",
-      "authors": [
-        "Armistead Maupin"
-      ],
-      "publicationYear": 2014,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL40528216W"
-    },
-    {
-      "id": "/works/OL40329018W",
-      "title": "Fraction Word Problems",
-      "authors": [
-        "Bill Lee"
-      ],
-      "publicationYear": 2014,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL40329018W"
+      "sourceUrl": "https://openlibrary.org/works/OL32601895W",
+      "basedOn": "0824506863"
     },
     {
       "id": "/works/OL19983188W",
@@ -1225,7 +960,8 @@
       ],
       "publicationYear": 2014,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL19983188W"
+      "sourceUrl": "https://openlibrary.org/works/OL19983188W",
+      "basedOn": "1573227153"
     },
     {
       "id": "/works/OL17417547W",
@@ -1235,7 +971,8 @@
       ],
       "publicationYear": 2014,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL17417547W"
+      "sourceUrl": "https://openlibrary.org/works/OL17417547W",
+      "basedOn": "b000w9180a"
     },
     {
       "id": "/works/OL19977925W",
@@ -1245,7 +982,8 @@
       ],
       "publicationYear": 2014,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL19977925W"
+      "sourceUrl": "https://openlibrary.org/works/OL19977925W",
+      "basedOn": "1580083420"
     },
     {
       "id": "/works/OL19977926W",
@@ -1255,7 +993,8 @@
       ],
       "publicationYear": 2014,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL19977926W"
+      "sourceUrl": "https://openlibrary.org/works/OL19977926W",
+      "basedOn": "1580083420"
     },
     {
       "id": "/works/OL23359788W",
@@ -1265,7 +1004,8 @@
       ],
       "publicationYear": 2013,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL23359788W"
+      "sourceUrl": "https://openlibrary.org/works/OL23359788W",
+      "basedOn": "0140253173"
     },
     {
       "id": "/works/OL20940220W",
@@ -1275,17 +1015,8 @@
       ],
       "publicationYear": 2013,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL20940220W"
-    },
-    {
-      "id": "/works/OL21515349W",
-      "title": "Kate Gallagher and the Zimmermanite Quest",
-      "authors": [
-        "Alan Cumming"
-      ],
-      "publicationYear": 2013,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL21515349W"
+      "sourceUrl": "https://openlibrary.org/works/OL20940220W",
+      "basedOn": "b000gcfxzy"
     },
     {
       "id": "/works/OL17759845W",
@@ -1295,7 +1026,8 @@
       ],
       "publicationYear": 2013,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL17759845W"
+      "sourceUrl": "https://openlibrary.org/works/OL17759845W",
+      "basedOn": "0935701079"
     },
     {
       "id": "/works/OL17554076W",
@@ -1305,7 +1037,8 @@
       ],
       "publicationYear": 2013,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL17554076W"
+      "sourceUrl": "https://openlibrary.org/works/OL17554076W",
+      "basedOn": "b000w9180a"
     },
     {
       "id": "/works/OL41910295W",
@@ -1315,7 +1048,8 @@
       ],
       "publicationYear": 2013,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL41910295W"
+      "sourceUrl": "https://openlibrary.org/works/OL41910295W",
+      "basedOn": "b019b6vclo"
     },
     {
       "id": "/works/OL17599122W",
@@ -1325,18 +1059,8 @@
       ],
       "publicationYear": 2013,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL17599122W"
-    },
-    {
-      "id": "/works/OL21511985W",
-      "title": "Science Activity Book",
-      "authors": [
-        "Chris Dixon",
-        "Cisco (Multinational corporation : California) Staff"
-      ],
-      "publicationYear": 2013,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL21511985W"
+      "sourceUrl": "https://openlibrary.org/works/OL17599122W",
+      "basedOn": "b07m82pnsx"
     },
     {
       "id": "/works/OL19977665W",
@@ -1346,37 +1070,8 @@
       ],
       "publicationYear": 2013,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL19977665W"
-    },
-    {
-      "id": "/works/OL39732285W",
-      "title": "Word Problems-Detailed Explanations of Reasoning and Solving Strategies",
-      "authors": [
-        "Bill Lee"
-      ],
-      "publicationYear": 2013,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL39732285W"
-    },
-    {
-      "id": "/works/OL22716979W",
-      "title": "Besieged",
-      "authors": [
-        "Barbara Demick"
-      ],
-      "publicationYear": 2012,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL22716979W"
-    },
-    {
-      "id": "/works/OL39755931W",
-      "title": "Birdie and Beletta",
-      "authors": [
-        "Barbara Savage"
-      ],
-      "publicationYear": 2012,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL39755931W"
+      "sourceUrl": "https://openlibrary.org/works/OL19977665W",
+      "basedOn": "b0074vthh0"
     },
     {
       "id": "/works/OL16700025W",
@@ -1386,7 +1081,8 @@
       ],
       "publicationYear": 2012,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL16700025W"
+      "sourceUrl": "https://openlibrary.org/works/OL16700025W",
+      "basedOn": "b000qte9wu"
     },
     {
       "id": "/works/OL19953614W",
@@ -1396,7 +1092,8 @@
       ],
       "publicationYear": 2012,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL19953614W"
+      "sourceUrl": "https://openlibrary.org/works/OL19953614W",
+      "basedOn": "0935701079"
     },
     {
       "id": "/works/OL16564661W",
@@ -1406,7 +1103,8 @@
       ],
       "publicationYear": 2012,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL16564661W"
+      "sourceUrl": "https://openlibrary.org/works/OL16564661W",
+      "basedOn": "b004j4wlu0"
     },
     {
       "id": "/works/OL16714859W",
@@ -1416,7 +1114,8 @@
       ],
       "publicationYear": 2012,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL16714859W"
+      "sourceUrl": "https://openlibrary.org/works/OL16714859W",
+      "basedOn": "b004xvn0ww"
     },
     {
       "id": "/works/OL16214620W",
@@ -1426,17 +1125,8 @@
       ],
       "publicationYear": 2011,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL16214620W"
-    },
-    {
-      "id": "/works/OL20437711W",
-      "title": "Ghost Wave",
-      "authors": [
-        "Chris Dixon"
-      ],
-      "publicationYear": 2011,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL20437711W"
+      "sourceUrl": "https://openlibrary.org/works/OL16214620W",
+      "basedOn": "b007kl6mk4"
     },
     {
       "id": "/works/OL16414622W",
@@ -1446,7 +1136,8 @@
       ],
       "publicationYear": 2011,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL16414622W"
+      "sourceUrl": "https://openlibrary.org/works/OL16414622W",
+      "basedOn": "1615930876"
     },
     {
       "id": "/works/OL15921145W",
@@ -1456,27 +1147,8 @@
       ],
       "publicationYear": 2011,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL15921145W"
-    },
-    {
-      "id": "/works/OL29416768W",
-      "title": "South East Asia in the World-Economy",
-      "authors": [
-        "Chris Dixon"
-      ],
-      "publicationYear": 2011,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL29416768W"
-    },
-    {
-      "id": "/works/OL21225161W",
-      "title": "The Scar",
-      "authors": [
-        "China Miville"
-      ],
-      "publicationYear": 2011,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL21225161W"
+      "sourceUrl": "https://openlibrary.org/works/OL15921145W",
+      "basedOn": "b000w9180a"
     },
     {
       "id": "/works/OL15100470W",
@@ -1486,17 +1158,8 @@
       ],
       "publicationYear": 2010,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL15100470W"
-    },
-    {
-      "id": "/works/OL30575175W",
-      "title": "Confessions of a Government Man",
-      "authors": [
-        "Alan Greenberg"
-      ],
-      "publicationYear": 2010,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL30575175W"
+      "sourceUrl": "https://openlibrary.org/works/OL15100470W",
+      "basedOn": "b07m82pnsx"
     },
     {
       "id": "/works/OL19935086W",
@@ -1506,7 +1169,8 @@
       ],
       "publicationYear": 2010,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL19935086W"
+      "sourceUrl": "https://openlibrary.org/works/OL19935086W",
+      "basedOn": "b002bd2v38"
     },
     {
       "id": "/works/OL21445026W",
@@ -1516,7 +1180,8 @@
       ],
       "publicationYear": 2010,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL21445026W"
+      "sourceUrl": "https://openlibrary.org/works/OL21445026W",
+      "basedOn": "b000gcfxzy"
     },
     {
       "id": "/works/OL14990804W",
@@ -1526,7 +1191,8 @@
       ],
       "publicationYear": 2010,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL14990804W"
+      "sourceUrl": "https://openlibrary.org/works/OL14990804W",
+      "basedOn": "b004j4wlu0"
     },
     {
       "id": "/works/OL15493119W",
@@ -1536,7 +1202,8 @@
       ],
       "publicationYear": 2010,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL15493119W"
+      "sourceUrl": "https://openlibrary.org/works/OL15493119W",
+      "basedOn": "b000gcfxzy"
     },
     {
       "id": "/works/OL15505350W",
@@ -1546,17 +1213,8 @@
       ],
       "publicationYear": 2010,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL15505350W"
-    },
-    {
-      "id": "/works/OL20458066W",
-      "title": "The Town",
-      "authors": [
-        "Chuck Hogan"
-      ],
-      "publicationYear": 2010,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL20458066W"
+      "sourceUrl": "https://openlibrary.org/works/OL15505350W",
+      "basedOn": "b000w9180a"
     },
     {
       "id": "/works/OL15026872W",
@@ -1566,7 +1224,8 @@
       ],
       "publicationYear": 2009,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL15026872W"
+      "sourceUrl": "https://openlibrary.org/works/OL15026872W",
+      "basedOn": "b00sn93ahu"
     },
     {
       "id": "/works/OL15026873W",
@@ -1576,17 +1235,8 @@
       ],
       "publicationYear": 2009,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL15026873W"
-    },
-    {
-      "id": "/works/OL523208W",
-      "title": "Master shots",
-      "authors": [
-        "Christopher Kenworthy"
-      ],
-      "publicationYear": 2009,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL523208W"
+      "sourceUrl": "https://openlibrary.org/works/OL15026873W",
+      "basedOn": "b00sn93ahu"
     },
     {
       "id": "/works/OL17668945W",
@@ -1596,27 +1246,8 @@
       ],
       "publicationYear": 2009,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL17668945W"
-    },
-    {
-      "id": "/works/OL17444605W",
-      "title": "Save The Cat Strikes Back More Trouble For Screenwriters Sic To Get Into And Out Of",
-      "authors": [
-        "Blake Snyder"
-      ],
-      "publicationYear": 2009,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL17444605W"
-    },
-    {
-      "id": "/works/OL3333117W",
-      "title": "The 2009 What color is your parachute?",
-      "authors": [
-        "Richard Nelson Bolles"
-      ],
-      "publicationYear": 2009,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL3333117W"
+      "sourceUrl": "https://openlibrary.org/works/OL17668945W",
+      "basedOn": "0935701079"
     },
     {
       "id": "/works/OL19341943W",
@@ -1626,7 +1257,8 @@
       ],
       "publicationYear": 2009,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL19341943W"
+      "sourceUrl": "https://openlibrary.org/works/OL19341943W",
+      "basedOn": "b004j4wlu0"
     },
     {
       "id": "/works/OL17365207W",
@@ -1636,7 +1268,8 @@
       ],
       "publicationYear": 2009,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL17365207W"
+      "sourceUrl": "https://openlibrary.org/works/OL17365207W",
+      "basedOn": "b00emxbdma"
     },
     {
       "id": "/works/OL1846840W",
@@ -1646,7 +1279,8 @@
       ],
       "publicationYear": 2009,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL1846840W"
+      "sourceUrl": "https://openlibrary.org/works/OL1846840W",
+      "basedOn": "b000qte9wu"
     },
     {
       "id": "/works/OL16633787W",
@@ -1656,7 +1290,8 @@
       ],
       "publicationYear": 2009,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL16633787W"
+      "sourceUrl": "https://openlibrary.org/works/OL16633787W",
+      "basedOn": "0824506863"
     },
     {
       "id": "/works/OL13721113W",
@@ -1666,7 +1301,8 @@
       ],
       "publicationYear": 2009,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL13721113W"
+      "sourceUrl": "https://openlibrary.org/works/OL13721113W",
+      "basedOn": "b00batko2e"
     },
     {
       "id": "/works/OL14991884W",
@@ -1676,7 +1312,8 @@
       ],
       "publicationYear": 2008,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL14991884W"
+      "sourceUrl": "https://openlibrary.org/works/OL14991884W",
+      "basedOn": "b07m82pnsx"
     },
     {
       "id": "/works/OL15026874W",
@@ -1686,7 +1323,8 @@
       ],
       "publicationYear": 2008,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL15026874W"
+      "sourceUrl": "https://openlibrary.org/works/OL15026874W",
+      "basedOn": "b00sn93ahu"
     },
     {
       "id": "/works/OL2741737W",
@@ -1696,7 +1334,8 @@
       ],
       "publicationYear": 2008,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL2741737W"
+      "sourceUrl": "https://openlibrary.org/works/OL2741737W",
+      "basedOn": "1573227153"
     },
     {
       "id": "/works/OL2465692W",
@@ -1706,7 +1345,8 @@
       ],
       "publicationYear": 2008,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL2465692W"
+      "sourceUrl": "https://openlibrary.org/works/OL2465692W",
+      "basedOn": "b000w9180a"
     },
     {
       "id": "/works/OL5846037W",
@@ -1716,7 +1356,8 @@
       ],
       "publicationYear": 2008,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL5846037W"
+      "sourceUrl": "https://openlibrary.org/works/OL5846037W",
+      "basedOn": "b000gcfxzy"
     },
     {
       "id": "/works/OL1846871W",
@@ -1729,7 +1370,8 @@
       ],
       "publicationYear": 2007,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL1846871W"
+      "sourceUrl": "https://openlibrary.org/works/OL1846871W",
+      "basedOn": "b000qte9wu"
     },
     {
       "id": "/works/OL1889676W",
@@ -1739,28 +1381,19 @@
       ],
       "publicationYear": 2007,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL1889676W"
-    },
-    {
-      "id": "/works/OL3018479W",
-      "title": "Iyengar",
-      "authors": [
-        "B. K. S. Iyengar"
-      ],
-      "publicationYear": 2007,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL3018479W"
+      "sourceUrl": "https://openlibrary.org/works/OL1889676W",
+      "basedOn": "0374525641"
     },
     {
       "id": "/works/OL9267734W",
       "title": "Save the Cat! Goes to the Movies",
       "authors": [
-        "Blake Snyder",
-        "George Newbern"
+        "Blake Snyder"
       ],
       "publicationYear": 2007,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL9267734W"
+      "sourceUrl": "https://openlibrary.org/works/OL9267734W",
+      "basedOn": "b00340esis"
     },
     {
       "id": "/works/OL74119W",
@@ -1770,7 +1403,8 @@
       ],
       "publicationYear": 2007,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL74119W"
+      "sourceUrl": "https://openlibrary.org/works/OL74119W",
+      "basedOn": "b07m82pnsx"
     },
     {
       "id": "/works/OL263662W",
@@ -1780,7 +1414,8 @@
       ],
       "publicationYear": 2007,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL263662W"
+      "sourceUrl": "https://openlibrary.org/works/OL263662W",
+      "basedOn": "b00batko2e"
     },
     {
       "id": "/works/OL5846036W",
@@ -1790,7 +1425,8 @@
       ],
       "publicationYear": 2007,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL5846036W"
+      "sourceUrl": "https://openlibrary.org/works/OL5846036W",
+      "basedOn": "b000gcfxzy"
     },
     {
       "id": "/works/OL2695937W",
@@ -1800,7 +1436,8 @@
       ],
       "publicationYear": 2007,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL2695937W"
+      "sourceUrl": "https://openlibrary.org/works/OL2695937W",
+      "basedOn": "b002bd2v38"
     },
     {
       "id": "/works/OL14871881W",
@@ -1810,27 +1447,8 @@
       ],
       "publicationYear": 2007,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL14871881W"
-    },
-    {
-      "id": "/works/OL3374845W",
-      "title": "A Casebook of Community Practice",
-      "authors": [
-        "Bill Lee"
-      ],
-      "publicationYear": 2006,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL3374845W"
-    },
-    {
-      "id": "/works/OL1063327W",
-      "title": "Dale Carnegie's Radio Program: How to Win Friends and Influence People - Lesson 1",
-      "authors": [
-        "Dale Carnegie"
-      ],
-      "publicationYear": 2006,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL1063327W"
+      "sourceUrl": "https://openlibrary.org/works/OL14871881W",
+      "basedOn": "b004j4wlu0"
     },
     {
       "id": "/works/OL2465690W",
@@ -1840,7 +1458,8 @@
       ],
       "publicationYear": 2006,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL2465690W"
+      "sourceUrl": "https://openlibrary.org/works/OL2465690W",
+      "basedOn": "b000w9180a"
     },
     {
       "id": "/works/OL16492238W",
@@ -1850,7 +1469,8 @@
       ],
       "publicationYear": 2006,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL16492238W"
+      "sourceUrl": "https://openlibrary.org/works/OL16492238W",
+      "basedOn": "0824506863"
     },
     {
       "id": "/works/OL2925615W",
@@ -1860,7 +1480,8 @@
       ],
       "publicationYear": 2006,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL2925615W"
+      "sourceUrl": "https://openlibrary.org/works/OL2925615W",
+      "basedOn": "0935701079"
     },
     {
       "id": "/works/OL25651625W",
@@ -1871,7 +1492,8 @@
       ],
       "publicationYear": 2006,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL25651625W"
+      "sourceUrl": "https://openlibrary.org/works/OL25651625W",
+      "basedOn": "0935701079"
     },
     {
       "id": "/works/OL2465689W",
@@ -1881,18 +1503,19 @@
       ],
       "publicationYear": 2006,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL2465689W"
+      "sourceUrl": "https://openlibrary.org/works/OL2465689W",
+      "basedOn": "b000w9180a"
     },
     {
       "id": "/works/OL453989W",
       "title": "Wintersmith",
       "authors": [
-        "Terry Pratchett",
-        "Paul Kidby"
+        "Terry Pratchett"
       ],
       "publicationYear": 2006,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL453989W"
+      "sourceUrl": "https://openlibrary.org/works/OL453989W",
+      "basedOn": "b000w914ou"
     },
     {
       "id": "/works/OL5846031W",
@@ -1902,7 +1525,8 @@
       ],
       "publicationYear": 2005,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL5846031W"
+      "sourceUrl": "https://openlibrary.org/works/OL5846031W",
+      "basedOn": "b000gcfxzy"
     },
     {
       "id": "/works/OL3374842W",
@@ -1912,7 +1536,8 @@
       ],
       "publicationYear": 2005,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL3374842W"
+      "sourceUrl": "https://openlibrary.org/works/OL3374842W",
+      "basedOn": "0967002303"
     },
     {
       "id": "/works/OL2925608W",
@@ -1922,7 +1547,8 @@
       ],
       "publicationYear": 2005,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL2925608W"
+      "sourceUrl": "https://openlibrary.org/works/OL2925608W",
+      "basedOn": "0935701079"
     },
     {
       "id": "/works/OL9146144W",
@@ -1932,7 +1558,8 @@
       ],
       "publicationYear": 2005,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL9146144W"
+      "sourceUrl": "https://openlibrary.org/works/OL9146144W",
+      "basedOn": "b003cylx5c"
     },
     {
       "id": "/works/OL3018483W",
@@ -1944,18 +1571,8 @@
       ],
       "publicationYear": 2005,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL3018483W"
-    },
-    {
-      "id": "/works/OL27976594W",
-      "title": "Little Red  Book",
-      "authors": [
-        "Bill Lee",
-        "Jim Prime"
-      ],
-      "publicationYear": 2005,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL27976594W"
+      "sourceUrl": "https://openlibrary.org/works/OL3018483W",
+      "basedOn": "0824506863"
     },
     {
       "id": "/works/OL14871878W",
@@ -1965,7 +1582,8 @@
       ],
       "publicationYear": 2005,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL14871878W"
+      "sourceUrl": "https://openlibrary.org/works/OL14871878W",
+      "basedOn": "b004j4wlu0"
     },
     {
       "id": "/works/OL1063329W",
@@ -1975,37 +1593,8 @@
       ],
       "publicationYear": 2005,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL1063329W"
-    },
-    {
-      "id": "/works/OL1889679W",
-      "title": "Rereadings",
-      "authors": [
-        "Anne Fadiman"
-      ],
-      "publicationYear": 2005,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL1889679W"
-    },
-    {
-      "id": "/works/OL27825862W",
-      "title": "Spirit Catches You When You Fall Down",
-      "authors": [
-        "Anne Fadiman"
-      ],
-      "publicationYear": 2005,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL27825862W"
-    },
-    {
-      "id": "/works/OL3333151W",
-      "title": "What Color Is Your Parachute 2006",
-      "authors": [
-        "Richard Nelson Bolles"
-      ],
-      "publicationYear": 2005,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL3333151W"
+      "sourceUrl": "https://openlibrary.org/works/OL1063329W",
+      "basedOn": "0671723650"
     },
     {
       "id": "/works/OL25051471W",
@@ -2015,7 +1604,8 @@
       ],
       "publicationYear": 2004,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL25051471W"
+      "sourceUrl": "https://openlibrary.org/works/OL25051471W",
+      "basedOn": "b004j4wlu0"
     },
     {
       "id": "/works/OL2465675W",
@@ -2025,7 +1615,8 @@
       ],
       "publicationYear": 2004,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL2465675W"
+      "sourceUrl": "https://openlibrary.org/works/OL2465675W",
+      "basedOn": "b000w9180a"
     },
     {
       "id": "/works/OL2695940W",
@@ -2035,7 +1626,8 @@
       ],
       "publicationYear": 2004,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL2695940W"
+      "sourceUrl": "https://openlibrary.org/works/OL2695940W",
+      "basedOn": "b002bd2v38"
     },
     {
       "id": "/works/OL5846032W",
@@ -2045,18 +1637,19 @@
       ],
       "publicationYear": 2004,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL5846032W"
+      "sourceUrl": "https://openlibrary.org/works/OL5846032W",
+      "basedOn": "b000gcfxzy"
     },
     {
       "id": "/works/OL2465682W",
       "title": "The Atrocity Archives",
       "authors": [
-        "Charles Stross",
-        "Lucius Shepard"
+        "Charles Stross"
       ],
       "publicationYear": 2004,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL2465682W"
+      "sourceUrl": "https://openlibrary.org/works/OL2465682W",
+      "basedOn": "b000w9180a"
     },
     {
       "id": "/works/OL2465673W",
@@ -2066,7 +1659,8 @@
       ],
       "publicationYear": 2004,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL2465673W"
+      "sourceUrl": "https://openlibrary.org/works/OL2465673W",
+      "basedOn": "b000w9180a"
     },
     {
       "id": "/works/OL74128W",
@@ -2076,27 +1670,20 @@
       ],
       "publicationYear": 2003,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL74128W"
+      "sourceUrl": "https://openlibrary.org/works/OL74128W",
+      "basedOn": "b07m82pnsx"
     },
     {
       "id": "/works/OL18328037W",
       "title": "Bicycling the Lewis & Clark Trail",
       "authors": [
-        "Adventure Cycling Association"
+        "Adventure Cycling Association",
+        "Michael McCoy"
       ],
       "publicationYear": 2003,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL18328037W"
-    },
-    {
-      "id": "/works/OL2925601W",
-      "title": "Foghorn Outdoors 101 Great Hikes of the San Francisco Bay Area",
-      "authors": [
-        "Ann Marie Brown"
-      ],
-      "publicationYear": 2003,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL2925601W"
+      "sourceUrl": "https://openlibrary.org/works/OL18328037W",
+      "basedOn": "0898865042"
     },
     {
       "id": "/works/OL16076435W",
@@ -2106,7 +1693,8 @@
       ],
       "publicationYear": 2003,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL16076435W"
+      "sourceUrl": "https://openlibrary.org/works/OL16076435W",
+      "basedOn": "b000gcfxzy"
     },
     {
       "id": "/works/OL2465688W",
@@ -2116,7 +1704,8 @@
       ],
       "publicationYear": 2003,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL2465688W"
+      "sourceUrl": "https://openlibrary.org/works/OL2465688W",
+      "basedOn": "b000w9180a"
     },
     {
       "id": "/works/OL38489W",
@@ -2126,31 +1715,19 @@
       ],
       "publicationYear": 2003,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL38489W"
-    },
-    {
-      "id": "/works/OL16065349W",
-      "title": "The best American essays 2003",
-      "authors": [
-        "Anne Fadiman",
-        "Robert Atwan"
-      ],
-      "publicationYear": 2003,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL16065349W"
+      "sourceUrl": "https://openlibrary.org/works/OL38489W",
+      "basedOn": "b000fc1pji"
     },
     {
       "id": "/works/OL38483W",
       "title": "The Confusion. Volume II of the Baroque Cycle",
       "authors": [
-        "Neal Stephenson",
-        "Simon Prebble",
-        "Katherine Kellgren",
-        "Kevin Pariseau"
+        "Neal Stephenson"
       ],
       "publicationYear": 2003,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL38483W"
+      "sourceUrl": "https://openlibrary.org/works/OL38483W",
+      "basedOn": "b000fc1pji"
     },
     {
       "id": "/works/OL1901731W",
@@ -2160,27 +1737,20 @@
       ],
       "publicationYear": 2003,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL1901731W"
-    },
-    {
-      "id": "/works/OL18017951W",
-      "title": "Ben Franklin and his notebooks",
-      "authors": [
-        "Ben Horowitz"
-      ],
-      "publicationYear": 2002,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL18017951W"
+      "sourceUrl": "https://openlibrary.org/works/OL1901731W",
+      "basedOn": "b007xugcum"
     },
     {
       "id": "/works/OL14911628W",
       "title": "Interface",
       "authors": [
-        "Neal Stephenson"
+        "Neal Stephenson",
+        "J. Frederick George"
       ],
       "publicationYear": 2002,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL14911628W"
+      "sourceUrl": "https://openlibrary.org/works/OL14911628W",
+      "basedOn": "b004xvn0ww"
     },
     {
       "id": "/works/OL1901729W",
@@ -2190,17 +1760,8 @@
       ],
       "publicationYear": 2002,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL1901729W"
-    },
-    {
-      "id": "/works/OL1846856W",
-      "title": "Small Wonder_display",
-      "authors": [
-        "Barbara Kingsolver"
-      ],
-      "publicationYear": 2002,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL1846856W"
+      "sourceUrl": "https://openlibrary.org/works/OL1901729W",
+      "basedOn": "b007xugcum"
     },
     {
       "id": "/works/OL5846034W",
@@ -2210,7 +1771,8 @@
       ],
       "publicationYear": 2002,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL5846034W"
+      "sourceUrl": "https://openlibrary.org/works/OL5846034W",
+      "basedOn": "b000gcfxzy"
     },
     {
       "id": "/works/OL8718787W",
@@ -2220,7 +1782,8 @@
       ],
       "publicationYear": 2002,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL8718787W"
+      "sourceUrl": "https://openlibrary.org/works/OL8718787W",
+      "basedOn": "b004j4wlu0"
     },
     {
       "id": "/works/OL1901728W",
@@ -2230,7 +1793,8 @@
       ],
       "publicationYear": 2002,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL1901728W"
+      "sourceUrl": "https://openlibrary.org/works/OL1901728W",
+      "basedOn": "b007xugcum"
     },
     {
       "id": "/works/OL263657W",
@@ -2240,17 +1804,8 @@
       ],
       "publicationYear": 2001,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL263657W"
-    },
-    {
-      "id": "/works/OL2695930W",
-      "title": "Rethinking Golf",
-      "authors": [
-        "Chuck Hogan"
-      ],
-      "publicationYear": 2001,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL2695930W"
+      "sourceUrl": "https://openlibrary.org/works/OL263657W",
+      "basedOn": "b00batko2e"
     },
     {
       "id": "/works/OL27471W",
@@ -2260,7 +1815,8 @@
       ],
       "publicationYear": 2001,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL27471W"
+      "sourceUrl": "https://openlibrary.org/works/OL27471W",
+      "basedOn": "b0079kt81g"
     },
     {
       "id": "/works/OL263647W",
@@ -2270,18 +1826,19 @@
       ],
       "publicationYear": 2001,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL263647W"
+      "sourceUrl": "https://openlibrary.org/works/OL263647W",
+      "basedOn": "b00batko2e"
     },
     {
       "id": "/works/OL3018498W",
       "title": "Yoga",
       "authors": [
-        "B. K. S. Iyengar",
-        "Daphne Razazan"
+        "B. K. S. Iyengar"
       ],
       "publicationYear": 2001,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL3018498W"
+      "sourceUrl": "https://openlibrary.org/works/OL3018498W",
+      "basedOn": "0824506863"
     },
     {
       "id": "/works/OL2925620W",
@@ -2291,18 +1848,19 @@
       ],
       "publicationYear": 2000,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL2925620W"
+      "sourceUrl": "https://openlibrary.org/works/OL2925620W",
+      "basedOn": "0935701079"
     },
     {
       "id": "/works/OL3018473W",
       "title": "Aṣṭadaḷa yogamālā",
       "authors": [
-        "B. K. S. Iyengar",
-        "Miguel Portillo Díez"
+        "B. K. S. Iyengar"
       ],
       "publicationYear": 2000,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL3018473W"
+      "sourceUrl": "https://openlibrary.org/works/OL3018473W",
+      "basedOn": "0824506863"
     },
     {
       "id": "/works/OL74115W",
@@ -2312,7 +1870,8 @@
       ],
       "publicationYear": 2000,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL74115W"
+      "sourceUrl": "https://openlibrary.org/works/OL74115W",
+      "basedOn": "b07m82pnsx"
     },
     {
       "id": "/works/OL8718786W",
@@ -2322,17 +1881,8 @@
       ],
       "publicationYear": 2000,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL8718786W"
-    },
-    {
-      "id": "/works/OL1846851W",
-      "title": "Prodigal Summer Display",
-      "authors": [
-        "Barbara Kingsolver"
-      ],
-      "publicationYear": 2000,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL1846851W"
+      "sourceUrl": "https://openlibrary.org/works/OL8718786W",
+      "basedOn": "b004j4wlu0"
     },
     {
       "id": "/works/OL1901723W",
@@ -2342,27 +1892,8 @@
       ],
       "publicationYear": 2000,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL1901723W"
-    },
-    {
-      "id": "/works/OL523215W",
-      "title": "The World of Cinema",
-      "authors": [
-        "Christopher Kenworthy"
-      ],
-      "publicationYear": 2000,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL523215W"
-    },
-    {
-      "id": "/works/OL2695926W",
-      "title": "Blood Artists, The",
-      "authors": [
-        "Chuck Hogan"
-      ],
-      "publicationYear": 1999,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL2695926W"
+      "sourceUrl": "https://openlibrary.org/works/OL1901723W",
+      "basedOn": "b007xugcum"
     },
     {
       "id": "/works/OL38477W",
@@ -2372,20 +1903,20 @@
       ],
       "publicationYear": 1999,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL38477W"
+      "sourceUrl": "https://openlibrary.org/works/OL38477W",
+      "basedOn": "b004xvn0ww"
     },
     {
       "id": "/works/OL448106W",
       "title": "Tao mentoring",
       "authors": [
         "Al Chung-liang Huang",
-        "Chungliang Al Huang",
-        "Jerry Lynch",
-        "Laura Archera Huxley"
+        "Jerry Lynch"
       ],
       "publicationYear": 1999,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL448106W"
+      "sourceUrl": "https://openlibrary.org/works/OL448106W",
+      "basedOn": "b007kl6mk4"
     },
     {
       "id": "/works/OL448103W",
@@ -2395,17 +1926,8 @@
       ],
       "publicationYear": 1999,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL448103W"
-    },
-    {
-      "id": "/works/OL523204W",
-      "title": "Aliens",
-      "authors": [
-        "Christopher Kenworthy"
-      ],
-      "publicationYear": 1998,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL523204W"
+      "sourceUrl": "https://openlibrary.org/works/OL448103W",
+      "basedOn": "b007kl6mk4"
     },
     {
       "id": "/works/OL1889681W",
@@ -2415,17 +1937,8 @@
       ],
       "publicationYear": 1998,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL1889681W"
-    },
-    {
-      "id": "/works/OL2925621W",
-      "title": "Foghorn Outdoors",
-      "authors": [
-        "Ann Marie Brown"
-      ],
-      "publicationYear": 1998,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL2925621W"
+      "sourceUrl": "https://openlibrary.org/works/OL1889681W",
+      "basedOn": "0374525641"
     },
     {
       "id": "/works/OL14871882W",
@@ -2435,7 +1948,8 @@
       ],
       "publicationYear": 1998,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL14871882W"
+      "sourceUrl": "https://openlibrary.org/works/OL14871882W",
+      "basedOn": "b004j4wlu0"
     },
     {
       "id": "/works/OL1901726W",
@@ -2445,29 +1959,31 @@
       ],
       "publicationYear": 1998,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL1901726W"
+      "sourceUrl": "https://openlibrary.org/works/OL1901726W",
+      "basedOn": "b007xugcum"
     },
     {
       "id": "/works/OL2695935W",
-      "title": "The blood artists",
+      "title": "The Blood Artists",
       "authors": [
         "Chuck Hogan"
       ],
       "publicationYear": 1998,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL2695935W"
+      "sourceUrl": "https://openlibrary.org/works/OL2695935W",
+      "basedOn": "b002bd2v38"
     },
     {
       "id": "/works/OL14911607W",
       "title": "The Cobweb",
       "authors": [
         "Neal Stephenson",
-        "George F. Jewsbury",
-        "Frederick George"
+        "J. Frederick George"
       ],
       "publicationYear": 1998,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL14911607W"
+      "sourceUrl": "https://openlibrary.org/works/OL14911607W",
+      "basedOn": "b004xvn0ww"
     },
     {
       "id": "/works/OL115690W",
@@ -2477,17 +1993,20 @@
       ],
       "publicationYear": 1998,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL115690W"
+      "sourceUrl": "https://openlibrary.org/works/OL115690W",
+      "basedOn": "b00batko2e"
     },
     {
       "id": "/works/OL15155475W",
       "title": "The voice of hope",
       "authors": [
-        "Aung San Suu Kyi"
+        "Aung San Suu Kyi",
+        "Alan Clements"
       ],
       "publicationYear": 1998,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL15155475W"
+      "sourceUrl": "https://openlibrary.org/works/OL15155475W",
+      "basedOn": "0140253173"
     },
     {
       "id": "/works/OL3333154W",
@@ -2497,7 +2016,8 @@
       ],
       "publicationYear": 1998,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL3333154W"
+      "sourceUrl": "https://openlibrary.org/works/OL3333154W",
+      "basedOn": "1580083420"
     },
     {
       "id": "/works/OL17409W",
@@ -2507,7 +2027,8 @@
       ],
       "publicationYear": 1997,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL17409W"
+      "sourceUrl": "https://openlibrary.org/works/OL17409W",
+      "basedOn": "b01a6e8eq6"
     },
     {
       "id": "/works/OL74123W",
@@ -2517,7 +2038,8 @@
       ],
       "publicationYear": 1997,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL74123W"
+      "sourceUrl": "https://openlibrary.org/works/OL74123W",
+      "basedOn": "b07m82pnsx"
     },
     {
       "id": "/works/OL8644112W",
@@ -2527,7 +2049,8 @@
       ],
       "publicationYear": 1997,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL8644112W"
+      "sourceUrl": "https://openlibrary.org/works/OL8644112W",
+      "basedOn": "0898865042"
     },
     {
       "id": "/works/OL1901722W",
@@ -2537,7 +2060,8 @@
       ],
       "publicationYear": 1997,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL1901722W"
+      "sourceUrl": "https://openlibrary.org/works/OL1901722W",
+      "basedOn": "b007xugcum"
     },
     {
       "id": "/works/OL3333158W",
@@ -2547,7 +2071,8 @@
       ],
       "publicationYear": 1997,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL3333158W"
+      "sourceUrl": "https://openlibrary.org/works/OL3333158W",
+      "basedOn": "1580083420"
     },
     {
       "id": "/works/OL1059430W",
@@ -2557,29 +2082,8 @@
       ],
       "publicationYear": 1997,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL1059430W"
-    },
-    {
-      "id": "/works/OL38019278W",
-      "title": "Spirt Catches You",
-      "authors": [
-        "Anne Fadiman"
-      ],
-      "publicationYear": 1997,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL38019278W"
-    },
-    {
-      "id": "/works/OL1059432W",
-      "title": "Voix du défi",
-      "authors": [
-        "Aung San Suu Kyi",
-        "Alan E. Clements",
-        "Fergus Harlow"
-      ],
-      "publicationYear": 1997,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL1059432W"
+      "sourceUrl": "https://openlibrary.org/works/OL1059430W",
+      "basedOn": "0140253173"
     },
     {
       "id": "/works/OL453662W",
@@ -2589,7 +2093,8 @@
       ],
       "publicationYear": 1996,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL453662W"
+      "sourceUrl": "https://openlibrary.org/works/OL453662W",
+      "basedOn": "b000w914ou"
     },
     {
       "id": "/works/OL3257621W",
@@ -2599,27 +2104,8 @@
       ],
       "publicationYear": 1996,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL3257621W"
-    },
-    {
-      "id": "/works/OL15860369W",
-      "title": "The 1996 what colour is your parachute?",
-      "authors": [
-        "Richard Nelson Bolles"
-      ],
-      "publicationYear": 1996,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL15860369W"
-    },
-    {
-      "id": "/works/OL3374857W",
-      "title": "The Newcomer's Guide to North Carolina",
-      "authors": [
-        "Bill Lee"
-      ],
-      "publicationYear": 1996,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL3374857W"
+      "sourceUrl": "https://openlibrary.org/works/OL3257621W",
+      "basedOn": "b002zb26ao"
     },
     {
       "id": "/works/OL1877183W",
@@ -2629,7 +2115,8 @@
       ],
       "publicationYear": 1995,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL1877183W"
+      "sourceUrl": "https://openlibrary.org/works/OL1877183W",
+      "basedOn": "b007kl6mk4"
     },
     {
       "id": "/works/OL1901730W",
@@ -2639,17 +2126,8 @@
       ],
       "publicationYear": 1995,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL1901730W"
-    },
-    {
-      "id": "/works/OL20953015W",
-      "title": "Freedom from fear",
-      "authors": [
-        "Aung San Suu Kyi"
-      ],
-      "publicationYear": 1995,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL20953015W"
+      "sourceUrl": "https://openlibrary.org/works/OL1901730W",
+      "basedOn": "b007xugcum"
     },
     {
       "id": "/works/OL1846873W",
@@ -2659,7 +2137,8 @@
       ],
       "publicationYear": 1995,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL1846873W"
+      "sourceUrl": "https://openlibrary.org/works/OL1846873W",
+      "basedOn": "b000qte9wu"
     },
     {
       "id": "/works/OL15373820W",
@@ -2669,7 +2148,8 @@
       ],
       "publicationYear": 1995,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL15373820W"
+      "sourceUrl": "https://openlibrary.org/works/OL15373820W",
+      "basedOn": "b00batko2e"
     },
     {
       "id": "/works/OL74129W",
@@ -2679,7 +2159,8 @@
       ],
       "publicationYear": 1995,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL74129W"
+      "sourceUrl": "https://openlibrary.org/works/OL74129W",
+      "basedOn": "b07m82pnsx"
     },
     {
       "id": "/works/OL2695939W",
@@ -2689,17 +2170,8 @@
       ],
       "publicationYear": 1995,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL2695939W"
-    },
-    {
-      "id": "/works/OL4320888W",
-      "title": "First on the Hill: Atlanta's Medical Camelot",
-      "authors": [
-        "Charles Silverstein"
-      ],
-      "publicationYear": 1994,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL4320888W"
+      "sourceUrl": "https://openlibrary.org/works/OL2695939W",
+      "basedOn": "b002bd2v38"
     },
     {
       "id": "/works/OL74122W",
@@ -2709,28 +2181,19 @@
       ],
       "publicationYear": 1994,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL74122W"
+      "sourceUrl": "https://openlibrary.org/works/OL74122W",
+      "basedOn": "b07m82pnsx"
     },
     {
       "id": "/works/OL453748W",
       "title": "The Wee Free Men",
       "authors": [
-        "Terry Pratchett",
-        "Paul Kidby"
+        "Terry Pratchett"
       ],
       "publicationYear": 1994,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL453748W"
-    },
-    {
-      "id": "/works/OL2695938W",
-      "title": "Learning Golf",
-      "authors": [
-        "Chuck Hogan"
-      ],
-      "publicationYear": 1993,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL2695938W"
+      "sourceUrl": "https://openlibrary.org/works/OL453748W",
+      "basedOn": "b000w914ou"
     },
     {
       "id": "/works/OL262819W",
@@ -2740,17 +2203,8 @@
       ],
       "publicationYear": 1993,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL262819W"
-    },
-    {
-      "id": "/works/OL3649942W",
-      "title": "Mary's prophet",
-      "authors": [
-        "Barbara Savage"
-      ],
-      "publicationYear": 1993,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL3649942W"
+      "sourceUrl": "https://openlibrary.org/works/OL262819W",
+      "basedOn": "0824506863"
     },
     {
       "id": "/works/OL1846879W",
@@ -2760,29 +2214,8 @@
       ],
       "publicationYear": 1993,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL1846879W"
-    },
-    {
-      "id": "/works/OL13262944W",
-      "title": "Robin Hood Golf Club",
-      "authors": [
-        "Chris Dixon"
-      ],
-      "publicationYear": 1993,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL13262944W"
-    },
-    {
-      "id": "/works/OL1063308W",
-      "title": "The Leader in You",
-      "authors": [
-        "Dale Carnegie",
-        "Stuart R. Levine",
-        "Michael A. Crom"
-      ],
-      "publicationYear": 1993,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL1063308W"
+      "sourceUrl": "https://openlibrary.org/works/OL1846879W",
+      "basedOn": "b000qte9wu"
     },
     {
       "id": "/works/OL2433538W",
@@ -2792,68 +2225,31 @@
       ],
       "publicationYear": 1992,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL2433538W"
+      "sourceUrl": "https://openlibrary.org/works/OL2433538W",
+      "basedOn": "b000rokxzq"
     },
     {
       "id": "/works/OL453697W",
       "title": "Small Gods",
       "authors": [
-        "Terry Pratchett",
-        "Ray Friesen"
+        "Terry Pratchett"
       ],
       "publicationYear": 1992,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL453697W"
+      "sourceUrl": "https://openlibrary.org/works/OL453697W",
+      "basedOn": "b000w914ou"
     },
     {
       "id": "/works/OL115699W",
       "title": "Thinking body, dancing mind",
       "authors": [
-        "Al Chung-liang Huang"
+        "Al Chung-liang Huang",
+        "Jerry Lynch"
       ],
       "publicationYear": 1992,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL115699W"
-    },
-    {
-      "id": "/works/OL12217248W",
-      "title": "Accidental death of an anarchist",
-      "authors": [
-        "Alan Cumming"
-      ],
-      "publicationYear": 1991,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL12217248W"
-    },
-    {
-      "id": "/works/OL37030360W",
-      "title": "An equal and permanent relationship",
-      "authors": [
-        "Chris Dixon"
-      ],
-      "publicationYear": 1991,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL37030360W"
-    },
-    {
-      "id": "/works/OL1059425W",
-      "title": "Aung San of Burma",
-      "authors": [
-        "Aung San Suu Kyi"
-      ],
-      "publicationYear": 1991,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL1059425W"
-    },
-    {
-      "id": "/works/OL3374841W",
-      "title": "Bi Ranchers Bi Mates",
-      "authors": [
-        "Bill Lee"
-      ],
-      "publicationYear": 1991,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL3374841W"
+      "sourceUrl": "https://openlibrary.org/works/OL115699W",
+      "basedOn": "b007kl6mk4"
     },
     {
       "id": "/works/OL4320889W",
@@ -2863,7 +2259,8 @@
       ],
       "publicationYear": 1991,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL4320889W"
+      "sourceUrl": "https://openlibrary.org/works/OL4320889W",
+      "basedOn": "0060924381"
     },
     {
       "id": "/works/OL3333157W",
@@ -2873,7 +2270,8 @@
       ],
       "publicationYear": 1991,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL3333157W"
+      "sourceUrl": "https://openlibrary.org/works/OL3333157W",
+      "basedOn": "1580083420"
     },
     {
       "id": "/works/OL74125W",
@@ -2883,7 +2281,8 @@
       ],
       "publicationYear": 1991,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL74125W"
+      "sourceUrl": "https://openlibrary.org/works/OL74125W",
+      "basedOn": "b07m82pnsx"
     },
     {
       "id": "/works/OL453654W",
@@ -2893,7 +2292,8 @@
       ],
       "publicationYear": 1991,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL453654W"
+      "sourceUrl": "https://openlibrary.org/works/OL453654W",
+      "basedOn": "b000w914ou"
     },
     {
       "id": "/works/OL17373W",
@@ -2904,17 +2304,8 @@
       ],
       "publicationYear": 1991,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL17373W"
-    },
-    {
-      "id": "/works/OL2433533W",
-      "title": "Back to Barbary Lane",
-      "authors": [
-        "Armistead Maupin"
-      ],
-      "publicationYear": 1990,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL2433533W"
+      "sourceUrl": "https://openlibrary.org/works/OL17373W",
+      "basedOn": "b01a6e8eq6"
     },
     {
       "id": "/works/OL453936W",
@@ -2925,7 +2316,8 @@
       ],
       "publicationYear": 1990,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL453936W"
+      "sourceUrl": "https://openlibrary.org/works/OL453936W",
+      "basedOn": "b000w914ou"
     },
     {
       "id": "/works/OL3333122W",
@@ -2935,7 +2327,8 @@
       ],
       "publicationYear": 1990,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL3333122W"
+      "sourceUrl": "https://openlibrary.org/works/OL3333122W",
+      "basedOn": "1580083420"
     },
     {
       "id": "/works/OL263633W",
@@ -2945,7 +2338,8 @@
       ],
       "publicationYear": 1990,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL263633W"
+      "sourceUrl": "https://openlibrary.org/works/OL263633W",
+      "basedOn": "b00batko2e"
     },
     {
       "id": "/works/OL15373819W",
@@ -2955,17 +2349,8 @@
       ],
       "publicationYear": 1990,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL15373819W"
-    },
-    {
-      "id": "/works/OL2433528W",
-      "title": "28 Barbary Lane",
-      "authors": [
-        "Armistead Maupin"
-      ],
-      "publicationYear": 1989,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL2433528W"
+      "sourceUrl": "https://openlibrary.org/works/OL15373819W",
+      "basedOn": "b00batko2e"
     },
     {
       "id": "/works/OL453735W",
@@ -2975,7 +2360,8 @@
       ],
       "publicationYear": 1989,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL453735W"
+      "sourceUrl": "https://openlibrary.org/works/OL453735W",
+      "basedOn": "b000w914ou"
     },
     {
       "id": "/works/OL1846866W",
@@ -2985,7 +2371,8 @@
       ],
       "publicationYear": 1989,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL1846866W"
+      "sourceUrl": "https://openlibrary.org/works/OL1846866W",
+      "basedOn": "b000qte9wu"
     },
     {
       "id": "/works/OL453661W",
@@ -2995,7 +2382,8 @@
       ],
       "publicationYear": 1989,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL453661W"
+      "sourceUrl": "https://openlibrary.org/works/OL453661W",
+      "basedOn": "b000w914ou"
     },
     {
       "id": "/works/OL17395W",
@@ -3006,17 +2394,8 @@
       ],
       "publicationYear": 1989,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL17395W"
-    },
-    {
-      "id": "/works/OL115697W",
-      "title": "Tai Ji",
-      "authors": [
-        "Al Chung-liang Huang"
-      ],
-      "publicationYear": 1989,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL115697W"
+      "sourceUrl": "https://openlibrary.org/works/OL17395W",
+      "basedOn": "b01a6e8eq6"
     },
     {
       "id": "/works/OL74124W",
@@ -3026,17 +2405,8 @@
       ],
       "publicationYear": 1989,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL74124W"
-    },
-    {
-      "id": "/works/OL13262945W",
-      "title": "Winter in Aphelion",
-      "authors": [
-        "Chris Dixon"
-      ],
-      "publicationYear": 1989,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL13262945W"
+      "sourceUrl": "https://openlibrary.org/works/OL74124W",
+      "basedOn": "b07m82pnsx"
     },
     {
       "id": "/works/OL453659W",
@@ -3046,7 +2416,8 @@
       ],
       "publicationYear": 1988,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL453659W"
+      "sourceUrl": "https://openlibrary.org/works/OL453659W",
+      "basedOn": "b000w914ou"
     },
     {
       "id": "/works/OL1846863W",
@@ -3056,7 +2427,8 @@
       ],
       "publicationYear": 1988,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL1846863W"
+      "sourceUrl": "https://openlibrary.org/works/OL1846863W",
+      "basedOn": "b000qte9wu"
     },
     {
       "id": "/works/OL262820W",
@@ -3066,7 +2438,8 @@
       ],
       "publicationYear": 1988,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL262820W"
+      "sourceUrl": "https://openlibrary.org/works/OL262820W",
+      "basedOn": "0824506863"
     },
     {
       "id": "/works/OL453660W",
@@ -3076,7 +2449,8 @@
       ],
       "publicationYear": 1988,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL453660W"
+      "sourceUrl": "https://openlibrary.org/works/OL453660W",
+      "basedOn": "b000w914ou"
     },
     {
       "id": "/works/OL38503W",
@@ -3086,7 +2460,8 @@
       ],
       "publicationYear": 1988,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL38503W"
+      "sourceUrl": "https://openlibrary.org/works/OL38503W",
+      "basedOn": "b004xvn0ww"
     },
     {
       "id": "/works/OL17408W",
@@ -3096,7 +2471,8 @@
       ],
       "publicationYear": 1987,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL17408W"
+      "sourceUrl": "https://openlibrary.org/works/OL17408W",
+      "basedOn": "b01a6e8eq6"
     },
     {
       "id": "/works/OL1846827W",
@@ -3106,18 +2482,19 @@
       ],
       "publicationYear": 1987,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL1846827W"
+      "sourceUrl": "https://openlibrary.org/works/OL1846827W",
+      "basedOn": "b000qte9wu"
     },
     {
       "id": "/works/OL263663W",
       "title": "Being peace",
       "authors": [
-        "Thích Nhất Hạnh",
-        "Jane Goodall"
+        "Thích Nhất Hạnh"
       ],
       "publicationYear": 1987,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL263663W"
+      "sourceUrl": "https://openlibrary.org/works/OL263663W",
+      "basedOn": "b00batko2e"
     },
     {
       "id": "/works/OL453670W",
@@ -3127,7 +2504,8 @@
       ],
       "publicationYear": 1987,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL453670W"
+      "sourceUrl": "https://openlibrary.org/works/OL453670W",
+      "basedOn": "b000w914ou"
     },
     {
       "id": "/works/OL453658W",
@@ -3137,7 +2515,8 @@
       ],
       "publicationYear": 1987,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL453658W"
+      "sourceUrl": "https://openlibrary.org/works/OL453658W",
+      "basedOn": "b000w914ou"
     },
     {
       "id": "/works/OL12381026W",
@@ -3147,17 +2526,8 @@
       ],
       "publicationYear": 1987,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL12381026W"
-    },
-    {
-      "id": "/works/OL2695936W",
-      "title": "Five Days to Golfing Excellence",
-      "authors": [
-        "Chuck Hogan"
-      ],
-      "publicationYear": 1986,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL2695936W"
+      "sourceUrl": "https://openlibrary.org/works/OL12381026W",
+      "basedOn": "b00batko2e"
     },
     {
       "id": "/works/OL17383W",
@@ -3167,17 +2537,8 @@
       ],
       "publicationYear": 1986,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL17383W"
-    },
-    {
-      "id": "/works/OL523203W",
-      "title": "Against a dark shore",
-      "authors": [
-        "Christopher Kenworthy"
-      ],
-      "publicationYear": 1985,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL523203W"
+      "sourceUrl": "https://openlibrary.org/works/OL17383W",
+      "basedOn": "b01a6e8eq6"
     },
     {
       "id": "/works/OL1059427W",
@@ -3187,7 +2548,8 @@
       ],
       "publicationYear": 1985,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL1059427W"
+      "sourceUrl": "https://openlibrary.org/works/OL1059427W",
+      "basedOn": "0140253173"
     },
     {
       "id": "/works/OL1059428W",
@@ -3197,7 +2559,8 @@
       ],
       "publicationYear": 1985,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL1059428W"
+      "sourceUrl": "https://openlibrary.org/works/OL1059428W",
+      "basedOn": "0140253173"
     },
     {
       "id": "/works/OL1059429W",
@@ -3207,7 +2570,8 @@
       ],
       "publicationYear": 1985,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL1059429W"
+      "sourceUrl": "https://openlibrary.org/works/OL1059429W",
+      "basedOn": "0140253173"
     },
     {
       "id": "/works/OL3333148W",
@@ -3217,17 +2581,8 @@
       ],
       "publicationYear": 1985,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL3333148W"
-    },
-    {
-      "id": "/works/OL3374856W",
-      "title": "People in Jazz",
-      "authors": [
-        "Bill Lee"
-      ],
-      "publicationYear": 1985,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL3374856W"
+      "sourceUrl": "https://openlibrary.org/works/OL3333148W",
+      "basedOn": "1580083420"
     },
     {
       "id": "/works/OL271467W",
@@ -3237,17 +2592,8 @@
       ],
       "publicationYear": 1985,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL271467W"
-    },
-    {
-      "id": "/works/OL1059423W",
-      "title": "Aung San",
-      "authors": [
-        "Aung San Suu Kyi"
-      ],
-      "publicationYear": 1984,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL1059423W"
+      "sourceUrl": "https://openlibrary.org/works/OL271467W",
+      "basedOn": "0824506863"
     },
     {
       "id": "/works/OL38467W",
@@ -3257,7 +2603,8 @@
       ],
       "publicationYear": 1984,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL38467W"
+      "sourceUrl": "https://openlibrary.org/works/OL38467W",
+      "basedOn": "b004xvn0ww"
     },
     {
       "id": "/works/OL3959949W",
@@ -3267,7 +2614,8 @@
       ],
       "publicationYear": 1983,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL3959949W"
+      "sourceUrl": "https://openlibrary.org/works/OL3959949W",
+      "basedOn": "b0087gziuq"
     },
     {
       "id": "/works/OL115696W",
@@ -3277,18 +2625,19 @@
       ],
       "publicationYear": 1983,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL115696W"
+      "sourceUrl": "https://openlibrary.org/works/OL115696W",
+      "basedOn": "b007kl6mk4"
     },
     {
       "id": "/works/OL27435W",
       "title": "The Book of Lost Tales [1/2]",
       "authors": [
-        "J.R.R. Tolkien",
-        "Christopher Tolkien"
+        "J.R.R. Tolkien"
       ],
       "publicationYear": 1983,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL27435W"
+      "sourceUrl": "https://openlibrary.org/works/OL27435W",
+      "basedOn": "b0079kt81g"
     },
     {
       "id": "/works/OL17391W",
@@ -3298,7 +2647,8 @@
       ],
       "publicationYear": 1982,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL17391W"
+      "sourceUrl": "https://openlibrary.org/works/OL17391W",
+      "basedOn": "b01a6e8eq6"
     },
     {
       "id": "/works/OL731724W",
@@ -3308,27 +2658,8 @@
       ],
       "publicationYear": 1982,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL731724W"
-    },
-    {
-      "id": "/works/OL523210W",
-      "title": "Ride a dark tide",
-      "authors": [
-        "Christopher Kenworthy"
-      ],
-      "publicationYear": 1982,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL523210W"
-    },
-    {
-      "id": "/works/OL523207W",
-      "title": "In the dark of the moon",
-      "authors": [
-        "Christopher Kenworthy"
-      ],
-      "publicationYear": 1981,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL523207W"
+      "sourceUrl": "https://openlibrary.org/works/OL731724W",
+      "basedOn": "0525934189"
     },
     {
       "id": "/works/OL4320891W",
@@ -3338,7 +2669,8 @@
       ],
       "publicationYear": 1980,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL4320891W"
+      "sourceUrl": "https://openlibrary.org/works/OL4320891W",
+      "basedOn": "0060924381"
     },
     {
       "id": "/works/OL51197W",
@@ -3348,49 +2680,19 @@
       ],
       "publicationYear": 1980,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL51197W"
+      "sourceUrl": "https://openlibrary.org/works/OL51197W",
+      "basedOn": "b007hc3ozm"
     },
     {
       "id": "/works/OL27466W",
       "title": "Unfinished Tales of Númenor and Middle-earth",
       "authors": [
-        "J.R.R. Tolkien",
-        "Christopher Tolkien",
-        "ʻImanuʼel Loṭem"
-      ],
-      "publicationYear": 1980,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL27466W"
-    },
-    {
-      "id": "/works/OL3333156W",
-      "title": "What colour is your parachute?",
-      "authors": [
-        "Richard Nelson Bolles"
-      ],
-      "publicationYear": 1980,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL3333156W"
-    },
-    {
-      "id": "/works/OL14926019W",
-      "title": "The Hobbit & The Lord of the Rings [collection/set]",
-      "authors": [
         "J.R.R. Tolkien"
       ],
-      "publicationYear": 1979,
+      "publicationYear": 1980,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL14926019W"
-    },
-    {
-      "id": "/works/OL523206W",
-      "title": "Citizen Smith",
-      "authors": [
-        "Christopher Kenworthy"
-      ],
-      "publicationYear": 1978,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL523206W"
+      "sourceUrl": "https://openlibrary.org/works/OL27466W",
+      "basedOn": "b0079kt81g"
     },
     {
       "id": "/works/OL17403W",
@@ -3400,7 +2702,8 @@
       ],
       "publicationYear": 1978,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL17403W"
+      "sourceUrl": "https://openlibrary.org/works/OL17403W",
+      "basedOn": "b01a6e8eq6"
     },
     {
       "id": "/works/OL3333155W",
@@ -3410,7 +2713,8 @@
       ],
       "publicationYear": 1978,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL3333155W"
+      "sourceUrl": "https://openlibrary.org/works/OL3333155W",
+      "basedOn": "1580083420"
     },
     {
       "id": "/works/OL4320890W",
@@ -3420,28 +2724,19 @@
       ],
       "publicationYear": 1977,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL4320890W"
-    },
-    {
-      "id": "/works/OL3018494W",
-      "title": "The art of relaxation",
-      "authors": [
-        "B. K. S. Iyengar"
-      ],
-      "publicationYear": 1977,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL3018494W"
+      "sourceUrl": "https://openlibrary.org/works/OL4320890W",
+      "basedOn": "0060924381"
     },
     {
       "id": "/works/OL27495W",
       "title": "The Silmarillion",
       "authors": [
-        "J.R.R. Tolkien",
-        "Christopher Tolkien"
+        "J.R.R. Tolkien"
       ],
       "publicationYear": 1977,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL27495W"
+      "sourceUrl": "https://openlibrary.org/works/OL27495W",
+      "basedOn": "b0079kt81g"
     },
     {
       "id": "/works/OL51187W",
@@ -3451,17 +2746,8 @@
       ],
       "publicationYear": 1976,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL51187W"
-    },
-    {
-      "id": "/works/OL3959948W",
-      "title": "Heart of glass",
-      "authors": [
-        "Alan Greenberg"
-      ],
-      "publicationYear": 1976,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL3959948W"
+      "sourceUrl": "https://openlibrary.org/works/OL51187W",
+      "basedOn": "b007hc3ozm"
     },
     {
       "id": "/works/OL448104W",
@@ -3471,17 +2757,8 @@
       ],
       "publicationYear": 1976,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL448104W"
-    },
-    {
-      "id": "/works/OL263655W",
-      "title": "Phép lạ của sự tỉnh thức",
-      "authors": [
-        "Thích Nhất Hạnh"
-      ],
-      "publicationYear": 1976,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL263655W"
+      "sourceUrl": "https://openlibrary.org/works/OL448104W",
+      "basedOn": "b007kl6mk4"
     },
     {
       "id": "/works/OL27497W",
@@ -3491,7 +2768,8 @@
       ],
       "publicationYear": 1976,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL27497W"
+      "sourceUrl": "https://openlibrary.org/works/OL27497W",
+      "basedOn": "b0079kt81g"
     },
     {
       "id": "/works/OL1877185W",
@@ -3501,7 +2779,8 @@
       ],
       "publicationYear": 1974,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL1877185W"
+      "sourceUrl": "https://openlibrary.org/works/OL1877185W",
+      "basedOn": "b007kl6mk4"
     },
     {
       "id": "/works/OL263651W",
@@ -3511,7 +2790,8 @@
       ],
       "publicationYear": 1973,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL263651W"
+      "sourceUrl": "https://openlibrary.org/works/OL263651W",
+      "basedOn": "b00batko2e"
     },
     {
       "id": "/works/OL1063262W",
@@ -3521,7 +2801,8 @@
       ],
       "publicationYear": 1973,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL1063262W"
+      "sourceUrl": "https://openlibrary.org/works/OL1063262W",
+      "basedOn": "0671723650"
     },
     {
       "id": "/works/OL115698W",
@@ -3531,7 +2812,8 @@
       ],
       "publicationYear": 1973,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL115698W"
+      "sourceUrl": "https://openlibrary.org/works/OL115698W",
+      "basedOn": "b007kl6mk4"
     },
     {
       "id": "/works/OL17417W",
@@ -3541,7 +2823,8 @@
       ],
       "publicationYear": 1973,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL17417W"
+      "sourceUrl": "https://openlibrary.org/works/OL17417W",
+      "basedOn": "b01a6e8eq6"
     },
     {
       "id": "/works/OL1877206W",
@@ -3551,7 +2834,8 @@
       ],
       "publicationYear": 1972,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL1877206W"
+      "sourceUrl": "https://openlibrary.org/works/OL1877206W",
+      "basedOn": "b007kl6mk4"
     },
     {
       "id": "/works/OL731733W",
@@ -3561,7 +2845,8 @@
       ],
       "publicationYear": 1971,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL731733W"
+      "sourceUrl": "https://openlibrary.org/works/OL731733W",
+      "basedOn": "0525934189"
     },
     {
       "id": "/works/OL266155W",
@@ -3571,7 +2856,8 @@
       ],
       "publicationYear": 1970,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL266155W"
+      "sourceUrl": "https://openlibrary.org/works/OL266155W",
+      "basedOn": "b007kl6mk4"
     },
     {
       "id": "/works/OL731730W",
@@ -3581,7 +2867,8 @@
       ],
       "publicationYear": 1969,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL731730W"
+      "sourceUrl": "https://openlibrary.org/works/OL731730W",
+      "basedOn": "0525934189"
     },
     {
       "id": "/works/OL51202W",
@@ -3591,7 +2878,8 @@
       ],
       "publicationYear": 1967,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL51202W"
+      "sourceUrl": "https://openlibrary.org/works/OL51202W",
+      "basedOn": "b007hc3ozm"
     },
     {
       "id": "/works/OL731723W",
@@ -3601,7 +2889,8 @@
       ],
       "publicationYear": 1967,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL731723W"
+      "sourceUrl": "https://openlibrary.org/works/OL731723W",
+      "basedOn": "0525934189"
     },
     {
       "id": "/works/OL1877201W",
@@ -3611,7 +2900,8 @@
       ],
       "publicationYear": 1966,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL1877201W"
+      "sourceUrl": "https://openlibrary.org/works/OL1877201W",
+      "basedOn": "b007kl6mk4"
     },
     {
       "id": "/works/OL262821W",
@@ -3621,7 +2911,8 @@
       ],
       "publicationYear": 1965,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL262821W"
+      "sourceUrl": "https://openlibrary.org/works/OL262821W",
+      "basedOn": "0824506863"
     },
     {
       "id": "/works/OL51203W",
@@ -3631,18 +2922,20 @@
       ],
       "publicationYear": 1964,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL51203W"
+      "sourceUrl": "https://openlibrary.org/works/OL51203W",
+      "basedOn": "b007hc3ozm"
     },
     {
       "id": "/works/OL731731W",
       "title": "The Virtue of Selfishness",
       "authors": [
         "Ayn Rand",
-        "C. M. Hebert"
+        "Nathaniel Branden"
       ],
       "publicationYear": 1964,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL731731W"
+      "sourceUrl": "https://openlibrary.org/works/OL731731W",
+      "basedOn": "0525934189"
     },
     {
       "id": "/works/OL27512W",
@@ -3652,7 +2945,8 @@
       ],
       "publicationYear": 1964,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL27512W"
+      "sourceUrl": "https://openlibrary.org/works/OL27512W",
+      "basedOn": "b0079kt81g"
     },
     {
       "id": "/works/OL64462W",
@@ -3662,18 +2956,19 @@
       ],
       "publicationYear": 1962,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL64462W"
+      "sourceUrl": "https://openlibrary.org/works/OL64462W",
+      "basedOn": "0060929871"
     },
     {
       "id": "/works/OL17402W",
       "title": "A Fall of Moondust",
       "authors": [
-        "Arthur C. Clarke",
-        "Oliver Wyman"
+        "Arthur C. Clarke"
       ],
       "publicationYear": 1961,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL17402W"
+      "sourceUrl": "https://openlibrary.org/works/OL17402W",
+      "basedOn": "b01a6e8eq6"
     },
     {
       "id": "/works/OL731734W",
@@ -3683,7 +2978,8 @@
       ],
       "publicationYear": 1961,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL731734W"
+      "sourceUrl": "https://openlibrary.org/works/OL731734W",
+      "basedOn": "0525934189"
     },
     {
       "id": "/works/OL1877170W",
@@ -3693,17 +2989,8 @@
       ],
       "publicationYear": 1961,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL1877170W"
-    },
-    {
-      "id": "/works/OL15857470W",
-      "title": "Shackleton's valiant voyage",
-      "authors": [
-        "Alfred Lansing"
-      ],
-      "publicationYear": 1960,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL15857470W"
+      "sourceUrl": "https://openlibrary.org/works/OL1877170W",
+      "basedOn": "b007kl6mk4"
     },
     {
       "id": "/works/OL1877190W",
@@ -3713,17 +3000,8 @@
       ],
       "publicationYear": 1960,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL1877190W"
-    },
-    {
-      "id": "/works/OL874157W",
-      "title": "Endurance; Shackleton's incredible voyage",
-      "authors": [
-        "Alfred Lansing"
-      ],
-      "publicationYear": 1959,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL874157W"
+      "sourceUrl": "https://openlibrary.org/works/OL1877190W",
+      "basedOn": "b007kl6mk4"
     },
     {
       "id": "/works/OL64448W",
@@ -3733,7 +3011,8 @@
       ],
       "publicationYear": 1958,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL64448W"
+      "sourceUrl": "https://openlibrary.org/works/OL64448W",
+      "basedOn": "0060929871"
     },
     {
       "id": "/works/OL266156W",
@@ -3743,7 +3022,8 @@
       ],
       "publicationYear": 1958,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL266156W"
+      "sourceUrl": "https://openlibrary.org/works/OL266156W",
+      "basedOn": "b007kl6mk4"
     },
     {
       "id": "/works/OL266160W",
@@ -3753,7 +3033,8 @@
       ],
       "publicationYear": 1957,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL266160W"
+      "sourceUrl": "https://openlibrary.org/works/OL266160W",
+      "basedOn": "b007kl6mk4"
     },
     {
       "id": "/works/OL1063296W",
@@ -3763,7 +3044,8 @@
       ],
       "publicationYear": 1956,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL1063296W"
+      "sourceUrl": "https://openlibrary.org/works/OL1063296W",
+      "basedOn": "0671723650"
     },
     {
       "id": "/works/OL17400W",
@@ -3773,7 +3055,8 @@
       ],
       "publicationYear": 1956,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL17400W"
+      "sourceUrl": "https://openlibrary.org/works/OL17400W",
+      "basedOn": "b01a6e8eq6"
     },
     {
       "id": "/works/OL64442W",
@@ -3783,7 +3066,8 @@
       ],
       "publicationYear": 1956,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL64442W"
+      "sourceUrl": "https://openlibrary.org/works/OL64442W",
+      "basedOn": "0060929871"
     },
     {
       "id": "/works/OL64441W",
@@ -3793,27 +3077,8 @@
       ],
       "publicationYear": 1954,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL64441W"
-    },
-    {
-      "id": "/works/OL27513W",
-      "title": "The Fellowship of the Ring",
-      "authors": [
-        "J.R.R. Tolkien"
-      ],
-      "publicationYear": 1954,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL27513W"
-    },
-    {
-      "id": "/works/OL27479W",
-      "title": "The Two Towers",
-      "authors": [
-        "J.R.R. Tolkien"
-      ],
-      "publicationYear": 1954,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL27479W"
+      "sourceUrl": "https://openlibrary.org/works/OL64441W",
+      "basedOn": "0060929871"
     },
     {
       "id": "/works/OL17415W",
@@ -3823,18 +3088,19 @@
       ],
       "publicationYear": 1952,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL17415W"
+      "sourceUrl": "https://openlibrary.org/works/OL17415W",
+      "basedOn": "b01a6e8eq6"
     },
     {
       "id": "/works/OL64446W",
       "title": "The devils of Loudun",
       "authors": [
-        "Aldous Huxley",
-        "Matthew Lloyd Davies"
+        "Aldous Huxley"
       ],
       "publicationYear": 1952,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL64446W"
+      "sourceUrl": "https://openlibrary.org/works/OL64446W",
+      "basedOn": "0060929871"
     },
     {
       "id": "/works/OL17406W",
@@ -3844,7 +3110,8 @@
       ],
       "publicationYear": 1951,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL17406W"
+      "sourceUrl": "https://openlibrary.org/works/OL17406W",
+      "basedOn": "b01a6e8eq6"
     },
     {
       "id": "/works/OL266158W",
@@ -3854,17 +3121,8 @@
       ],
       "publicationYear": 1951,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL266158W"
-    },
-    {
-      "id": "/works/OL27455W",
-      "title": "The Return of the King",
-      "authors": [
-        "J.R.R. Tolkien"
-      ],
-      "publicationYear": 1950,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL27455W"
+      "sourceUrl": "https://openlibrary.org/works/OL266158W",
+      "basedOn": "b007kl6mk4"
     },
     {
       "id": "/works/OL1877211W",
@@ -3874,7 +3132,8 @@
       ],
       "publicationYear": 1950,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL1877211W"
+      "sourceUrl": "https://openlibrary.org/works/OL1877211W",
+      "basedOn": "b007kl6mk4"
     },
     {
       "id": "/works/OL27517W",
@@ -3884,38 +3143,31 @@
       ],
       "publicationYear": 1949,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL27517W"
-    },
-    {
-      "id": "/works/OL15148777W",
-      "title": "How to Win Friends and Influence People / How to stop worrying and start living",
-      "authors": [
-        "Dale Carnegie"
-      ],
-      "publicationYear": 1948,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL15148777W"
+      "sourceUrl": "https://openlibrary.org/works/OL27517W",
+      "basedOn": "b0079kt81g"
     },
     {
       "id": "/works/OL4320893W",
       "title": "The Joy of Gay Sex",
       "authors": [
-        "Charles Silverstein"
+        "Charles Silverstein",
+        "Edmund White"
       ],
       "publicationYear": 1948,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL4320893W"
+      "sourceUrl": "https://openlibrary.org/works/OL4320893W",
+      "basedOn": "0060924381"
     },
     {
       "id": "/works/OL51209W",
       "title": "Prater Violet",
       "authors": [
-        "Christopher Isherwood",
-        "María Belmonte Barrenechea"
+        "Christopher Isherwood"
       ],
       "publicationYear": 1945,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL51209W"
+      "sourceUrl": "https://openlibrary.org/works/OL51209W",
+      "basedOn": "b007hc3ozm"
     },
     {
       "id": "/works/OL51208W",
@@ -3925,7 +3177,8 @@
       ],
       "publicationYear": 1945,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL51208W"
+      "sourceUrl": "https://openlibrary.org/works/OL51208W",
+      "basedOn": "b007hc3ozm"
     },
     {
       "id": "/works/OL64463W",
@@ -3935,7 +3188,8 @@
       ],
       "publicationYear": 1945,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL64463W"
+      "sourceUrl": "https://openlibrary.org/works/OL64463W",
+      "basedOn": "0060929871"
     },
     {
       "id": "/works/OL731663W",
@@ -3945,17 +3199,8 @@
       ],
       "publicationYear": 1943,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL731663W"
-    },
-    {
-      "id": "/works/OL64440W",
-      "title": "Brave New World and Brave New World Revisited",
-      "authors": [
-        "Aldous Huxley"
-      ],
-      "publicationYear": 1942,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL64440W"
+      "sourceUrl": "https://openlibrary.org/works/OL731663W",
+      "basedOn": "0525934189"
     },
     {
       "id": "/works/OL64422W",
@@ -3965,7 +3210,8 @@
       ],
       "publicationYear": 1939,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL64422W"
+      "sourceUrl": "https://openlibrary.org/works/OL64422W",
+      "basedOn": "0060929871"
     },
     {
       "id": "/works/OL51210W",
@@ -3975,7 +3221,8 @@
       ],
       "publicationYear": 1939,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL51210W"
+      "sourceUrl": "https://openlibrary.org/works/OL51210W",
+      "basedOn": "b007hc3ozm"
     },
     {
       "id": "/works/OL51184W",
@@ -3985,7 +3232,8 @@
       ],
       "publicationYear": 1938,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL51184W"
+      "sourceUrl": "https://openlibrary.org/works/OL51184W",
+      "basedOn": "b007hc3ozm"
     },
     {
       "id": "/works/OL731737W",
@@ -3995,18 +3243,19 @@
       ],
       "publicationYear": 1936,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL731737W"
+      "sourceUrl": "https://openlibrary.org/works/OL731737W",
+      "basedOn": "0525934189"
     },
     {
       "id": "/works/OL1063338W",
       "title": "How to Stop Worrying and Start Living",
       "authors": [
-        "Dale Carnegie",
-        "Kaneiji Dale"
+        "Dale Carnegie"
       ],
       "publicationYear": 1936,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL1063338W"
+      "sourceUrl": "https://openlibrary.org/works/OL1063338W",
+      "basedOn": "0671723650"
     },
     {
       "id": "/works/OL731729W",
@@ -4016,7 +3265,8 @@
       ],
       "publicationYear": 1936,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL731729W"
+      "sourceUrl": "https://openlibrary.org/works/OL731729W",
+      "basedOn": "0525934189"
     },
     {
       "id": "/works/OL266159W",
@@ -4026,7 +3276,8 @@
       ],
       "publicationYear": 1936,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL266159W"
+      "sourceUrl": "https://openlibrary.org/works/OL266159W",
+      "basedOn": "b007kl6mk4"
     },
     {
       "id": "/works/OL731732W",
@@ -4036,7 +3287,8 @@
       ],
       "publicationYear": 1936,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL731732W"
+      "sourceUrl": "https://openlibrary.org/works/OL731732W",
+      "basedOn": "0525934189"
     },
     {
       "id": "/works/OL51211W",
@@ -4046,7 +3298,8 @@
       ],
       "publicationYear": 1935,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL51211W"
+      "sourceUrl": "https://openlibrary.org/works/OL51211W",
+      "basedOn": "b007hc3ozm"
     },
     {
       "id": "/works/OL1063309W",
@@ -4056,7 +3309,8 @@
       ],
       "publicationYear": 1932,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL1063309W"
+      "sourceUrl": "https://openlibrary.org/works/OL1063309W",
+      "basedOn": "0671723650"
     },
     {
       "id": "/works/OL51206W",
@@ -4066,7 +3320,8 @@
       ],
       "publicationYear": 1932,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL51206W"
+      "sourceUrl": "https://openlibrary.org/works/OL51206W",
+      "basedOn": "b007hc3ozm"
     },
     {
       "id": "/works/OL515057W",
@@ -4076,7 +3331,8 @@
       ],
       "publicationYear": 1929,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL515057W"
+      "sourceUrl": "https://openlibrary.org/works/OL515057W",
+      "basedOn": "b000jml90y"
     },
     {
       "id": "/works/OL51201W",
@@ -4086,7 +3342,8 @@
       ],
       "publicationYear": 1928,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL51201W"
+      "sourceUrl": "https://openlibrary.org/works/OL51201W",
+      "basedOn": "b007hc3ozm"
     },
     {
       "id": "/works/OL1063333W",
@@ -4096,7 +3353,8 @@
       ],
       "publicationYear": 1926,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL1063333W"
+      "sourceUrl": "https://openlibrary.org/works/OL1063333W",
+      "basedOn": "0671723650"
     },
     {
       "id": "/works/OL20309437W",
@@ -4106,7 +3364,8 @@
       ],
       "publicationYear": 1925,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL20309437W"
+      "sourceUrl": "https://openlibrary.org/works/OL20309437W",
+      "basedOn": "b000gcfxzy"
     },
     {
       "id": "/works/OL64391W",
@@ -4116,7 +3375,8 @@
       ],
       "publicationYear": 1925,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL64391W"
+      "sourceUrl": "https://openlibrary.org/works/OL64391W",
+      "basedOn": "0060929871"
     },
     {
       "id": "/works/OL64466W",
@@ -4126,7 +3386,8 @@
       ],
       "publicationYear": 1923,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL64466W"
+      "sourceUrl": "https://openlibrary.org/works/OL64466W",
+      "basedOn": "0060929871"
     },
     {
       "id": "/works/OL64369W",
@@ -4136,7 +3397,8 @@
       ],
       "publicationYear": 1921,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL64369W"
+      "sourceUrl": "https://openlibrary.org/works/OL64369W",
+      "basedOn": "0060929871"
     },
     {
       "id": "/works/OL1063254W",
@@ -4147,7 +3409,8 @@
       ],
       "publicationYear": 1915,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL1063254W"
+      "sourceUrl": "https://openlibrary.org/works/OL1063254W",
+      "basedOn": "0671723650"
     },
     {
       "id": "/works/OL2465670W",
@@ -4157,7 +3420,8 @@
       ],
       "publicationYear": 1900,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL2465670W"
+      "sourceUrl": "https://openlibrary.org/works/OL2465670W",
+      "basedOn": "b000w9180a"
     },
     {
       "id": "/works/OL515346W",
@@ -4167,7 +3431,8 @@
       ],
       "publicationYear": 1887,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL515346W"
+      "sourceUrl": "https://openlibrary.org/works/OL515346W",
+      "basedOn": "b000jml90y"
     },
     {
       "id": "/works/OL515355W",
@@ -4177,7 +3442,8 @@
       ],
       "publicationYear": 1877,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL515355W"
+      "sourceUrl": "https://openlibrary.org/works/OL515355W",
+      "basedOn": "b000jml90y"
     },
     {
       "id": "/works/OL515357W",
@@ -4187,7 +3453,8 @@
       ],
       "publicationYear": 1875,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL515357W"
+      "sourceUrl": "https://openlibrary.org/works/OL515357W",
+      "basedOn": "b000jml90y"
     },
     {
       "id": "/works/OL515301W",
@@ -4197,7 +3464,8 @@
       ],
       "publicationYear": 1872,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL515301W"
+      "sourceUrl": "https://openlibrary.org/works/OL515301W",
+      "basedOn": "b000jml90y"
     },
     {
       "id": "/works/OL515361W",
@@ -4207,17 +3475,8 @@
       ],
       "publicationYear": 1871,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL515361W"
-    },
-    {
-      "id": "/works/OL15330328W",
-      "title": "The descent of man, and selection in relation to sex",
-      "authors": [
-        "Charles Darwin"
-      ],
-      "publicationYear": 1870,
-      "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL15330328W"
+      "sourceUrl": "https://openlibrary.org/works/OL515361W",
+      "basedOn": "b000jml90y"
     },
     {
       "id": "/works/OL515356W",
@@ -4227,7 +3486,8 @@
       ],
       "publicationYear": 1868,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL515356W"
+      "sourceUrl": "https://openlibrary.org/works/OL515356W",
+      "basedOn": "b000jml90y"
     },
     {
       "id": "/works/OL515359W",
@@ -4237,7 +3497,8 @@
       ],
       "publicationYear": 1842,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL515359W"
+      "sourceUrl": "https://openlibrary.org/works/OL515359W",
+      "basedOn": "b000jml90y"
     },
     {
       "id": "/works/OL515065W",
@@ -4247,7 +3508,8 @@
       ],
       "publicationYear": 1839,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL515065W"
+      "sourceUrl": "https://openlibrary.org/works/OL515065W",
+      "basedOn": "b000jml90y"
     },
     {
       "id": "/works/OL51205W",
@@ -4257,7 +3519,8 @@
       ],
       "publicationYear": 1796,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL51205W"
+      "sourceUrl": "https://openlibrary.org/works/OL51205W",
+      "basedOn": "b007hc3ozm"
     },
     {
       "id": "/works/OL74126W",
@@ -4267,7 +3530,8 @@
       ],
       "publicationYear": 1656,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL74126W"
+      "sourceUrl": "https://openlibrary.org/works/OL74126W",
+      "basedOn": "b07m82pnsx"
     },
     {
       "id": "/works/OL64465W",
@@ -4277,7 +3541,8 @@
       ],
       "publicationYear": 1642,
       "cover": null,
-      "sourceUrl": "https://openlibrary.org/works/OL64465W"
+      "sourceUrl": "https://openlibrary.org/works/OL64465W",
+      "basedOn": "0060929871"
     }
   ]
 }
