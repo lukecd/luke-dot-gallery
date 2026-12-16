@@ -1,4 +1,4 @@
-import type { Book } from "./types";
+import type { Book, ReadingLink } from "./types";
 
 // Normalize catalog terminology into a small, readable set of subjects. These
 // are catalog-based connections, not claims that two stories have the same plot.
@@ -31,8 +31,8 @@ const topicRules: [string, RegExp][] = [
 export function bookTopics(book: Book): string[] {
   return topicRules.filter(([, pattern]) => book.subjects.some(subject => pattern.test(subject))).map(([label]) => label);
 }
-export type BookConnection = { book: Book; sameSeries: boolean; sameAuthor: boolean; sameWorld: boolean; topics: string[]; score: number };
-export function bookConnections(focus: Book, books: Book[]): BookConnection[] {
+export type BookConnection = { book: Book; reason?: string; sameSeries: boolean; sameAuthor: boolean; sameWorld: boolean; topics: string[]; score: number };
+export function bookConnections(focus: Book, books: Book[], inspiredBy: ReadingLink[] = []): BookConnection[] {
   const topics = bookTopics(focus);
   const indexed = books.map(book => ({ book, topics: bookTopics(book) }));
   const frequency = new Map(topics.map(topic => [topic, indexed.filter(entry => entry.topics.includes(topic)).length]));
@@ -42,8 +42,10 @@ export function bookConnections(focus: Book, books: Book[]): BookConnection[] {
     const duneSeries = ["Dune", "Legends of Dune"];
     const sameWorld = !sameSeries && duneSeries.includes(focus.series ?? "") && duneSeries.includes(book.series ?? "");
     const sameAuthor = focus.authors.some(author => book.authors.includes(author));
-    const score = (sameSeries ? 100 : sameWorld ? 80 : sameAuthor ? 70 : 0) + shared.reduce((sum, topic) => sum + 10 + 50 / frequency.get(topic)!, 0);
-    return { book, sameSeries, sameAuthor, sameWorld, topics: shared, score };
+    const index = inspiredBy.findIndex(link => link.id === book.id);
+    const reason = inspiredBy[index]?.reason;
+    const score = reason ? 1000 - index : (sameSeries ? 100 : sameWorld ? 80 : sameAuthor ? 70 : 0) + shared.reduce((sum, topic) => sum + 10 + 50 / frequency.get(topic)!, 0);
+    return { book, reason, sameSeries, sameAuthor, sameWorld, topics: shared, score };
   }).filter(connection => connection.score > 0).sort((a,b) => b.score - a.score || (a.book.seriesOrder ?? 999) - (b.book.seriesOrder ?? 999) || a.book.title.localeCompare(b.book.title));
 }
 export function selectConnections(connections: BookConnection[], relation: string): BookConnection[] {
@@ -57,6 +59,7 @@ export function selectConnections(connections: BookConnection[], relation: strin
   return [...close, ...outside, ...connections.filter(c => !close.includes(c) && !outside.includes(c))];
 }
 export function connectionReason(connection: BookConnection, relation = "all") {
+  if (relation === "all" && connection.reason) return connection.reason;
   if (relation === "series" || (relation === "all" && connection.sameSeries)) return `Same series · ${connection.book.series}`;
   if (relation === "world" || (relation === "all" && connection.sameWorld)) return `Dune universe · ${connection.book.series === "Legends of Dune" ? "Prequels" : "Original novels"}`;
   if (relation === "author" || (relation === "all" && connection.sameAuthor)) return "Same author";

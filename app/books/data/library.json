@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-16",
   "books": [
     {
       "id": "b01cddaets",
@@ -4282,7 +4282,9 @@
       "identifiers": [
         "B00FM45U6S"
       ],
-      "authors": [],
+      "authors": [
+        "Deryck Whittaker"
+      ],
       "series": null,
       "seriesOrder": null,
       "purchases": [
@@ -4931,7 +4933,7 @@
         "B00JDPZFBW"
       ],
       "authors": [
-        "Rebecca Weiner"
+        "Brian Borgford"
       ],
       "series": null,
       "seriesOrder": null,
@@ -4943,20 +4945,18 @@
           "status": "purchased"
         }
       ],
-      "cover": "/assets/books/covers/3978078.jpg",
+      "cover": "/assets/books/covers/amazon-b00jdpzfbw.jpg",
       "subjects": [
-        "Foreign study",
-        "Directories",
-        "Universities and colleges",
-        "Societies"
+        "Memoir",
+        "Shenyang (China)",
+        "Teaching abroad"
       ],
       "sources": [
         {
-          "label": "Open Library",
-          "url": "https://openlibrary.org/works/OL2761605W"
+          "label": "Amazon edition",
+          "url": "https://www.amazon.com/dp/B00JDPZFBW"
         }
-      ],
-      "workId": "/works/OL2761605W"
+      ]
     },
     {
       "id": "b0819kksc5",
@@ -10418,8 +10418,7 @@
         "B004J4WLU0"
       ],
       "authors": [
-        "China Miéville",
-        "China Miville"
+        "China Miéville"
       ],
       "series": null,
       "seriesOrder": null,
@@ -15963,6 +15962,50 @@
         }
       ],
       "reportedBookCount": 2
+    },
+    {
+      "id": "patti-smith-memory",
+      "series": null,
+      "group": "standalone books",
+      "readingStatus": "read",
+      "format": "Paperback",
+      "exactTitles": [
+        "Just Kids"
+      ],
+      "readDates": null,
+      "note": "Purchase month estimated from the US paperback release. Reading date unknown.",
+      "books": [
+        {
+          "id": "memory-just-kids",
+          "workId": "/works/OL15474046W",
+          "title": "Just Kids",
+          "authors": [
+            "Patti Smith"
+          ],
+          "publicationYear": 2010,
+          "seriesOrder": null,
+          "cover": "/assets/books/discovery/new-authors/OL15474046W.webp",
+          "sources": [
+            {
+              "label": "Publisher",
+              "url": "https://www.bloomsbury.com/uk/just-kids-9780747568766/"
+            },
+            {
+              "label": "US paperback",
+              "url": "https://www.booksource.com/products/just-kids__9780060936228.aspx"
+            }
+          ],
+          "subjects": [
+            "Memoir",
+            "Music",
+            "LGBTQ"
+          ],
+          "readDate": null,
+          "format": "Paperback",
+          "purchaseMonth": "2010-11"
+        }
+      ],
+      "reportedBookCount": 1
     }
   ]
 }

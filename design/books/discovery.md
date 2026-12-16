@@ -1,15 +1,27 @@
 # Book discovery
 
-Local implementation, November 2, 2026. No cloud resources provisioned or deployment performed.
+## Author checks and publication
 
-- `/books?view=next` merges a checked-in catalog snapshot with reviewed series suggestions.
-- Open Library author bibliographies identify candidates. Matching authors must have a known collection title in their bibliography. Owned work IDs, title/author pairs and ISBNs are excluded. English-language works only; common bundles and guides are excluded. Catalog metadata is imperfect, including duplicate works and publication years. This is discovery, not a definitive list of unread books or new releases.
-- Reviewed series suggestions link to publisher/author evidence and use local covers. The scheduled job never guesses series order or downloads unreviewed covers.
-- This is a public, read-only library. Visitors browse recommendations, search/filter, follow authors and open source links. There are no saved/hidden/read-status actions or browser-local preferences.
+The [December author review](author-review.md) covers the 322 recommendations that were visible on 16 December 2026. It records the evidence for each decision. The 289 retained records include six curated suggestions.
+
+- Suggestions by familiar authors come from `app/books/data/discovery.json` and `discovery-reviewed.json`. Each work needs a `basedOn` ID for a collected book that credits its primary writer. Keep that writer first in the matching record. Reviewed series details take precedence.
+- Open Library supplies leads. An author key must be paired with the correct name on a known work ID or ISBN at each refresh, including coauthored works. Up to three matching people are checked. Ambiguous results and authors with no known identifier match are skipped. The first 100 results can miss a match for prolific writers. Add directly researched suggestions to the reviewed file in those cases.
+- Shared catalog records can still conflate people. The refresh only adds leads to a private queue. Neither that queue nor legacy cached candidates can supply public titles. The public API serves checked-in recommendations and refresh status. The browser requests just the status.
+- This is a public, read-only library. Visitors can search, filter and follow links. The private queue has no visitor controls.
+
+## New authors
+
+The 50 selections in `app/books/data/new-authors.json` are curated separately. Each has a source link, a short summary, subjects and two `inspiredBy` entries explaining how it connects to specific books in the collection. Those two books appear first in Connections. Cover sources are in [new-author-covers.json](new-author-covers.json).
+
+The catalog excludes a selection when a credited author joins the collection, the work is already present or a linked book disappears. To replenish the list, review a replacement, check both links and run `npm run books:test`. The automated refresh cannot add new authors.
 
 ## Local refresh
 
-`npm run books:discover -- --author "Andy Weir"` refreshes an author after adding a book. Omit `--author` for a rotating batch of 30. The command updates both the checked-in snapshot and ignored `.cache/books/discovery.json`. Local API refreshes write only the cache. Run `npm run books:test` after collection updates.
+Run `npm run books:discover -- --author "Andy Weir"` after adding a book. Omit the author for a rotating batch of 30. The command writes only to ignored `.cache/books/discovery.json`. Use `npm run books:discover -- --pending` to see local leads. For scheduled runs, inspect the private Blob object separately.
+
+1. Check a publisher or author bibliography for the specific work and writer. Compare it with the collected book identified by `basedOn`. Check contributor roles, translations, retitles, collections and series order. If unresolved, leave the lead private.
+2. For approved entries, copy the checked fields including `basedOn` to the candidates array in `discovery.json`, or use `discovery-reviewed.json` for a curated publisher link or series. Record the evidence in the review log, add a checked summary and review the cover. For confirmed exclusions, record the work ID, title, reason and link in `discovery-excluded.json`. The next refresh drops reviewed IDs from the queue.
+3. Run `npm run books:test` and review the change before publication. New public suggestions require a deployment.
 
 Run `npm run books:covers` after refreshing discoveries to download missing covers
 for the new snapshot. It batches exact Open Library work IDs and saves local assets
@@ -58,7 +70,7 @@ Publisher/bookshop provenance is recorded in `discovery-cover-sources.json`.
 Reviewed catalog exclusions persist across refreshes: namesakes, retail display
 products and duplicate editions must not return as recommendations.
 
-Current audit: 317 of 323 suggestions have covers; average 23.3 KB, maximum
+Historical cover audit (2 November 2026): 317 of 323 suggestions have covers; average 23.3 KB, maximum
 69.3 KB. Higher-resolution editions replaced 19 small catalog thumbnails.
 Two older Charles Silverstein titles (`Man to man`, `Family Matter`) retain
 128px source images because larger verified editions were unavailable; those

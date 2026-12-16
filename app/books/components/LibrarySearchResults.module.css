@@ -1,2 +1,12 @@
-.results > section { margin-top: 28px; }
-.heading { font: 600 30px/1.15 var(--font-barlow-condensed), sans-serif; margin-bottom: 20px; }
+.results > section { margin-top: 24px; }
+.results > section + section { margin-top: 42px; }
+.results .correction { margin-top: 16px; color: var(--teal); overflow-wrap: anywhere; }
+.results .heading {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  margin-bottom: 22px;
+  font: 600 32px/1.15 var(--font-barlow-condensed), sans-serif;
+}
+.heading span { font: 500 15px var(--font-dm-mono), monospace; color: var(--teal); }
+.heading::after { content: ""; flex: 1; height: 1px; background: var(--rule); }

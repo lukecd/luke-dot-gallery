@@ -684,6 +684,50 @@
         }
       ],
       "reportedBookCount": 2
+    },
+    {
+      "id": "patti-smith-memory",
+      "series": null,
+      "group": "standalone books",
+      "readingStatus": "read",
+      "format": "Paperback",
+      "exactTitles": [
+        "Just Kids"
+      ],
+      "readDates": null,
+      "note": "Purchase month estimated from the US paperback release. Reading date unknown.",
+      "books": [
+        {
+          "id": "memory-just-kids",
+          "workId": "/works/OL15474046W",
+          "title": "Just Kids",
+          "authors": [
+            "Patti Smith"
+          ],
+          "publicationYear": 2010,
+          "seriesOrder": null,
+          "cover": "/assets/books/discovery/new-authors/OL15474046W.webp",
+          "sources": [
+            {
+              "label": "Publisher",
+              "url": "https://www.bloomsbury.com/uk/just-kids-9780747568766/"
+            },
+            {
+              "label": "US paperback",
+              "url": "https://www.booksource.com/products/just-kids__9780060936228.aspx"
+            }
+          ],
+          "subjects": [
+            "Memoir",
+            "Music",
+            "LGBTQ"
+          ],
+          "readDate": null,
+          "format": "Paperback",
+          "purchaseMonth": "2010-11"
+        }
+      ],
+      "reportedBookCount": 1
     }
   ]
 }

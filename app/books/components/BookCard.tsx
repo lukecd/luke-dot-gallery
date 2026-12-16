@@ -1,3 +1,4 @@
+import { groupPath } from "../navigation";
 import { BookCover } from "./BookCover";
 import { AuthorLinks } from "./AuthorLinks";
 import { PurchaseDate } from "./PurchaseDate";
@@ -13,6 +14,6 @@ export function BookCard({ book, onSelect, onAuthor }: { book: Book; onSelect: (
     </BookLink>
     <span className={styles.bookAuthor}>{book.authors.length ? <AuthorLinks authors={book.authors} onAuthor={onAuthor} /> : "Author to identify"}</span>
     <PurchaseDate book={book} />
-    {book.series && <span className={styles.seriesLabel}>{book.series}{book.seriesOrder ? ` · ${book.seriesOrder}` : ""}</span>}
+    {book.series && <a href={groupPath("series", book.series)} className={styles.seriesLabel}>{book.series}{book.seriesOrder ? ` · ${book.seriesOrder}` : ""}</a>}
   </article>;
 }

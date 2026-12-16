@@ -59,6 +59,11 @@
       }
     ]
   },
+  "b004j4wlu0": {
+    "authors": [
+      "China Miéville"
+    ]
+  },
   "b07vxf4fhv": {
     "cover": "/assets/books/covers/amazon-b07vxf4fhv.jpg",
     "sources": [
@@ -1504,6 +1509,41 @@
         "label": "Amazon edition",
         "url": "https://www.amazon.com/dp/B0H34XZCMC"
       }
+    ]
+  },
+  "b00jdpzfbw": {
+    "authors": [
+      "Brian Borgford"
+    ],
+    "cover": "/assets/books/covers/amazon-b00jdpzfbw.jpg",
+    "subjects": [
+      "Memoir",
+      "Shenyang (China)",
+      "Teaching abroad"
+    ],
+    "sources": [
+      {
+        "label": "Amazon edition",
+        "url": "https://www.amazon.com/dp/B00JDPZFBW"
+      }
+    ]
+  },
+  "memory-just-kids": {
+    "cover": "/assets/books/discovery/new-authors/OL15474046W.webp",
+    "sources": [
+      {
+        "label": "Publisher",
+        "url": "https://www.bloomsbury.com/uk/just-kids-9780747568766/"
+      },
+      {
+        "label": "US paperback",
+        "url": "https://www.booksource.com/products/just-kids__9780060936228.aspx"
+      }
+    ],
+    "subjects": [
+      "Memoir",
+      "Music",
+      "LGBTQ"
     ]
   }
 }

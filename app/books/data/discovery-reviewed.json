@@ -9,7 +9,8 @@
     "cover": "/assets/books/discovery/9780316129077.webp",
     "sourceUrl": "https://www.hachettebookgroup.com/series/the-expanse/",
     "series": "The Expanse",
-    "seriesOrder": 3
+    "seriesOrder": 3,
+    "basedOn": "b005scrr1a"
   },
   {
     "id": "/works/OL20079532W",
@@ -21,7 +22,8 @@
     "cover": "/assets/books/discovery/9781509865857.webp",
     "sourceUrl": "https://www.panmacmillan.com/authors/adrian-tchaikovsky/children-of-ruin/9781509865857",
     "series": "Children of Time",
-    "seriesOrder": 2
+    "seriesOrder": 2,
+    "basedOn": "b00sn93ahu"
   },
   {
     "id": "/works/OL28018696W",
@@ -33,7 +35,8 @@
     "cover": "/assets/books/discovery/children-of-memory.webp",
     "sourceUrl": "https://www.panmacmillan.com/authors/adrian-tchaikovsky/children-of-memory/9781529087215",
     "series": "Children of Time",
-    "seriesOrder": 3
+    "seriesOrder": 3,
+    "basedOn": "b00sn93ahu"
   },
   {
     "id": "/works/OL20832939W",
@@ -45,7 +48,8 @@
     "cover": "/assets/books/discovery/9781250186461.webp",
     "sourceUrl": "https://www.arkadymartine.net/books/adcp",
     "series": "Teixcalaan",
-    "seriesOrder": 2
+    "seriesOrder": 2,
+    "basedOn": "b07c7bcb88"
   },
   {
     "id": "/works/OL17837968W",
@@ -55,7 +59,8 @@
     ],
     "publicationYear": 2017,
     "cover": "/assets/books/discovery/9780553448122.webp",
-    "sourceUrl": "https://www.penguinrandomhouse.com/books/250305/artemis-by-andy-weir/"
+    "sourceUrl": "https://www.penguinrandomhouse.com/books/250305/artemis-by-andy-weir/",
+    "basedOn": "b00emxbdma"
   },
   {
     "id": "publisher-9780241953518",
@@ -67,6 +72,7 @@
     "cover": "/assets/books/discovery/all-tomorrows-parties.webp",
     "sourceUrl": "https://www.penguin.co.uk/books/23649/all-tomorrows-parties-by-gibson-william/9780241953518",
     "series": "Bridge",
-    "seriesOrder": 3
+    "seriesOrder": 3,
+    "basedOn": "memory-idoru"
   }
 ]

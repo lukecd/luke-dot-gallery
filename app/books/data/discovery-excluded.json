@@ -273,5 +273,170 @@
     "title": "Small Wonder_display",
     "reason": "Retail display product, not a distinct book.",
     "source": "https://openlibrary.org/works/OL1846856W"
+  },
+  "/works/OL27881592W": {
+    "title": "On the Origin of Species Illustrated",
+    "reason": "Already represented by On the Origin of Species.",
+    "source": "https://books.apple.com/us/book/the-origin-of-species-illustrated-edition/id473074251"
+  },
+  "/works/OL40528216W": {
+    "title": "Brainy",
+    "reason": "No link to the Tales of the City author in his bibliography.",
+    "source": "https://www.armisteadmaupin.com/books-1"
+  },
+  "/works/OL39755931W": {
+    "title": "Birdie and Beletta",
+    "reason": "No corroborating link to the cyclist who wrote Miles from Nowhere.",
+    "source": "https://www.mountaineers.org/blog/mountaineer-magazine/magazine-files/2020-summer-magazine.pdf#page=7"
+  },
+  "/works/OL21225161W": {
+    "title": "The Scar",
+    "reason": "Already represented by The Scar.",
+    "source": "https://www.penguinrandomhouse.com/books/114264/the-scar-by-china-mieville/"
+  },
+  "/works/OL20458066W": {
+    "title": "The Town",
+    "reason": "Already represented by Prince of Thieves.",
+    "source": "https://www.fantasticfiction.com/h/chuck-hogan/"
+  },
+  "/works/OL3333117W": {
+    "title": "The 2009 What color is your parachute?",
+    "reason": "Already represented by What Color Is Your Parachute?.",
+    "source": "https://books.google.com/books/about/The_2009_What_Color_is_Your_Parachute.html?id=mBbjyfSYp3sC"
+  },
+  "/works/OL3018479W": {
+    "title": "Iyengar",
+    "reason": "Tribute to B. K. S. Iyengar edited by Kofi Busia.",
+    "source": "https://www.penguinrandomhouse.com/books/554292/iyengar-by-edited-by-kofi-busia/"
+  },
+  "/works/OL1063327W": {
+    "title": "Dale Carnegie's Radio Program: How to Win Friends and Influence People - Lesson 1",
+    "reason": "Individual radio lesson from How to Win Friends and Influence People.",
+    "source": "https://books.apple.com/us/audiobook/dale-carnegies-radio-program-how-to-win-friends-and/id1474481868"
+  },
+  "/works/OL1889679W": {
+    "title": "Rereadings",
+    "reason": "Anne Fadiman edited this anthology. Exclude collections billed under her editorial role.",
+    "source": "https://us.macmillan.com/books/9780374530549/rereadings/"
+  },
+  "/works/OL2925601W": {
+    "title": "Foghorn Outdoors 101 Great Hikes of the San Francisco Bay Area",
+    "reason": "Already represented by 101 Great Hikes of the San Francisco Bay Area.",
+    "source": "https://books.apple.com/be/book/moon-101-great-hikes-san-francisco-bay-area/id6741470879"
+  },
+  "/works/OL16065349W": {
+    "title": "The best American essays 2003",
+    "reason": "Anne Fadiman edited this anthology. Exclude collections billed under her editorial role.",
+    "source": "https://www.abebooks.com/9780618341603/Best-American-Essays-2003-0618341609/plp"
+  },
+  "/works/OL18017951W": {
+    "title": "Ben Franklin and his notebooks",
+    "reason": "School reader. No link to the author of The Hard Thing About Hard Things.",
+    "source": "https://a16z.com/author/ben-horowitz/"
+  },
+  "/works/OL2695930W": {
+    "title": "Rethinking Golf",
+    "reason": "The golf instructor is a different Chuck Hogan from the novelist who co-wrote The Strain.",
+    "source": "https://www.librarything.com/a/14151"
+  },
+  "/works/OL523215W": {
+    "title": "The World of Cinema",
+    "reason": "No corroborating link to the filmmaker behind Master Shots.",
+    "source": "https://mwp.com/product-author/christopher-kenworthy/"
+  },
+  "/works/OL2695926W": {
+    "title": "Blood Artists, The",
+    "reason": "Already represented by The Blood Artists.",
+    "source": "https://www.indigo.ca/products/the-blood-artists"
+  },
+  "/works/OL523204W": {
+    "title": "Aliens",
+    "reason": "No corroborating link to the filmmaker behind Master Shots.",
+    "source": "https://mwp.com/product-author/christopher-kenworthy/"
+  },
+  "/works/OL2925621W": {
+    "title": "Foghorn Outdoors",
+    "reason": "Generic imprint title. Exact Ann Marie Brown guide could not be identified.",
+    "source": "https://www.librarything.com/a/45411/Ann-Marie-Brown"
+  },
+  "/works/OL1059432W": {
+    "title": "Voix du défi",
+    "reason": "Already represented by The Voice of Hope.",
+    "source": "https://www.abebooks.com/9782234045590/VOIX-DEFI-Suu-Kyi-Aung-San-2234045592/plp?cm_sp=plped-_-1-_-isbn"
+  },
+  "/works/OL15860369W": {
+    "title": "The 1996 what colour is your parachute?",
+    "reason": "Already represented by What Color Is Your Parachute?.",
+    "source": "https://www.abebooks.com/9780898157581/What-Color-Parachute-1996-Practical-0898157587/plp?cm_sp=plped-_-5-_-image"
+  },
+  "/works/OL2695938W": {
+    "title": "Learning Golf",
+    "reason": "The golf instructor is a different Chuck Hogan from the novelist who co-wrote The Strain.",
+    "source": "https://www.librarything.com/a/14151"
+  },
+  "/works/OL3649942W": {
+    "title": "Mary's prophet",
+    "reason": "No corroborating link to the cyclist who wrote Miles from Nowhere.",
+    "source": "https://www.mountaineers.org/blog/mountaineer-magazine/magazine-files/2020-summer-magazine.pdf#page=7"
+  },
+  "/works/OL1063308W": {
+    "title": "The Leader in You",
+    "reason": "Conflicting edition credits. The original credits Dale Carnegie & Associates, Stuart R. Levine and Michael A. Crom.",
+    "source": "https://catalog.freelibrary.org/Record/499183/Details"
+  },
+  "/works/OL115697W": {
+    "title": "Tai Ji",
+    "reason": "Already represented by Essential Tai Ji.",
+    "source": "https://www.hachette.co.uk/titles/chungliang-al-al-huang/essential-tai-ji/9780857010353/"
+  },
+  "/works/OL2695936W": {
+    "title": "Five Days to Golfing Excellence",
+    "reason": "The golf instructor is a different Chuck Hogan from the novelist who co-wrote The Strain.",
+    "source": "https://www.librarything.com/a/14151"
+  },
+  "/works/OL3018494W": {
+    "title": "The art of relaxation",
+    "reason": "No independent confirmation of this attribution to B. K. S. Iyengar.",
+    "source": "https://openlibrary.org/books/OL4484244M/The_art_of_relaxation"
+  },
+  "/works/OL263655W": {
+    "title": "Phép lạ của sự tỉnh thức",
+    "reason": "Already represented by The Miracle of Mindfulness.",
+    "source": "https://www.abebooks.com/9781891667411/Ph%C3%A9p-C%E1%BB%A7a-T%E1%BB%89nh-Th%E1%BB%A9c-Th%C3%ADch-1891667416/plp"
+  },
+  "/works/OL15857470W": {
+    "title": "Shackleton's valiant voyage",
+    "reason": "Already represented by Endurance.",
+    "source": "https://teachersinstitute.yale.edu/curriculum/units/1982/4/82.04.04/5"
+  },
+  "/works/OL27513W": {
+    "title": "The Fellowship of the Ring",
+    "reason": "Already represented by The Lord of the Rings.",
+    "source": "https://www.harperreach.com/products/the-lord-of-the-rings-part-one-the-fellowship-of-the-ring-j-r-r-tolkien-9780007141296/"
+  },
+  "/works/OL27479W": {
+    "title": "The Two Towers",
+    "reason": "Already represented by The Lord of the Rings.",
+    "source": "https://www.penguinrandomhouse.com/books/179231/the-two-towers-media-tie-in-by-jrr-tolkien/"
+  },
+  "/works/OL27455W": {
+    "title": "The Return of the King",
+    "reason": "Already represented by The Lord of the Rings.",
+    "source": "https://www.harperreach.com/products/the-illustrated-the-return-of-the-king-j-r-r-tolkien-9780008802387/"
+  },
+  "/works/OL15330328W": {
+    "title": "The descent of man, and selection in relation to sex",
+    "reason": "Already represented by The Descent of Man.",
+    "source": "https://www.cambridge.org/core/books/descent-of-man-and-selection-in-relation-to-sex/A466BC30E735C91A9C811D0905690100"
+  },
+  "/works/OL1059425W": {
+    "title": "Aung San of Burma",
+    "reason": "The biographical essay is included in Freedom from Fear and Other Writings. Aung San of Burma is the second edition of Aung San.",
+    "source": "https://www.everand.com/book/769191357/Freedom-from-Fear-And-Other-Writings"
+  },
+  "/works/OL1059423W": {
+    "title": "Aung San",
+    "reason": "The biographical essay is included in Freedom from Fear and Other Writings. Aung San of Burma is the second edition of Aung San.",
+    "source": "https://www.everand.com/book/769191357/Freedom-from-Fear-And-Other-Writings"
   }
 }

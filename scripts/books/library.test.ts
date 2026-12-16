@@ -4,7 +4,9 @@ import { existsSync, readFileSync } from "node:fs";
 import type { Book, Library } from "../../app/books/types";
 
 // URL import keeps this test runnable with Node's built-in TypeScript support.
-const { matchesBook, firstPurchase, dateLabel, relatedBooks } = await import(new URL("../../app/books/library.ts", import.meta.url).href);
+const { collectionBooks, firstPurchase, dateLabel, relatedBooks } = await import(new URL("../../app/books/library.ts", import.meta.url).href);
+const { createLibrarySearch }: typeof import("../../app/books/search") = await import(new URL("../../app/books/search.ts", import.meta.url).href);
+const { bookConnections, selectConnections, connectionReason, bookTopics } = await import(new URL("../../app/books/connections.ts", import.meta.url).href);
 const library: Library = JSON.parse(readFileSync("app/books/data/library.json", "utf8"));
 
 test("only allowlisted public fields leave the Amazon archive", () => {
@@ -32,10 +34,11 @@ test("identifiers are unique and each local cover exists", () => {
 });
 test("search matches source titles, author accents, series and multiple terms", () => {
   const book: Book = { ...library.books[0], title: "A different title", authors: ["China Miéville"], originalTitles: ["Original name"], series: "Example Trilogy", subjects: ["Space travel"] };
-  assert(matchesBook(book, "mieville space"));
-  assert(matchesBook(book, "original"));
-  assert(matchesBook(book, "example trilogy"));
-  assert(!matchesBook(book, "missing author"));
+  const search = createLibrarySearch([book], [], bookTopics);
+  assert.deepEqual(search("mieville space").matches, [book]);
+  assert.deepEqual(search("original").matches, [book]);
+  assert.deepEqual(search("example trilogy").matches, [book]);
+  assert.deepEqual(search("missing author").matches, []);
 });
 test("dates represent the earliest recorded purchase, independent of array order", () => {
   const book: Book = { ...library.books[0], purchases: [{date:"2020-01-01",format:"Kindle",source:"Amazon",status:"purchased"},{date:"1999-12-31",format:"Paperback",source:"Amazon",status:"purchased"}] };
@@ -63,19 +66,49 @@ test("Dune titles match Luke’s confirmed six-book list with unknown reading da
   for(const memory of library.memories) { assert.equal(memory.readDates,null); }
 });
 
-const { readBooksLocation, booksLocationUrl, defaultLocation } = await import(new URL("../../app/books/navigation.ts", import.meta.url).href);
-test("book locations round-trip every navigation state and special search characters", () => {
-  const state = { ...defaultLocation, query: "Dune & Miéville?", year: "2023", sort: "oldest", view: "connections", author: "China Miéville", focusId: "b003j5uika" };
-  const url = booksLocationUrl(state);
-  assert.deepEqual(readBooksLocation(url.slice(url.indexOf("?"))), state);
-  assert.equal(booksLocationUrl(defaultLocation), "/books");
+const { createLibraryRoutes, defaultLocation } = await import(new URL("../../app/books/navigation.ts", import.meta.url).href);
+const collected: Book[] = collectionBooks(library);
+const routes = createLibraryRoutes(collected, [], bookTopics);
+test("book, group and query URLs keep filters and special characters", () => {
+  const state = { ...defaultLocation, query: "Dune & Miéville?", year: "2023", sort: "oldest", author: "China Miéville" };
+  assert.deepEqual(routes.read(routes.url(state)), state);
+  assert.equal(routes.url(defaultLocation), "/books");
+  const focus = routes.read("/books?view=connections&focus=b00jgas65q&relation=author");
+  assert.equal(routes.url(focus), "/books/the-innovators?relation=author");
+  assert.deepEqual(routes.read(routes.url(focus)), focus);
+  assert.equal(routes.read("/books/dune").focusId, "memory-dune-1");
+  assert.equal(routes.read("/books/author/william-gibson").author, "William Gibson");
+  assert.equal(routes.read("/books/series/the-expanse").series, "The Expanse");
+  assert.equal(routes.read("/books/topic/science-fiction").topic, "Science fiction");
+  assert.equal(routes.read("/books/no-such-book"), undefined);
+});
+test("book paths are unique across the collection and recommendations", async () => {
+  const { discoveryChoices } = await import(new URL("../../app/books/discovery.ts", import.meta.url).href);
+  const data = (name: string) => JSON.parse(readFileSync(`app/books/data/${name}.json`, "utf8"));
+  const next = discoveryChoices(data("discovery"), data("discovery-reviewed"), collected);
+  const catalog = createLibraryRoutes(collected, next, bookTopics);
+  assert.equal(catalog.titles.size, collected.length + next.length);
+  for (const book of [...collected, ...next]) {
+    const path = catalog.paths.get(book.id);
+    assert.equal(catalog.read(path).focusId, book.id, path);
+    assert.equal(catalog.url(catalog.read(path)), path);
+  }
+  for (const [path, group] of catalog.groups) assert.deepEqual(catalog.read(path), {...defaultLocation, ...group});
+});
+test("local summaries are searchable in both sections", () => {
+  const summaries = JSON.parse(readFileSync("app/books/data/summaries.json", "utf8"));
+  const books = collected.map(book => ({ ...book, summary: summaries[book.id] }));
+  for (const book of books) assert(book.summary?.length > 60, book.title);
+  const suggestion = { id:"sample", title:"New book", authors:["Author"], cover:null, sourceUrl:"", publicationYear:null, summary:"A journey to Erewhon" };
+  const search = createLibrarySearch(books, [suggestion], bookTopics);
+  assert(search("Ada Lovelace").matches.some(b => b.title === "The Innovators"));
+  assert.deepEqual(search("erewhon").suggestions, [suggestion]);
 });
 test("unknown view and sort URL values fall back safely", () => {
-  assert.equal(readBooksLocation("?view=unknown&sort=random").view,"timeline");
-  assert.equal(readBooksLocation("?view=unknown&sort=random").sort,"newest");
+  assert.equal(routes.read("/books?view=unknown&sort=random").view,"timeline");
+  assert.equal(routes.read("/books?view=unknown&sort=random").sort,"newest");
 });
 
-const { bookConnections, selectConnections, connectionReason, bookTopics } = await import(new URL("../../app/books/connections.ts", import.meta.url).href);
 test("2001 connects to other science fiction through named catalog subjects", () => {
   const focus = library.books.find(b => b.id === "b01a6e8eq6")!;
   const connections = bookConnections(focus, library.books);
@@ -106,14 +139,14 @@ test("characters' occupations do not turn novels into business books", () => {
 });
 
 test("old detail links open connections and author links round-trip exactly", () => {
-  const legacy = readBooksLocation("?book=b01a6e8eq6&q=dune&year=2020");
+  const legacy = routes.read("/books?book=b01a6e8eq6&q=dune&year=2020");
   assert.equal(legacy.view, "connections");
   assert.equal(legacy.focusId, "b01a6e8eq6");
   assert.equal(legacy.query, "");
   assert.equal(legacy.year, "all");
-  assert(!booksLocationUrl(legacy).includes("book="));
+  assert(!routes.url(legacy).includes("book="));
   const state = {...defaultLocation, author: "China Miéville"};
-  assert.deepEqual(readBooksLocation(booksLocationUrl(state).split("?")[1]), state);
+  assert.deepEqual(routes.read(routes.url(state)), state);
 });
 
 test("Frequency's reviewed description connects it to space and first-contact fiction", () => {
@@ -139,7 +172,7 @@ test("LGBTQ themes span memoir, fiction and culture without treating author iden
     assert(bookTopics({...library.books[0], subjects:[subject]}).includes("LGBTQ themes"));
   }
   assert(!bookTopics({...library.books[0], authors:["RuPaul"],subjects:[]}).includes("LGBTQ themes"));
-  assert.equal(readBooksLocation("?relation=LGBTQ+lives").relation,"LGBTQ themes");
+  assert.equal(routes.read("/books/dune?relation=LGBTQ+lives").relation,"LGBTQ themes");
 });
 
 test("Tales of the City has ten distinct ordered books with original purchase evidence retained", () => {
@@ -163,11 +196,38 @@ test("search finds recommendation titles as well as owned titles", () => {
   const discoveries = JSON.parse(readFileSync("app/books/data/discovery.json", "utf8")).candidates;
   const rightThing = discoveries.find((book: { title: string }) => book.title === "Right Thing, Right Now");
   assert(rightThing, "Regression fixture must exist in recommendations");
-  assert(matchesBook(rightThing, "right thing"));
-  assert(matchesBook(rightThing, "RYAN holiday"));
-  assert(!matchesBook(rightThing, "no such book xyz"));
-  assert(!library.books.some(book => matchesBook(book, "right thing")), "This recommendation is not an owned book");
-  const dune = library.memories[0].books![0];
-  assert(matchesBook(dune, "dune herbert"));
-  assert(matchesBook({title:"Another volume",authors:["Test Author"],series:"Example Trilogy"}, "example trilogy"));
+  const search = createLibrarySearch(collectionBooks(library), [rightThing], bookTopics);
+  assert.deepEqual(search("right thing").suggestions, [rightThing]);
+  assert.deepEqual(search("RYAN holiday").suggestions, [rightThing]);
+  assert(search("RYAN holiday").matches.length > 0);
+  assert.deepEqual(search("no such book xyz").suggestions, []);
+  assert.deepEqual(search("right thing").matches, []);
+  assert.equal(search("dune herbert").matches[0].title, "Dune");
+  assert.equal(search("dune").matches[0].title, "Dune");
+});
+
+test("search combines purchase information with themes without treating publication as purchase", () => {
+  const books: Book[] = collectionBooks(library);
+  const search = createLibrarySearch(books, [], bookTopics);
+  assert.deepEqual(search("sci-fi").matches, search("science fiction").matches);
+  assert.deepEqual(search("LGBTQ+").matches, search("LGBTQ themes").matches);
+  for (const topic of ["Science fiction", "LGBTQ themes"]) {
+    const results = search(topic).matches;
+    assert(books.filter(book => bookTopics(book).includes(topic)).every(book => results.includes(book)));
+  }
+  assert(search("science fiction 1999").matches.some(book => book.title === "Cryptonomicon"));
+  assert(!search("sci-fi 1999").matches.some(book => book.title === "The Cobra Event"));
+  assert.equal(search("gibson paperback").matches.length, 7);
+  assert.equal(search("gibson cyberpunk").matches.length, 6);
+  assert.equal(search("The Diamond Age 1995").matches.length, 0);
+  assert.equal(search("2001: a space odyssey").matches[0].title, "2001: A Space Odyssey");
+});
+
+test("search corrects misspellings only when direct matching fails", () => {
+  const search = createLibrarySearch(collectionBooks(library), [], bookTopics);
+  assert.equal(search("gibson neuromncer").matches[0].title, "Neuromancer");
+  assert.equal(search("gibosn").correction, "gibson");
+  assert.equal(search("gibson").correction, "");
+  assert.deepEqual(search("zzzxyq").matches, []);
+  assert.deepEqual(search("...").matches, []);
 });
