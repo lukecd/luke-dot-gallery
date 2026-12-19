@@ -13,5 +13,6 @@ export function AppCollection() {
         <h3><span>{app.name}</span><FiArrowUpRight aria-hidden="true" /></h3><p>{app.description}</p>
       </a>)}
     </div>
+    <a className={styles.gameLink} href="/games/mango-sky">Mango Sky · A game coming to iPhone <FiArrowUpRight aria-hidden /></a>
   </PortfolioSection>;
 }

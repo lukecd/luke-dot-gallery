@@ -4,7 +4,8 @@ const base = process.argv[2] ?? "http://localhost:3000";
 const origin = "https://luke.gallery";
 const bookPaths = ["/books/saltcrop", "/books/the-innovators"];
 const groups = ["/books/author/william-gibson", "/books/series/the-expanse", "/books/topic/science-fiction", "/books/author/" + encodeURIComponent("田中文")];
-const paths = ["/", "/books", "/books?year=1997", ...bookPaths, ...groups, "/books/next", "/robots.txt", "/sitemap.xml", "/seo-check-does-not-exist"];
+const game = "/games/mango-sky";
+const paths = ["/", game, "/books", "/books?year=1997", ...bookPaths, ...groups, "/books/next", "/robots.txt", "/sitemap.xml", "/seo-check-does-not-exist"];
 const responses = await Promise.all(paths.map(async path => {
   const response = await fetch(`${base}${path}`);
   return { path, status: response.status, html: await response.text() };
@@ -12,7 +13,7 @@ const responses = await Promise.all(paths.map(async path => {
 const page = (path: string) => responses.find(response => response.path === path)!;
 const content = (html: string) => html.replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi, "");
 
-for (const { path, status, html } of responses.filter(response => response.path === "/" || response.path.startsWith("/books"))) {
+for (const { path, status, html } of responses.filter(response => response.path === game || response.path === "/" || response.path.startsWith("/books"))) {
   assert.equal(status, 200, path);
   assert.match(html, /<title>[^<]*Luke Cassady-Dorion/, `Full-name title: ${path}`);
   const canonical = origin + path.split("?")[0];
@@ -37,6 +38,7 @@ for (const title of ["Sow", "Ramble Patch", "Relaxation Station", "Catch the Lig
 }
 assert.match(home, /I build products,/);
 assert.doesNotMatch(home, /Lazy Designer/);
+assert.ok(home.includes('href="/games/mango-sky"'), "Mango Sky game link");
 assert.match(home, /href="#apps"/, "Native collection link");
 assert.match(home, /href="https:\/\/pond.dflow.net\//, "Project destination in initial HTML");
 const players = [...home.matchAll(/<iframe\b[^>]*>/g)].map(match => match[0]);
@@ -73,8 +75,8 @@ assert.match(page("/robots.txt").html, /Sitemap: https:\/\/luke.gallery\/sitemap
 assert.equal(page("/sitemap.xml").status, 200);
 const urls = [...page("/sitemap.xml").html.matchAll(/<loc>(.*?)<\/loc>/g)].map(match => match[1]);
 assert.equal(new Set(urls).size, urls.length);
-assert.ok(urls.every(url => !url.includes("?") && (url.startsWith(origin + "/books/") || [origin + "/", origin + "/privacy", origin + "/books"].includes(url))));
-for (const path of ["/", "/privacy", "/books", "/books/next", ...bookPaths, ...groups]) assert.ok(urls.includes(origin + path), path);
+assert.ok(urls.every(url => !url.includes("?") && (url.startsWith(origin + "/books/") || [origin + "/", origin + game, origin + "/privacy", origin + "/books"].includes(url))));
+for (const path of ["/", game, "/privacy", "/books", "/books/next", ...bookPaths, ...groups]) assert.ok(urls.includes(origin + path), path);
 assert.equal(page("/seo-check-does-not-exist").status, 404);
 
 const retiredPreview = await fetch(`${base}/lab/portfolio-redesign`, { redirect: "manual" });

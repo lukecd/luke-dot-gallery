@@ -15,6 +15,9 @@
 .app h3 { display: flex; align-items: flex-start; gap: 8px; min-height: 2.12em; margin: 0 0 10px; font: 700 clamp(24px, 2.2vw, 32px)/1.06 var(--font-barlow-condensed), Impact, sans-serif; text-transform: uppercase; }
 .app h3 svg { flex: none; width: .7em; height: .7em; margin-top: .15em; color: #f18448; }
 .app p { margin: 0; font: 400 clamp(16px, 1.4vw, 20px)/1.5 Arial, sans-serif; }
+.gameLink { display: inline-flex; align-items: center; gap: 8px; margin-top: 36px; min-height: 44px; font: 400 clamp(16px, 1.4vw, 20px)/1.5 Arial, sans-serif; }
+.gameLink svg { color: #f18448; flex: none; }
+.gameLink:hover { text-decoration: underline; }
 .workProjects { display: grid; gap: clamp(90px, 9vw, 145px); }
 .documentation { width: min(100%, 800px); margin: 0; }
 .documentationImage { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top; }
