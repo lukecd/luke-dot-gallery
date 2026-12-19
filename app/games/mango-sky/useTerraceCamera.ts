@@ -229,7 +229,6 @@ export function useTerraceCamera() {
       root.style.setProperty("--read", String(smooth(reading / .76)));
       root.style.setProperty("--ink", String(smooth((progress - 4.08) / .59)));
       root.toggleAttribute("data-reading", reading > 0);
-      root.style.setProperty("--titles", String(Math.min(1, Math.max(0, 1 - progress / .19))));
       target = Math.min(1, Math.max(0, (progress - 2.08) / 1.72));
       if (progress < .035 && following) reset();
       if (progress > 1.15) wantsPrint = true;
@@ -253,7 +252,6 @@ export function useTerraceCamera() {
       paused.current = reduced.matches;
       setPlaying(false);
       opening.src = assets + edit.file;
-      root.style.setProperty("--titles", "1");
       reset();
       scroll();
     }

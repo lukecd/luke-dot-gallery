@@ -15,7 +15,6 @@
 
 .camera {
   background: var(--night);
-  --titles: 1;
   --follow: 0;
   --settle: 0;
   --read: 0;
@@ -75,9 +74,11 @@
   will-change: transform;
 }
 .playback { z-index: 1; }
-.title, .topline { opacity: var(--titles); }
-.camera:not([data-shot="wide"]) .topline { visibility: hidden; }
-.camera:not([data-shot="wide"]) .title { opacity: 0; }
+.camera:not([data-shot="wide"]) .topline { opacity: 0; visibility: hidden; }
+@media (prefers-reduced-motion: no-preference) {
+  .topline { transition: opacity .8s ease, visibility .8s; }
+  .camera[data-shot="wide"] .title { transition: opacity .7s ease; }
+}
 
 .opening::after {
   content: "";
@@ -107,6 +108,9 @@
 }
 .jump:hover { background: #fff9ec; }
 .title {
+  /* Follow the filmed zoom even when a single flick starts the whole move. */
+  --fade: max(0, 1 - var(--follow) * 1.45);
+  opacity: calc(var(--fade) * var(--fade));
   position: absolute;
   bottom: 6.5svh;
   width: 100%;
