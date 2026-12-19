@@ -253,8 +253,14 @@
 /* Keep the picture and its first paragraph on the same page. Once the
    sticky interval ends, both travel upwards at normal scroll speed. */
 @media (prefers-reduced-motion: no-preference) and (not (scripting: none)) {
-  .camera { --travel: 485svh; }
+  .camera { --travel: calc(485svh / var(--pace, 1)); }
   .spread { position: sticky; top: 0; }
+  @media (max-width: 700px) and (orientation: portrait) {
+    .camera { --pace: 1.55; }
+    .opening video { transform: translateY(calc(-.55 * var(--swipe, 0px) * (1 - var(--follow)))); }
+    .topline { transform: translateY(calc(-1 * var(--swipe, 0px))); }
+    .title { transform: translateY(calc(-.85 * var(--swipe, 0px))); }
+  }
   .camera::after { content: ""; display: block; height: var(--travel); }
   .intro {
     position: relative;
