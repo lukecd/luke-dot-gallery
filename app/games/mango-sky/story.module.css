@@ -44,7 +44,7 @@
   position: absolute;
   inset: 0;
   width: 100%;
-  top: calc((100% - var(--height)) * var(--follow) / 2);
+  top: calc((100% - var(--end-height)) * var(--follow) / 2);
   height: var(--height);
   object-fit: cover;
   object-position: calc(50% - var(--follow) * 7%) 37%;
