@@ -112,7 +112,10 @@ export function River() {
       }
       const height = canvas.offsetHeight;
       visible = true;
-      travel = -bounds.top / height;
+      // The reveal uses the visible height. Once pinned, map the full
+      // scroll distance to the same 5.6 camera units at any toolbar height.
+      const distance = bounds.height - height;
+      travel = bounds.top < 0 && distance > 0 ? -bounds.top * 5.6 / distance : -bounds.top / height;
       root.style.setProperty("--landed", String(Math.min(1, Math.max(0, (travel - 4.76) / .7))));
       // Keep the water level while the last lines travel out of view.
       const edge = Math.max(-.2, Math.min(1, -travel));
