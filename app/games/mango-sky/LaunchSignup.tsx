@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import Image from "next/image";
 import { useMailingSignup } from "@/admin-components/useMailingSignup";
 import { assets } from "./story";
@@ -8,7 +9,7 @@ import styles from "./story.module.css";
 export function LaunchSignup() {
   const { submit, state, error } = useMailingSignup("mango-sky", "launch", "mango-sky-launch-v1");
   return <footer className={styles.launch} id="notify" tabIndex={-1}>
-    <Image src={assets + "icon.webp"} alt="" width={96} height={96} unoptimized />
+    <Image src={assets + "logo.webp"} alt="Mango Sky" width={1774} height={887} unoptimized />
     <h2>Coming soon to iPhone</h2>
     {state === "sent" ? <p role="status">Thank you. We’ll email you when Mango Sky is available on the App Store.</p> :
       <form method="post" onSubmit={submit}>
@@ -26,7 +27,7 @@ export function LaunchSignup() {
       </form>}
     <div className={styles.links}>
       <a href="/privacy#mango-sky">Privacy</a>
-      <a href="/">Luke Gallery</a>
+      <Link href="/">Luke Gallery</Link>
     </div>
   </footer>;
 }
