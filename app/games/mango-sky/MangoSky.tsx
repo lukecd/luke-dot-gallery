@@ -1,38 +1,34 @@
-"use client";
-
 import Image from "next/image";
-import { useState } from "react";
+import { Lora } from "next/font/google";
 import { Opening } from "./Opening";
-import { River } from "./River";
-import { StoryNav } from "./StoryNav";
-import { assets, chapters, copy, type Language } from "./story";
-import { useStoryScroll } from "./useStoryScroll";
+import { LaunchSignup } from "./LaunchSignup";
+import { assets, landscapes } from "./story";
 import styles from "./story.module.css";
 
-export function MangoSky() {
-  const [language, setLanguage] = useState<Language>("en");
-  const labels = copy[language];
-  const { stage, movie, active } = useStoryScroll();
+const lora = Lora({ subsets: ["latin"], style: ["normal", "italic"], variable: "--story-serif" });
 
-  return <main lang={language} className={styles.story}>
-    <div className={styles.stage} ref={stage}>
-      <p className="sr-only">{labels.story}</p>
-      <video ref={movie} muted playsInline preload="none" poster={assets + "theatre.jpg"}
-        className={styles.dawn} aria-hidden />
-      {chapters.map((chapter, index) => {
-        const line = chapter[language];
-        return <section key={chapter.id} data-scene={chapter.id} className={styles.scene} inert={active !== index}>
-          {"image" in chapter && <Image src={assets + chapter.image + ".webp"} alt="" fill unoptimized
-            style={{ objectFit: "cover", objectPosition: chapter.focus }} />}
-          {chapter.id === "start" ? <Opening labels={labels} /> :
-            chapter.id === "river" ? <River labels={labels} line={line} /> :
-              <h2 className={styles.line}>{line}</h2>}
-        </section>;
-      })}
-      <StoryNav language={language} setLanguage={setLanguage} active={active} />
-    </div>
-    <div className={styles.track} aria-hidden>
-      {chapters.map(chapter => <div key={chapter.id} id={chapter.id} />)}
-    </div>
+function ShadowTheatre() {
+  return <div className={styles.theatre}>
+    <p>Before dawn, a young elephant hears his mother calling from somewhere beyond the hills. His journey to find her takes him through the mountains of northern Thailand, across sunlit rice terraces, through bustling village markets and down to the banks of great rivers.</p>
+    <Image src={assets + "family.jpg"} width={1920} height={956} unoptimized
+      alt="In silhouette against a glowing screen, the little elephant reaches up to touch his mother’s trunk." />
+    <p>Mango Sky draws inspiration from traditional Thai shadow theatre (<span lang="th">หนังตะลุง</span>, <em>Nang Talung</em>), where puppeteers tell stories through silhouettes cast onto an illuminated screen. As morning breaks, those silhouettes give way to a world of hand-painted landscapes, rich with the colours and sounds of rural Thailand.</p>
+  </div>;
+}
+
+function Landscapes() {
+  return <div className={styles.landscapes}>
+    {landscapes.map(({ file, ...image }) => <div key={file} className={styles.scene}>
+      <Image {...image} alt={image.alt} src={assets + file} unoptimized />
+    </div>)}
+  </div>;
+}
+
+export function MangoSky() {
+  return <main className={`${styles.story} ${lora.variable}`}>
+    <Opening />
+    <ShadowTheatre />
+    <Landscapes />
+    <LaunchSignup />
   </main>;
 }

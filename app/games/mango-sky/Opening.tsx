@@ -1,17 +1,16 @@
 import Image from "next/image";
-import { FiArrowDown } from "react-icons/fi";
-import { assets, chapters, type Labels } from "./story";
-import { Gameplay } from "./Gameplay";
+import { assets } from "./story";
 import styles from "./story.module.css";
 
-export function Opening({ labels }: { labels: Labels }) {
-  return <div className={styles.opening}>
-    <div className={styles.fireflies} aria-hidden><i /><i /><i /><i /><i /><i /></div>
-    <h1><Image src={assets + "logo.webp"} alt="Mango Sky" width={1774} height={887} unoptimized preload /></h1>
-    <div className={styles.actions}>
-      <Gameplay labels={labels} />
-      <noscript><a href={assets + "gameplay.mp4"}>{labels.play}</a></noscript>
-      <a href={"#" + chapters[1].id}>{labels.scroll}<FiArrowDown aria-hidden /></a>
+export function Opening() {
+  return <header className={styles.opening}>
+    <Image className={styles.summit} src={assets + "summit-valley.jpg"}
+      alt="A tiny elephant on the ridge of a vast valley of rice terraces at sunrise."
+      width={2048} height={1020} unoptimized preload />
+    <div className={styles.title}>
+      <h1><Image src={assets + "logo.webp"} alt="Mango Sky" width={1774} height={887} unoptimized preload /></h1>
+      <p>An adventure game for iPhone</p>
     </div>
-  </div>;
+    <a className={styles.jump} href="#notify">Get notified</a>
+  </header>;
 }

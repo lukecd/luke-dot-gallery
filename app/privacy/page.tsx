@@ -3,7 +3,7 @@ import { WebsitePrivacyContent } from "../components/WebsitePrivacyContent";
 
 export const metadata: Metadata = {
   title: "Privacy — luke.gallery",
-  description: "Optional website analytics, browser choices and contact messages on luke.gallery.",
+  description: "Optional website analytics, browser choices, Mango Sky launch emails and contact messages on luke.gallery.",
   alternates: { canonical: "https://luke.gallery/privacy" },
 };
 

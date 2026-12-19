@@ -4,9 +4,9 @@ import { MangoSky } from "./MangoSky";
 import { assets } from "./story";
 
 const title = "Mango Sky — An iPhone game by Luke Cassady-Dorion";
-const description = "Help a little elephant find his family. Run, leap and somersault across the rice terraces and village markets of northern Thailand in Mango Sky, coming to iOS.";
+const description = "Mango Sky is a hand-painted adventure game for iPhone set in the mountains of northern Thailand. Guide a young elephant through rice terraces, village markets and winding rivers as he searches for his family.";
 const url = `${site.url}/games/mango-sky`;
-const images = [{ url: assets + "theatre.jpg", width: 1920, height: 956, alt: "A little elephant running through a golden shadow theatre." }];
+const images = [{ url: assets + "summit-valley.jpg", width: 2048, height: 1020, alt: "A little elephant high above the rice terraces at sunrise." }];
 
 export const metadata: Metadata = {
   title, description,
