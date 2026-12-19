@@ -27,7 +27,7 @@ export function LaunchSignup() {
       </form>}
     <div className={styles.links}>
       <a href="/privacy#mango-sky">Privacy</a>
-      <Link href="/">Luke Gallery</Link>
+      <Link href="/#apps">More Apps by Luke</Link>
     </div>
   </footer>;
 }
