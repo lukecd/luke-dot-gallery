@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 700">
+  <defs>
+    <linearGradient id="gold" x2="0" y2="1">
+      <stop stop-color="#793e24"/><stop offset=".32" stop-color="#da9750"/><stop offset=".53" stop-color="#ffc974"/><stop offset=".81" stop-color="#99532a"/><stop offset="1" stop-color="#562127"/>
+    </linearGradient>
+    <linearGradient id="wood" x2="0" y2="1">
+      <stop stop-color="#0f0711"/><stop offset=".31" stop-color="#59201c"/><stop offset=".78" stop-color="#2c0b12"/><stop offset="1" stop-color="#100814"/>
+    </linearGradient>
+    <linearGradient id="dim">
+      <stop stop-color="#0d050e" stop-opacity=".8"/><stop offset=".48" stop-color="#480c0e" stop-opacity="0"/><stop offset="1" stop-color="#10040b" stop-opacity=".64"/>
+    </linearGradient>
+    <pattern id="stitch" width="24" height="14" patternUnits="userSpaceOnUse">
+      <path d="M0 7 12 1 24 7 12 13Z" fill="none" stroke="#b4713c" stroke-width=".85"/>
+      <path d="M7 7 12 4 17 7 12 10Z" fill="#cf9450"/>
+      <circle cx="0" cy="7" r="1.6" fill="#ffe4a3"/>
+    </pattern>
+    <g id="band">
+      <path fill="url(#wood)" d="M0 -5H1068V25H0Z"/>
+      <path fill="url(#stitch)" d="M0 0H1068V14H0Z"/>
+      <path d="M0 -2H1068M0 16H1068" stroke="#e6a763" stroke-width="1.4"/>
+      <path d="M0 20H1068" stroke="#853e27" stroke-width="3"/>
+    </g>
+    <g id="petal" stroke="#b87640" stroke-width="1.3" stroke-linejoin="round">
+      <path d="M0 0C-13-5-20-21-10-34L-9-26Q-7-40 0-52Q7-40 9-26L10-34C20-21 13-5 0 0Z" fill="#48171a"/>
+      <path d="M0-6Q-13-16 0-38Q13-16 0-6Z" fill="url(#gold)" stroke="none"/>
+      <path d="M0-9Q-5-16 0-25Q5-16 0-9Z" fill="#661e17" stroke="none"/>
+    </g>
+    <g id="scroll">
+      <path d="M0 1C25-13 33-55 44-83Q45-55 36-38L44-44C41-18 21 2 0 1Z" fill="#55191c" stroke="#bc7742" stroke-width="1.8"/>
+      <path d="M5-1Q29-18 40-68Q34-25 21-16L34-25Q25-8 5-1" fill="url(#gold)"/>
+      <path d="M8-7Q22-31 7-41Q29-35 17-14" fill="url(#gold)"/>
+    </g>
+    <g id="side">
+      <path d="M59 56H87V633H59Z" fill="#331419" stroke="#804123" stroke-width="2"/>
+      <path d="M62 68V615M83 88V611M87 104V590" stroke="#d99958" stroke-width="2"/>
+      <path d="M0 0H504V14H0Z" fill="url(#stitch)" transform="translate(79 96) rotate(90)"/>
+      <path d="M49 53H95L87 103H58Z M56 580H87L98 629H46Z" fill="url(#wood)" stroke="#b37344" stroke-width="2"/>
+      <path d="M49 90H92M53 97H90M53 587H91M52 593H94M48 619H99" stroke="#99532a" stroke-width="3"/>
+      <use xlink:href="#scroll" transform="translate(94 88) scale(-1 1)"/>
+      <use xlink:href="#scroll" transform="translate(71 89) scale(-.92 .65)"/>
+      <use xlink:href="#petal" transform="translate(86 76) rotate(64) scale(.85)"/>
+      <use xlink:href="#petal" transform="translate(72 582) scale(.77)"/>
+      <path d="M86 89Q102 145 88 221Q115 157 124 137Q144 109 229 93H86Z" fill="#170912"/>
+      <path d="M90 178Q96 131 112 116Q123 103 181 95Q125 111 118 125Q106 148 90 178Z" fill="url(#gold)" opacity=".63"/>
+      <path d="M95 147Q109 135 102 106Q134 107 150 99" fill="none" stroke="#86472a" stroke-width="1.5"/>
+      <circle cx="73" cy="80" r="9" fill="url(#gold)"/>
+      <circle cx="73" cy="80" r="5" fill="#8a3523"/>
+      <path d="M53 611H106V628H53Z" fill="url(#wood)"/>
+    </g>
+    <g id="flower">
+      <use xlink:href="#petal" transform="rotate(-62) scale(.73)"/>
+      <use xlink:href="#petal" transform="rotate(62) scale(.73)"/>
+      <use xlink:href="#petal" transform="rotate(-32) scale(.89)"/>
+      <use xlink:href="#petal" transform="rotate(32) scale(.89)"/>
+      <use xlink:href="#petal"/>
+      <path d="M-39-7Q0-14 39-7Q0 14-39-7" fill="#54171b" stroke="#cf9354"/>
+      <path d="M-6-4 0-10 6-4 0 2Z" fill="#ffd685"/>
+    </g>
+  </defs>
+  <use xlink:href="#band" x="66" y="73"/>
+  <use xlink:href="#band" x="66" y="607"/>
+  <path d="M60 627H1140L1161 643H39Z" fill="url(#wood)" stroke="#552823" stroke-width="1.4"/>
+  <path d="M44 636H1156" stroke="#aa6334"/>
+  <use xlink:href="#side"/>
+  <use xlink:href="#side" transform="translate(1200) scale(-1 1)"/>
+  <use xlink:href="#flower" transform="translate(600 79) scale(1.25)"/>
+  <use xlink:href="#flower" transform="translate(600 615) scale(.8 -.8)"/>
+  <path d="M34 65H1166V95H34Z M38 605H1162V654H38Z" fill="url(#dim)"/>
+</svg>

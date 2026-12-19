@@ -1208,3 +1208,21 @@ validation criteria: [design/books/map-art-prompt.md](design/books/map-art-promp
 Production asset: `public/assets/books/connection-landscape.png` (1536×1024).
 All text, nodes, covers and connectors remain live UI; no labels are baked into
 this static background. No parallax or reconstructed layers.
+
+## Mango Sky
+
+### Title
+
+Edit the original PuppetTitle artwork from the game.
+
+Edit this hand-lettered game title artwork for its new name. Replace ALL lettering with exactly "MANGO SKY", 2 lines only, MANGO on top, SKY below. Retain the enchanting bold, softly irregular hand-cut letterforms, cream first line, mango-orange second line, tightly stacked with a unified deep midnight indigo offset shadow and outline, subtle printed texture, tiny Thai shadow-theatre punch holes, restrained gold leaf flourishes at sides and thin swooping trunk-like underline. One little leaf sprouting above the O. A compact, beautifully balanced playful award-quality game wordmark that reads even at 180 pixels. Horizontal landscape canvas, tightly fit the whole mark with a slim clear margin. Transparent PNG background. No other text, characters, scenery or frame.
+
+Check spelling and actual alpha on the exported PNG. Check legibility against the backlit theatre on a phone and preserve the whole leaf and underline.
+
+### App icon
+
+Use the assembled leather calf from the game’s AppIcon.appiconset and the Camp Escape ridge.
+
+Edit this existing game icon using the second image for background palette only. Preserve the specific articulated Thai leather shadow puppet in the first image, as a tight, joyful right-facing profile portrait. The ear, head, shoulder, and three separately cut overlapping trunk pieces must stay flat, warm grey matte leather with dark brown thin inked cut edges and the distinct round, polished gold brass hinge pins on the ear, shoulder and each trunk joint. Keep the same angular ear, very small dark oval eye with a pinpoint glint, one small ink eyebrow. Preserve the profile and its proportions. Tilt his head up a little, curl the jointed tip up toward a small, clearly separated mango-orange sun in the upper right. Frame him large, shoulders cut off at bottom left, head and whole curved trunk filling the icon, face readable at 50px. Replace the solid graphic background with luminous painted pale yellow apricot dawn and a few layers of distant deep teal gouache mountain ridges at the bottom. Warm rim of sunlight on his cut edges. Keep the tactile flat puppet distinct from the background. No sculpted anatomy, no 3D modelling, no shaded round cheeks, no tusks, no smile drawing, no plush or realistic skin, no added costume, no text, no frame, no rounded corners. One opaque full-bleed square iOS icon, 1024 by 1024.
+
+Check the ear outline, single visible eye, flat overlapping trunk cards and brass pins against the game icon at full size and 50 px. Keep the sun and trunk in frame. Export an opaque RGB square at 1024 pixels per side.

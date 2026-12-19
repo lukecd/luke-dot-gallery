@@ -1,24 +1,12 @@
 "use client";
-import { useState, type FormEvent } from "react";
+import { useMailingSignup } from "./useMailingSignup";
 import type { AdminApp } from "@/admin-lib/admin/app-model";
 import type { MailingList } from "@/admin-lib/admin/subscriber-model";
 import { ActionButton } from "@/admin-components/ActionButton";
 import styles from "@/app/admin/admin.module.css";
 import theme from "@/app/admin/admin-theme.module.css";
 export function MailingSignup({ app, list }: { app: AdminApp; list: MailingList }) {
-  const [state, setState] = useState<"idle" | "sending" | "sent">("idle");
-  const [error, setError] = useState<string | null>(null);
-  async function submit(event: FormEvent<HTMLFormElement>) {
-    event.preventDefault();
-    const form = new FormData(event.currentTarget);
-    setState("sending"); setError(null);
-    try {
-      const response = await fetch(`/api/mailing-lists/${app.slug}/${list.slug}/subscribe`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ email: form.get("email"), name: form.get("name"), website: form.get("website"), consent: form.get("consent") === "on", consentVersion: list.consent_copy_version }) });
-      const result = await response.json();
-      if (!response.ok) throw new Error(result.error);
-      setState("sent");
-    } catch (caught) { setState("idle"); setError(caught instanceof Error ? caught.message : "Please try again."); }
-  }
+  const { submit, state, error } = useMailingSignup(app.slug, list.slug, list.consent_copy_version);
   return <main className={`${theme.theme} ${styles.signupPage}`}><p>SP Stories</p><h1>{app.name}</h1><h2>{list.name}</h2>
     {state === "sent" ? <p role="status">Thank you. You’re on the list.</p> : <form onSubmit={submit}>
       <label>First name <span>(optional)</span><input name="name" autoComplete="given-name" maxLength={100} /></label>

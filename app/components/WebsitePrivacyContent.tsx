@@ -6,8 +6,8 @@ export function WebsitePrivacyContent() {
   return <main className={styles.policy}>
     <Link href="/">← Back to luke.gallery</Link>
     <h1>Privacy on luke.gallery</h1>
-    <p className={styles.date}>Updated 28 November 2026</p>
-    <p>This policy covers the public portfolio and its contact form. Luke Cassady-Dorion looks after the website. We do not sell your data.</p>
+    <p className={styles.date}>Updated 19 December 2026</p>
+    <p>This policy covers the public portfolio, its contact form and the Mango Sky launch list. Luke Cassady-Dorion looks after the website. We do not sell your data.</p>
     <section id="analytics">
       <h2>Optional analytics</h2>
       <p>Google Analytics loads only after you choose Accept analytics. Choosing No analytics keeps the Google tag blocked. The public website works either way.</p>
@@ -16,6 +16,10 @@ export function WebsitePrivacyContent() {
       <p>Use Cookie settings to change your choice at any time. Choosing No analytics stops further collection and removes this site’s Google Analytics cookies from this browser. It does not recall data already received by Google. A different browser or cleared browser storage may show the question again.</p>
       <CookieSettingsButton />
       <p>Google processes information on infrastructure that may be outside your country. See <a href="https://policies.google.com/privacy">Google’s privacy policy</a> and <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from sites that use its services</a>.</p>
+    </section>
+    <section id="mango-sky">
+      <h2>Mango Sky launch list</h2>
+      <p>If you sign up, we store your email address and a record of your consent in Supabase to let you know when Mango Sky is available on the App Store. This signup is only for the Mango Sky launch. To unsubscribe or request removal, email <a href="mailto:luke@spstories.com">luke@spstories.com</a>.</p>
     </section>
     <section>
       <h2>Contact messages and hosting</h2>
