@@ -31,6 +31,8 @@ for (const { path, status, html } of responses.filter(response => response.path 
     assert.equal(entity.url, canonical);
     assert.equal(entity.gamePlatform, "iPhone");
     assert.equal(entity.image, html.match(/property="og:image" content="([^"]+)"/)?.[1]);
+    assert.equal(entity.image, html.match(/name="twitter:image" content="([^"]+)"/)?.[1]);
+    assert.equal(entity.image, origin + "/assets/mango-sky/mango-sky-share.jpg");
     assert.match(content(html), /<h1[^>]*><img [^>]*alt="Mango Sky"/);
     assert.match(content(html), /young elephant[^<]+northern Thailand/);
     assert.ok(content(html).includes('href="/#apps"'));

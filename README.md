@@ -29,7 +29,7 @@ The approved spaceport portfolio is the homepage at `/`. The old
 `/lab/portfolio-redesign` preview permanently redirects there. Scene components
 live in `app/components/portfolio/`; the original contact world, launch and
 landing motion functions, smoke sprites and official Apple bezels are retained.
-The collection links directly to the four app websites. Library opens `/books`.
+The collection links directly to the four app websites and the Mango Sky game page. Library opens `/books`.
 
 `MediaFrame` gives docs, video and the square album cover the same presentation
 mat. The retired fixed-scene portfolio, old navigation controller and unused
