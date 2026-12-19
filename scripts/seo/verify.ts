@@ -25,6 +25,16 @@ for (const { path, status, html } of responses.filter(response => response.path 
   assert.match(content(html), /<h1[\s>]/, `Server-rendered heading: ${path}`);
   const schema = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map(match => JSON.parse(match[1]));
   assert.ok(schema.some(data => data["@graph"]?.some((entity: Record<string, unknown>) => entity["@type"] === "Person")), `Person schema: ${path}`);
+  if (path === game) {
+    const entity = schema.find(data => data.mainEntity?.["@type"] === "VideoGame")?.mainEntity;
+    assert.equal(entity?.name, "Mango Sky");
+    assert.equal(entity.url, canonical);
+    assert.equal(entity.gamePlatform, "iPhone");
+    assert.equal(entity.image, html.match(/property="og:image" content="([^"]+)"/)?.[1]);
+    assert.match(content(html), /<h1[^>]*><img [^>]*alt="Mango Sky"/);
+    assert.match(content(html), /young elephant[^<]+northern Thailand/);
+    assert.ok(content(html).includes('href="/#apps"'));
+  }
   if (bookPaths.includes(path)) assert.ok(schema.some(data => data.mainEntity?.["@type"] === "Book"), `Book schema: ${path}`);
   else if (path.startsWith("/books")) assert.ok(schema.some(data => data["@type"] === "CollectionPage"), `Collection schema: ${path}`);
 }

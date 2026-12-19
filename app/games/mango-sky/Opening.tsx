@@ -25,7 +25,7 @@ export function Opening({ children }: { children: React.ReactNode }) {
           </div>
         </div>
         <div ref={tree} className={styles.tree} aria-hidden>
-          <Image src={assets + "tracking/teak.webp"} width={2560} height={1240} alt="" unoptimized loading="eager" />
+          <Image src={assets + "tracking/teak.webp"} width={2560} height={1240} alt="" unoptimized loading="eager" fetchPriority="low" />
         </div>
         <div className={styles.topline}>
           <span><FiSmartphone aria-hidden />Coming to iPhone</span>
