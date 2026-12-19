@@ -90,6 +90,7 @@ export function useTerraceCamera() {
     const players = [opening, take, loop, arrival];
     const narrow = matchMedia("(max-aspect-ratio: 6/5)");
     const reduced = matchMedia("(prefers-reduced-motion: reduce)");
+    let pace = 1;
     let edit = wideEdit;
     let following = false;
     let animation = 0;
@@ -174,12 +175,9 @@ export function useTerraceCamera() {
     }
     function beginMove() {
       following = true;
-      prepareStage();
       const angle = angleAt(opening.currentTime, edit);
       lead = angle.lead;
       firstFrame = angle.start - lead;
-      if (!arrival.src) arrival.src = assets + "tracking/footprint.mp4";
-      else arrival.currentTime = 0;
       duration = angle.start === 5464 ? 95 : 114;
       take.src = assets + "tracking/" + angle.start + ".mp4";
       take.onloadedmetadata = () => {
@@ -191,6 +189,9 @@ export function useTerraceCamera() {
         if (!following) return;
         take.onseeked = null;
         show(take);
+        if (!arrival.src) arrival.src = assets + "tracking/footprint.mp4";
+        else arrival.currentTime = 0;
+        prepareStage();
         if (!loop.src) loop.src = assets + "tracking/crossing.mp4";
         else loop.currentTime = 0;
       };
@@ -224,13 +225,21 @@ export function useTerraceCamera() {
     function scroll() {
       if (reduced.matches) return;
       const bounds = root.getBoundingClientRect();
-      const progress = -bounds.top / opening.parentElement!.offsetHeight;
+      // Move the live picture and titles with the finger even before the
+      // tracking clip has buffered. Keep desktop timing unchanged.
+      const height = opening.parentElement!.offsetHeight;
+      const progress = -bounds.top / height * pace;
+      const phone = pace > 1;
+      if (phone) {
+        const swipe = Math.min(height * .12, Math.max(0, -bounds.top));
+        root.style.setProperty("--swipe", swipe + "px");
+      }
       const reading = progress - 3.88;
       root.style.setProperty("--read", String(smooth(reading / .76)));
       root.style.setProperty("--ink", String(smooth((progress - 4.08) / .59)));
       root.toggleAttribute("data-reading", reading > 0);
       target = Math.min(1, Math.max(0, (progress - 2.08) / 1.72));
-      if (progress < .035 && following) reset();
+      if (progress < (phone ? .004 : .035) && following) reset();
       if (progress > 1.15) wantsPrint = true;
       if (progress < 1.03) wantsPrint = false;
       inView = bounds.bottom > 0;
@@ -244,8 +253,12 @@ export function useTerraceCamera() {
           paint(1, arrival.currentTime);
         }
       } else if (progress >= 2.08 && inView && !following) resumeScene();
-      else if (progress >= .12 && inView && !following) beginMove();
+      else if (progress >= (phone ? .025 : .12) && inView && !following) beginMove();
       if (following) schedule();
+    }
+    function resize() {
+      pace = Number(getComputedStyle(root).getPropertyValue("--pace")) || 1;
+      scroll();
     }
     function load() {
       edit = narrow.matches ? phoneEdit : wideEdit;
@@ -253,7 +266,7 @@ export function useTerraceCamera() {
       setPlaying(false);
       opening.src = assets + edit.file;
       reset();
-      scroll();
+      resize();
     }
     take.onplaying = loop.onplaying = arrival.onplaying = schedule;
     arrival.onended = () => {
@@ -272,14 +285,14 @@ export function useTerraceCamera() {
     take.onerror = loop.onerror = () => { if (following) reset(); };
     load();
     window.addEventListener("scroll", scroll, { passive: true });
-    window.addEventListener("resize", scroll);
+    window.addEventListener("resize", resize);
     narrow.addEventListener("change", load);
     reduced.addEventListener("change", load);
     return () => {
       disposed = true;
       cancelAnimationFrame(animation);
       window.removeEventListener("scroll", scroll);
-      window.removeEventListener("resize", scroll);
+      window.removeEventListener("resize", resize);
       narrow.removeEventListener("change", load);
       reduced.removeEventListener("change", load);
       take.onloadedmetadata = take.onseeked = null;
