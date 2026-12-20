@@ -129,7 +129,7 @@
 }
 .playback {
   position: absolute;
-  right: calc(var(--inset) - 12px);
+  left: calc(var(--inset) - 12px);
   bottom: 3svh;
   width: 44px;
   height: 44px;
@@ -333,8 +333,9 @@
 .bend canvas { display: block; opacity: 0; height: 100%; width: 100%; }
 .bend .playback { display: none; }
 @media (prefers-reduced-motion: no-preference) and (not (scripting: none)) {
-  .river:not([data-still]) { height: 660svh; }
-  .river:not([data-still]) .bend { height: 100svh; }
+  /* Keep the scroll distance stable as Safari expands the visible water. */
+  .river:not([data-still]) { height: calc(560svh + 100dvh); }
+  .river:not([data-still]) .bend { height: 100dvh; }
   .camera:not([data-still]) + .theatre + .river:not([data-still]) {
     margin-top: -21svh;
   }
